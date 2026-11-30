@@ -1,408 +1,411 @@
 {
-  "generated_at": "2026-11-29T13:56:18.045378+00:00",
-  "new_listings_scanned": 291,
+  "generated_at": "2026-11-30T16:29:31.715581+00:00",
+  "new_listings_scanned": 325,
   "missions": [
     {
-      "id": "freelancer:/projects/computer-vision/python-video-frame-extraction-web",
+      "id": "freelancer:/projects/ai-automation/document-organization-automation",
       "source": "freelancer",
-      "title": "Python Video Frame Extraction, Web Automation & LLM Summary Pipeline",
-      "url": "https://www.freelancer.com/projects/computer-vision/python-video-frame-extraction-web",
-      "budget": "$1867",
+      "title": "AI Document Organization Automation",
+      "url": "https://www.freelancer.com/projects/ai-automation/document-organization-automation",
+      "budget": "$458",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "API Development",
+        "Azure",
+        "Cloud Computing",
+        "NLP",
+        "Node.js",
+        "OCR",
+        "Python"
+      ],
+      "score": 80,
+      "reason": "Excellent alignement avec l’IA, le traitement documentaire, l’OCR/NLP, les API et l’automatisation en Python ou Node.js, dans un brief particulièrement détaillé. Le budget de 458 $ paraît bas pour atteindre les exigences de fiabilité et de sécurité, mais le périmètre est techniquement intéressant."
+    },
+    {
+      "id": "codeur:493673",
+      "source": "codeur",
+      "title": "Tech Lead Python senior : mission d'essai puis poste permanent",
+      "url": "https://www.codeur.com/projects/493673-tech-lead-python-senior-mission-d-essai-puis-poste-permanent",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 13,
+      "views": "4219 Vues",
+      "tags": [
+        "Python",
+        "Back-end",
+        "SaaS"
+      ],
+      "score": 73,
+      "reason": "Mission très pertinente en Python/FastAPI sur un SaaS existant, avec un brief précis et un budget potentiellement cohérent. La part importante d’infrastructure, l’exigence de temps plein et la possible installation à l’île Maurice réduisent néanmoins l’intérêt pour une mission freelance classique."
+    },
+    {
+      "id": "codeur:493689",
+      "source": "codeur",
+      "title": "Développeur(se) full-stack senior (Next.js, TypeScript, Supabase)",
+      "url": "https://www.codeur.com/projects/493689-developpeur-se-full-stack-senior-next-js-typescript-supabase",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 76,
+      "views": "5261 Vues",
+      "tags": [
+        "Full-stack",
+        "SaaS",
+        "Développement spécifique"
+      ],
+      "score": 69,
+      "reason": "Très forte adéquation avec le développement SaaS full-stack, TypeScript, traitement de fichiers, OCR, APIs et logique métier, avec des spécifications et une base existante bien définies. Les 76 offres et la mention d’une possible association réduisent l’attractivité malgré un budget annoncé cohérent."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-custom-real-estate-management",
+      "source": "freelancer",
+      "title": "Build Custom Real Estate Management Platform",
+      "url": "https://www.freelancer.com/projects/web-development/build-custom-real-estate-management",
+      "budget": "$3782",
       "offers": null,
       "views": null,
       "tags": [
         "API Integration",
-        "Computer Vision",
-        "JavaScript",
-        "LLM Integration",
-        "OpenCV",
-        "Python",
-        "Software Architecture",
-        "Web Scraping"
+        "Backend Development",
+        "Full Stack Development",
+        "Mobile App Development",
+        "PHP",
+        "UI / User Interface",
+        "Web Development",
+        "Workflow Automation"
       ],
-      "score": 92,
-      "reason": "Mission très pertinente combinant Python, OpenCV/FFmpeg, Playwright, intégration LLM et génération de rapports structurés. Le brief est précis et le budget de 1 867 $ est cohérent pour un MVP, malgré certaines spécifications à clarifier en privé."
+      "score": 69,
+      "reason": "Projet de développement full-stack substantiel avec base de données, rôles, workflows complexes, API et automatisations, et un budget parmi les plus cohérents de la sélection. Le périmètre est néanmoins extrêmement vaste et encore partiellement à préciser."
     },
     {
-      "id": "freelancer:/projects/api/custom-webhook-integration-specialist",
+      "id": "freelancer:/projects/app-designer/car-sharing-app-pilot-development",
       "source": "freelancer",
-      "title": "Custom Webhook Integration Specialist",
-      "url": "https://www.freelancer.com/projects/api/custom-webhook-integration-specialist",
-      "budget": "$168",
+      "title": "Car Sharing App Pilot Development",
+      "url": "https://www.freelancer.com/projects/app-designer/car-sharing-app-pilot-development",
+      "budget": "$1000",
       "offers": null,
       "views": null,
       "tags": [
-        "API",
-        "Google App Engine",
+        "Android",
+        "API Integration",
+        "App Design",
+        "Database Management",
+        "iPhone",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "Software Architecture",
+        "Web Application",
+        "Web Development"
+      ],
+      "score": 64,
+      "reason": "Mission intéressante d’intégration d’APIs, de paiements, de vérification d’identité, de réservation et de contrôle de véhicule, avec un périmètre fonctionnel identifiable. Elle est toutefois orientée mobile et le budget de 1 000 $ semble bas pour un pilote incluant le SDK de déverrouillage."
+    },
+    {
+      "id": "freelancer:/projects/beautifulsoup/custom-csv-web-scraper-build",
+      "source": "freelancer",
+      "title": "Custom CSV Web Scraper Build",
+      "url": "https://www.freelancer.com/projects/beautifulsoup/custom-csv-web-scraper-build",
+      "budget": "$69",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "BeautifulSoup",
+        "Data Extraction",
+        "Data Processing",
         "JavaScript",
-        "Next.js",
+        "PHP",
+        "Python",
+        "Scrapy",
+        "Web Scraping"
+      ],
+      "score": 62,
+      "reason": "Très bonne correspondance technique avec le scraping Python, la collecte de données et l’automatisation, avec un brief assez clair. Le budget de 69 $ est toutefois très faible pour un scraper robuste et configurable."
+    },
+    {
+      "id": "freelancer:/projects/beautifulsoup/custom-csv-web-scraper-build",
+      "source": "freelancer",
+      "title": "Custom CSV Web Scraper Build",
+      "url": "https://www.freelancer.com/projects/beautifulsoup/custom-csv-web-scraper-build",
+      "budget": "$69",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "BeautifulSoup",
+        "Data Extraction",
+        "Data Processing",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Scrapy",
+        "Web Scraping"
+      ],
+      "score": 62,
+      "reason": "Très bonne correspondance technique avec le scraping Python, la collecte de données et l’automatisation, avec un brief assez clair. Le budget de 69 $ est toutefois très faible pour un scraper robuste et configurable."
+    },
+    {
+      "id": "freelancer:/projects/software-development/vpn-app-enhancement",
+      "source": "freelancer",
+      "title": "C# VPN App Enhancement $1k",
+      "url": "https://www.freelancer.com/projects/software-development/vpn-app-enhancement",
+      "budget": "$452",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Application Performance Monitoring",
+        "C# Programming",
+        "C++ Programming",
+        "Git",
+        "Software Architecture",
+        "Software Development",
+        "Visual Studio",
+        "Windows Desktop"
+      ],
+      "score": 62,
+      "reason": "Il s’agit bien de développement logiciel sur une application C# existante, avec débogage, performance, sécurité et maintenance évolutive. La mission est moins alignée avec les technologies privilégiées et le budget affiché de 452 $ semble incohérent avec le paiement mensuel annoncé."
+    },
+    {
+      "id": "freelancer:/projects/optical-character-recognition/deploy-automated-options-trading-bot",
+      "source": "freelancer",
+      "title": "Deploy Automated Options Trading Bot",
+      "url": "https://www.freelancer.com/projects/optical-character-recognition/deploy-automated-options-trading-bot",
+      "budget": "$246",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "API Integration",
+        "Financial APIs",
+        "Financial Markets",
+        "OCR",
+        "OpenCV",
+        "Python",
+        "Trading Bot Development"
+      ],
+      "score": 61,
+      "reason": "Mission techniquement riche en Python, OCR, automatisation et intégration API, avec des exigences et des tests bien spécifiés. Le budget de 246 $ est très faible pour un système de trading live et le domaine financier comporte des risques opérationnels importants."
+    },
+    {
+      "id": "freelancer:/projects/dot-net-core/enhance-net-app-integrations",
+      "source": "freelancer",
+      "title": "Enhance .NET App Integrations",
+      "url": "https://www.freelancer.com/projects/dot-net-core/enhance-net-app-integrations",
+      "budget": "$243",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        ".NET 5.0/6",
+        ".NET Core",
+        "ASP.NET",
+        "C# Programming",
+        "C++ Programming",
+        "Database Management",
+        "Documentation",
+        "Software Development"
+      ],
+      "score": 60,
+      "reason": "Bonne mission de développement applicatif autour d’intégrations REST, de C#, de tests et d’une application existante, avec des livrables précis. Le budget de 243 $ est faible pour concevoir et tester plusieurs connecteurs."
+    },
+    {
+      "id": "freelancer:/projects/web-development/multi-location-inventory-web-app",
+      "source": "freelancer",
+      "title": "Multi-Location Inventory Web App",
+      "url": "https://www.freelancer.com/projects/web-development/multi-location-inventory-web-app",
+      "budget": "$658",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Cloud Computing",
+        "Database Management",
+        "Django",
+        "Laravel",
         "Node.js",
+        "PHP",
+        "Python",
+        "Web Development"
+      ],
+      "score": 58,
+      "reason": "Application métier clairement spécifiée, impliquant backend, base de données, logique de valorisation, API potentielle et audit trail, avec plusieurs stacks compatibles. Le périmètre est conséquent et le budget de 658 $ paraît très insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/github/automate-excel-reports-with-github",
+      "source": "freelancer",
+      "title": "Automate Excel Reports with GitHub Actions",
+      "url": "https://www.freelancer.com/projects/github/automate-excel-reports-with-github",
+      "budget": "$69",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Docker",
+        "Excel",
+        "GitHub",
+        "JavaScript",
+        "Pandas",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 56,
+      "reason": "Bonne mission de développement Python et d’automatisation, avec traitement de données, tests et livrables clairement définis. Le budget de 69 $ est disproportionné par rapport au périmètre, notamment avec GitHub Actions et la documentation."
+    },
+    {
+      "id": "freelancer:/projects/github/automate-excel-reports-with-github",
+      "source": "freelancer",
+      "title": "Automate Excel Reports with GitHub Actions",
+      "url": "https://www.freelancer.com/projects/github/automate-excel-reports-with-github",
+      "budget": "$69",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Docker",
+        "Excel",
+        "GitHub",
+        "JavaScript",
+        "Pandas",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 56,
+      "reason": "Bonne mission de développement Python et d’automatisation, avec traitement de données, tests et livrables clairement définis. Le budget de 69 $ est disproportionné par rapport au périmètre, notamment avec GitHub Actions et la documentation."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/booking-dashboard-full-stack-build",
+      "source": "freelancer",
+      "title": "Booking Dashboard Full Stack Build",
+      "url": "https://www.freelancer.com/projects/full-stack-development/booking-dashboard-full-stack-build",
+      "budget": "$235",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Angular",
+        "AngularJS",
+        "Django",
+        "Full Stack Development",
         "PHP",
         "Python",
         "REST API",
-        "Software Development",
-        "Website Testing"
+        "Vue.js"
       ],
-      "score": 72,
-      "reason": "Bonne mission de développement backend orientée webhooks, API REST, résilience et automatisation, compatible avec Python ou Node.js. Le budget de 168 $ est faible pour une intégration sécurisée et évolutive, mais le premier périmètre reste identifiable."
+      "score": 54,
+      "reason": "Le projet est bien dans le développement logiciel avec API, authentification, base relationnelle et workflow de réservation. Le périmètre est large et le budget de 235 $ est très faible pour une application complète prête à produire."
     },
     {
-      "id": "freelancer:/projects/natural-language-processing/telegram-order-account-support-bot",
+      "id": "freelancer:/projects/api-developmet/build-indmoney-stock-trading-bot",
       "source": "freelancer",
-      "title": "Telegram Order & Account Support Bot",
-      "url": "https://www.freelancer.com/projects/natural-language-processing/telegram-order-account-support-bot",
-      "budget": "$382",
+      "title": "Build INDmoney US Stock Trading Bot",
+      "url": "https://www.freelancer.com/projects/api-developmet/build-indmoney-stock-trading-bot",
+      "budget": "$69",
       "offers": null,
       "views": null,
       "tags": [
-        "Customer Support",
-        "Natural Language Processing"
-      ],
-      "score": 72,
-      "reason": "Bon alignement avec les chatbots, l’intégration NLP/LLM, les API et la connexion à une base de données, avec des exigences de livraison bien définies. Le budget de 382 $ reste faible pour un bot transactionnel avec escalade humaine, logs et déploiement."
-    },
-    {
-      "id": "freelancer:/projects/web-development/mengtranslit-converter-translator",
-      "source": "freelancer",
-      "title": "Mengtranslit Converter & Translator",
-      "url": "https://www.freelancer.com/projects/web-development/mengtranslit-converter-translator",
-      "budget": "$428",
-      "offers": null,
-      "views": null,
-      "tags": [
+        "Algorithmic Trading",
         "API Development",
-        "Django",
+        "Financial Software Development",
         "JavaScript",
-        "Node.js",
         "PHP",
         "Python",
         "Software Architecture",
-        "Web Development"
+        "Trading Bot Development"
       ],
-      "score": 72,
-      "reason": "Brief technique clair avec choix possible entre Python et Node.js, APIs de traduction, algorithme de translittération et architecture modulaire. Le budget de 428 $ est bas au regard de la translittération mongole et des exigences de fiabilité, mais le périmètre est raisonnablement cadré."
+      "score": 42,
+      "reason": "Le projet combine Python, API, automatisation et contrôles de sécurité, avec un périmètre POC relativement clair. Le budget de 69 $ est toutefois irréaliste pour un bot de trading connecté à un compte réel et l’API INDmoney semble incertaine."
     },
     {
-      "id": "freelancer:/projects/ai-content-creation/powered-social-content-drafts",
+      "id": "freelancer:/projects/microsoft-365/microsoft-copilot-email-sorting",
       "source": "freelancer",
-      "title": "AI-Powered Social Content Drafts",
-      "url": "https://www.freelancer.com/projects/ai-content-creation/powered-social-content-drafts",
-      "budget": "$257",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "AI Chatbot",
-        "AI Content Creation",
-        "AI Development",
-        "AI Integration",
-        "AI Model Development",
-        "LangChain",
-        "OpenAI",
-        "Python"
-      ],
-      "score": 70,
-      "reason": "Projet clair d’agent LLM avec intégration OpenAI/Claude, génération structurée et automatisation via Python ou APIs. La mission est pertinente mais orientée création de contenu, et le budget de 257 $ paraît limité pour un dashboard complet et plusieurs intégrations."
-    },
-    {
-      "id": "freelancer:/projects/full-stack-development/long-term-saas-full-stack",
-      "source": "freelancer",
-      "title": "Long-Term SaaS Full-Stack Partner",
-      "url": "https://www.freelancer.com/projects/full-stack-development/long-term-saas-full-stack",
-      "budget": "$575",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "API Integration",
-        "Cloudflare",
-        "DigitalOcean",
-        "Full Stack Development",
-        "Node.js",
-        "PostgreSQL",
-        "SaaS Development",
-        "Stripe",
-        "Troubleshooting",
-        "Typescript"
-      ],
-      "score": 68,
-      "reason": "Bonne adéquation avec le développement SaaS, Node.js/TypeScript, APIs, paiements et évolutions applicatives sur une plateforme existante. Le budget affiché de 575 $ est faible et le rôle mélange de nombreux sujets, dont maintenance, sécurité et administration de plateforme."
-    },
-    {
-      "id": "freelancer:/projects/python/accelerated-python-dev-web-scraping",
-      "source": "freelancer",
-      "title": "AI-Accelerated Python Dev: Web Scraping, Automation & Web Apps",
-      "url": "https://www.freelancer.com/projects/python/accelerated-python-dev-web-scraping",
-      "budget": "$74",
+      "title": "Microsoft Copilot Email Sorting Automation",
+      "url": "https://www.freelancer.com/projects/microsoft-365/microsoft-copilot-email-sorting",
+      "budget": "$142",
       "offers": null,
       "views": null,
       "tags": [
         "Artificial Intelligence",
         "Automation",
-        "Engineering",
-        "Python",
-        "Vibe Coding",
-        "Web Development",
-        "Web Scraping"
+        "Data Processing",
+        "Documentation",
+        "Microsoft 365",
+        "Microsoft Outlook",
+        "Power Automate",
+        "Workflow Automation"
       ],
-      "score": 65,
-      "reason": "Très forte adéquation avec Python, scraping, automatisation et développement web, avec un brief technique particulièrement clair. Le budget annoncé de 74 $ est toutefois totalement disproportionné pour le premier projet et la collaboration attendue."
+      "score": 37,
+      "reason": "Le classement automatisé d’e-mails par IA et l’usage éventuel de Graph API sont intéressants, mais le travail semble principalement relever de la configuration Copilot, Outlook et Power Automate. Le budget de 142 $ est très faible pour un déploiement sur plusieurs boîtes."
     },
     {
-      "id": "freelancer:/projects/computer-vision/build-face-swap-android-app",
+      "id": "codeur:493665",
+      "source": "codeur",
+      "title": "Secrétaire virtuelle pour les artisant du btp",
+      "url": "https://www.codeur.com/projects/493665-secretaire-virtuelle-pour-les-artisant-du-btp",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 119,
+      "views": "6310 Vues",
+      "tags": [
+        "Chatbot",
+        "ChatGPT",
+        "Téléphonie et Télécom"
+      ],
+      "score": 34,
+      "reason": "Le projet d’agent vocal IA est dans le thème, mais le brief reste vague, avec 119 offres déjà déposées et une forte incertitude sur le périmètre réel. Le budget est correct en apparence, sans être suffisamment cadré pour évaluer sa cohérence."
+    },
+    {
+      "id": "freelancer:/projects/web-development/government-typing-test-simulator-website",
       "source": "freelancer",
-      "title": "Build AI Face Swap Android App",
-      "url": "https://www.freelancer.com/projects/computer-vision/build-face-swap-android-app",
-      "budget": "$8707",
+      "title": "Government Typing Test Simulator Website",
+      "url": "https://www.freelancer.com/projects/web-development/government-typing-test-simulator-website",
+      "budget": "$16",
       "offers": null,
       "views": null,
       "tags": [
-        "AI Model Integration",
-        "Android",
-        "Computer Vision",
-        "Image Processing",
-        "iPhone",
-        "Java",
-        "Mobile App Development",
-        "Software Engineering"
-      ],
-      "score": 60,
-      "reason": "Projet techniquement intéressant en IA, vision par ordinateur et développement applicatif Android, avec un budget conséquent de 3 000–5 000 $. Il impose cependant des contraintes géographiques et une expertise Android native très spécifique, éloignées du profil backend Python/Node privilégié."
-    },
-    {
-      "id": "freelancer:/projects/ai-automation/whatsapp-order-automation",
-      "source": "freelancer",
-      "title": "AI WhatsApp Order Automation",
-      "url": "https://www.freelancer.com/projects/ai-automation/whatsapp-order-automation",
-      "budget": "$219",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "Accounting",
-        "AI Automation",
-        "AI Chatbot",
-        "AI Development",
-        "AI Integration",
-        "AI Model Development",
-        "AI Workflow Automation",
-        "API Integration",
-        "Automation",
-        "Google Sheets"
-      ],
-      "score": 58,
-      "reason": "Forte composante API, automatisation, extraction LLM et intégrations métier, mais le périmètre est extrêmement large et dépend de WhatsApp, de systèmes comptables et d’un workflow humain. Le budget de 219 $ est manifestement insuffisant pour une solution end-to-end fiable."
-    },
-    {
-      "id": "freelancer:/projects/saas-partner-referral-system-fix",
-      "source": "freelancer",
-      "title": "B2B SaaS Partner Referral System",
-      "url": "https://www.freelancer.com/projects/saas-partner-referral-system-fix",
-      "budget": "$308",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "B2B Marketing",
-        "Full Stack Development",
-        "HTML",
-        "PHP",
-        "PostgreSQL",
-        "SaaS Development",
-        "Software Architecture",
-        "Typescript",
-        "Vite",
-        "Website Design"
-      ],
-      "score": 55,
-      "reason": "Mission de développement full-stack bien spécifiée sur une stack TypeScript/NestJS/PostgreSQL/Stripe, avec logique métier intéressante. Toutefois, le périmètre est important et le budget de 308 $ est largement sous-dimensionné pour une intégration complète en production."
-    },
-    {
-      "id": "freelancer:/projects/go-high-level/secure-ghl-forms-supabase-crm",
-      "source": "freelancer",
-      "title": "Secure GHL Forms to Supabase CRM",
-      "url": "https://www.freelancer.com/projects/go-high-level/secure-ghl-forms-supabase-crm",
-      "budget": "$50",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "GoHighLevel",
-        "HTML",
+        "Database Management",
         "JavaScript",
         "MySQL",
+        "Node.js",
         "PHP",
-        "REST API",
-        "Supabase"
-      ],
-      "score": 55,
-      "reason": "Intégration API/webhooks et backend TypeScript pertinente, avec un brief relativement précis sur la sécurité et la détection de doublons. Le budget de 50 $ est cependant incompatible avec une intégration financière sécurisée et documentée."
-    },
-    {
-      "id": "freelancer:/projects/ios/ios-racing-challenge-leaderboard-app",
-      "source": "freelancer",
-      "title": "iOS Racing Challenge Leaderboard App",
-      "url": "https://www.freelancer.com/projects/ios/ios-racing-challenge-leaderboard-app",
-      "budget": "$306",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "API Integration",
-        "iOS",
-        "iPhone",
-        "Mobile App Development",
-        "Objective C",
-        "Swift",
-        "SwiftUI",
-        "Xcode"
-      ],
-      "score": 48,
-      "reason": "Le projet implique des intégrations API et une logique de classement temps réel, mais il exige une application iOS native et six flux bookmaker potentiellement complexes. Le budget de 306 $ est très faible pour le périmètre et la fiabilité attendue."
-    },
-    {
-      "id": "freelancer:/projects/android-app-development/attendance-system-development",
-      "source": "freelancer",
-      "title": "AI Attendance System Development",
-      "url": "https://www.freelancer.com/projects/android-app-development/attendance-system-development",
-      "budget": "$409",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "Android",
-        "Android App Development",
-        "API Development",
-        "Facial Recognition",
-        "iPhone",
-        "Mobile App Development",
-        "PHP",
+        "Python",
+        "Vue.js",
         "Web Development"
       ],
-      "score": 45,
-      "reason": "Le projet comporte du backend, des APIs et de la reconnaissance faciale, mais il s’agit d’une application Android/web très vaste incluant géolocalisation, rôles, rapports et déploiement. Le budget de 409 $ est très insuffisant pour ce niveau de complexité."
+      "score": 34,
+      "reason": "Le projet comporte du développement full-stack, une logique temps réel, une base de données et un espace administrateur clairement décrits. Le budget de 16 $ est cependant totalement incompatible avec le périmètre demandé."
     },
     {
-      "id": "freelancer:/projects/android-app-development/one-tap-android-accessibility-activation",
-      "source": "freelancer",
-      "title": "One-Tap Android Accessibility Activation",
-      "url": "https://www.freelancer.com/projects/android-app-development/one-tap-android-accessibility-activation",
-      "budget": "$2314",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "Android",
-        "Android App Development",
-        "Android SDK",
-        "Java",
-        "Kotlin",
-        "Mobile App Development",
-        "Mobile Development"
-      ],
-      "score": 35,
-      "reason": "Il s’agit surtout d’une fonctionnalité Android système très spécifique, avec un objectif potentiellement impossible ou fortement restreint par Android 16 et les paramètres de sécurité. La mission est peu alignée avec le développement backend/API et sa faisabilité doit être démontrée avant toute candidature."
-    },
-    {
-      "id": "freelancer:/projects/google-sheets/mobile-crm-flow-for-showroom",
-      "source": "freelancer",
-      "title": "Mobile CRM Flow for Showroom",
-      "url": "https://www.freelancer.com/projects/google-sheets/mobile-crm-flow-for-showroom",
-      "budget": "$22",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "App Development",
-        "CRM",
-        "Database Management",
-        "Google Sheets"
-      ],
-      "score": 25,
-      "reason": "Le brief est détaillé et implique un peu de développement Apps Script/CRM, mais le périmètre couvre une application métier complète avec rôles, historiques, rapports et tableaux de bord. Le budget de 22 $ est irréaliste et la solution est davantage orientée outil no-code que développement logiciel classique."
-    },
-    {
-      "id": "freelancer:/projects/google-sheets/build-mobile-crm-flow-web",
-      "source": "freelancer",
-      "title": "Build Mobile CRM Flow Web App",
-      "url": "https://www.freelancer.com/projects/google-sheets/build-mobile-crm-flow-web",
-      "budget": "$85",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "AppSheet Development",
-        "CRM",
-        "Database Management",
-        "Google Sheets",
-        "Mobile App Development"
-      ],
-      "score": 0,
-      "reason": ""
-    },
-    {
-      "id": "freelancer:/projects/backend-development/dairy-collection-tracking-app",
-      "source": "freelancer",
-      "title": "Dairy Collection Tracking App Development",
-      "url": "https://www.freelancer.com/projects/backend-development/dairy-collection-tracking-app",
-      "budget": "$245",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "Android",
-        "API Development",
-        "Backend Development",
-        "Database Management",
-        "Frontend Development",
-        "iPhone",
-        "Mobile App Development"
-      ],
-      "score": 0,
-      "reason": ""
-    },
-    {
-      "id": "freelancer:/projects/api-integration/indeed-zoho-recruit-integration",
-      "source": "freelancer",
-      "title": "Indeed–Zoho Recruit Integration",
-      "url": "https://www.freelancer.com/projects/api-integration/indeed-zoho-recruit-integration",
-      "budget": "$266",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "API Integration",
-        "Automation",
-        "Cloud Computing",
-        "CRM",
-        "Documentation",
-        "Email Marketing",
-        "PHP",
-        "Salesforce.com",
-        "Troubleshooting",
-        "Zoho"
-      ],
-      "score": 0,
-      "reason": ""
-    },
-    {
-      "id": "freelancer:/projects/android-app-development/build-scalable-gujarat-mock-test",
-      "source": "freelancer",
-      "title": "Build Scalable Gujarat Mock Test App",
-      "url": "https://www.freelancer.com/projects/android-app-development/build-scalable-gujarat-mock-test",
-      "budget": "$185",
-      "offers": null,
-      "views": null,
-      "tags": [
-        "AI App Development",
-        "Android App Development"
-      ],
-      "score": 0,
-      "reason": ""
-    },
-    {
-      "id": "codeur:493639",
+      "id": "codeur:493726",
       "source": "codeur",
-      "title": "Personnalisation de lunettes connectées avec ChatGPT ou Claude AI",
-      "url": "https://www.codeur.com/projects/493639-personnalisation-de-lunettes-connectees-avec-chatgpt-ou-claude-ai",
-      "budget": "500 € à 1 000 €",
-      "offers": 15,
-      "views": "4560 Vues",
+      "title": "Recherche développeur",
+      "url": "https://www.codeur.com/projects/493726-recherche-developpeur",
+      "budget": "Moins de 500 €",
+      "offers": 36,
+      "views": "783 Vues",
       "tags": [
         "Développement spécifique",
-        "ChatGPT",
-        "IoT"
+        "Application mobile",
+        "Full-stack"
       ],
-      "score": 0,
-      "reason": ""
+      "score": 33,
+      "reason": "Le développement d’une application financière web/mobile offline est potentiellement pertinent, mais la description est très vague et le budget inférieur à 500 € est faible. Les 36 offres indiquent également une concurrence élevée."
+    },
+    {
+      "id": "freelancer:/projects/flutter/medibookhome-web-apps",
+      "source": "freelancer",
+      "title": "MediBookHome Web and Apps",
+      "url": "https://www.freelancer.com/projects/flutter/medibookhome-web-apps",
+      "budget": "$301",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android App Development",
+        "Dart",
+        "Flutter",
+        "Full Stack Development",
+        "Mobile App Development",
+        "Next.js",
+        "Payment Gateway Integration",
+        "PostgreSQL",
+        "Supabase",
+        "Vercel"
+      ],
+      "score": 32,
+      "reason": "Le projet implique un vrai développement logiciel, des APIs, des paiements, des tests et de l’automatisation, mais le périmètre est gigantesque avec deux applications natives et plusieurs portails. Le budget de 301 $ est manifestement irréaliste, ce qui constitue un signal très défavorable."
     }
   ]
 }
