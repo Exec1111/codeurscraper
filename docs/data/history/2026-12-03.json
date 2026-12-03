@@ -1,0 +1,431 @@
+{
+  "generated_at": "2026-12-03T04:32:32.841710+00:00",
+  "new_listings_scanned": 301,
+  "missions": [
+    {
+      "id": "freelancer:/projects/ai-chatbot/openai-powered-support-chatbot",
+      "source": "freelancer",
+      "title": "OpenAI-Powered Support Chatbot -- 2",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/openai-powered-support-chatbot",
+      "budget": "$943",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Development",
+        "JavaScript",
+        "Natural Language Processing",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "OpenAI",
+        "Pinecone",
+        "Prompt Engineering",
+        "Python"
+      ],
+      "score": 85,
+      "reason": "Mission très alignée avec la recherche : RAG, OpenAI, base vectorielle et développement Python/Node.js, avec un brief et des critères d’acceptation précis. Le budget de 943 $ est un peu inférieur à la préférence, mais reste relativement cohérent pour un premier milestone."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/oauth-email-api-for",
+      "source": "freelancer",
+      "title": "OAuth2 Email API for M365/D365",
+      "url": "https://www.freelancer.com/projects/api-developmet/oauth-email-api-for",
+      "budget": "$421",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Azure",
+        "C# Programming",
+        "Microsoft",
+        "Microsoft Azure",
+        "OAuth",
+        "RESTful",
+        "Software Architecture",
+        "VB.NET"
+      ],
+      "score": 72,
+      "reason": "Mission technique claire et pertinente autour d’une API REST, OAuth2, Microsoft 365/Dynamics 365 et intégrations backend. Le budget de 421 $ est bas pour les exigences de sécurité, de compatibilité et de validation, ce qui limite la note."
+    },
+    {
+      "id": "freelancer:/projects/google-sheets/web-scrolling-data-mining-google",
+      "source": "freelancer",
+      "title": "Web scrolling and data mining on Google sheet and auomation mail service",
+      "url": "https://www.freelancer.com/projects/google-sheets/web-scrolling-data-mining-google",
+      "budget": "$125",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Data Collection",
+        "Data Mining",
+        "Data Processing",
+        "Excel",
+        "Google Sheets",
+        "PHP",
+        "Web Scraping"
+      ],
+      "score": 68,
+      "reason": "Très bon alignement avec le scraping, l’automatisation, le traitement de données et l’export vers Google Sheets/Excel, avec un besoin relativement bien décrit. Le budget de 125 $ paraît faible pour gérer le scraping quotidien, les limitations d’accès et l’envoi automatisé."
+    },
+    {
+      "id": "freelancer:/projects/crm/custom-crm-property-platform",
+      "source": "freelancer",
+      "title": "Custom CRM & Property Platform",
+      "url": "https://www.freelancer.com/projects/crm/custom-crm-property-platform",
+      "budget": "$549",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "CRM",
+        "Database Management",
+        "JavaScript",
+        "MySQL",
+        "Node.js",
+        "PHP",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 66,
+      "reason": "Bon alignement avec le développement backend, les API, l’automatisation des canaux de messagerie et les bases de données, avec un brief assez détaillé. Toutefois, le périmètre est important et le budget de 549 $ est très faible pour un CRM déployé avec intégrations et support post-lancement."
+    },
+    {
+      "id": "freelancer:/projects/visual-studio/opc-data-logger",
+      "source": "freelancer",
+      "title": "C# OPC DA Data Logger",
+      "url": "https://www.freelancer.com/projects/visual-studio/opc-data-logger",
+      "budget": "$232",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "C# Programming",
+        "C++ Programming",
+        "Data Visualization",
+        "Database Management",
+        "Software Architecture",
+        "Software Development",
+        "Visual Studio"
+      ],
+      "score": 64,
+      "reason": "Application C# clairement spécifiée avec acquisition de données OPC, reconnexion, chiffrement et historique, ce qui constitue un vrai développement logiciel. Le budget de 232 $ est cependant faible pour une intégration industrielle et une interface WinForms complète."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/real-time-bus-tracking-mvp",
+      "source": "freelancer",
+      "title": "Real-Time Bus Tracking MVP",
+      "url": "https://www.freelancer.com/projects/api-developmet/real-time-bus-tracking-mvp",
+      "budget": "$234",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "Backend Development",
+        "JavaScript",
+        "Mobile App Development",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 63,
+      "reason": "Bon sujet backend/API avec ingestion GPS, WebSockets, carte temps réel et gestion de plusieurs utilisateurs, décrit avec des critères mesurables. Le budget de 234 $ reste très bas pour un système temps réel déployable supportant 200 utilisateurs."
+    },
+    {
+      "id": "freelancer:/projects/nodejs/jarvis-style-mac-home-assistant",
+      "source": "freelancer",
+      "title": "Jarvis-Style Mac Home Assistant",
+      "url": "https://www.freelancer.com/projects/nodejs/jarvis-style-mac-home-assistant",
+      "budget": "$256",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Git",
+        "HomeKit",
+        "Mac OS",
+        "Natural Language Processing",
+        "Node.js",
+        "Python",
+        "Swift"
+      ],
+      "score": 62,
+      "reason": "Le projet correspond bien à l’IA, aux intégrations API, à Python/Node.js et à l’automatisation d’un poste et d’objets connectés. Le périmètre fonctionnel et les exigences de fiabilité sont toutefois élevés au regard du budget de 256 $."
+    },
+    {
+      "id": "freelancer:/projects/database-administration/custom-gang-focused-fivem-server",
+      "source": "freelancer",
+      "title": "Custom Gang-Focused FiveM RP Server",
+      "url": "https://www.freelancer.com/projects/database-administration/custom-gang-focused-fivem-server",
+      "budget": "$1957",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Administration",
+        "Database Management",
+        "Database Programming",
+        "Game Development",
+        "Java",
+        "JavaScript",
+        "Lua",
+        "MySQL"
+      ],
+      "score": 57,
+      "reason": "Le budget de 1 957 $ est nettement plus cohérent et la mission comporte du développement serveur, des scripts Lua/JavaScript, une base de données et des intégrations. Elle reste toutefois très orientée jeu vidéo/FiveM plutôt que backend, API, IA ou automatisation générale."
+    },
+    {
+      "id": "freelancer:/projects/api/net-developer-wanted-cryptocurrency",
+      "source": "freelancer",
+      "title": "C#/.NET Developer Wanted – Cryptocurrency Trading Desktop Application",
+      "url": "https://www.freelancer.com/projects/api/net-developer-wanted-cryptocurrency",
+      "budget": "$128",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "Algorithmic Trading",
+        "API",
+        "C# Programming",
+        "C++ Programming",
+        "Cryptocurrency",
+        "Financial Software Development",
+        "Software Architecture",
+        "Software Development",
+        "Visual Studio"
+      ],
+      "score": 56,
+      "reason": "Mission de développement applicatif concrète sur une application C# existante avec intégrations d’API de trading, donc techniquement pertinente. Le budget de 128 $ est toutefois très faible et le domaine crypto ajoute une spécialisation importante."
+    },
+    {
+      "id": "freelancer:/projects/app-development/comprehensive-app-web-development",
+      "source": "freelancer",
+      "title": "Comprehensive App & Web Development",
+      "url": "https://www.freelancer.com/projects/app-development/comprehensive-app-web-development",
+      "budget": "$23392",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "App Development",
+        "HTML",
+        "Mobile App Development",
+        "Node.js",
+        "PostgreSQL",
+        "React Native",
+        "REST API",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 54,
+      "reason": "Le budget annoncé est élevé et le projet couvre bien les API, Node.js, PostgreSQL et le développement applicatif web/mobile. Cependant, le brief est extrêmement vague, le périmètre prétend couvrir presque tous les usages et la formule de paiement conditionnée aux livrables présente un risque important."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/gohighlevel-lead-follow-workflow",
+      "source": "freelancer",
+      "title": "AI GoHighLevel Lead Follow-Up Workflow",
+      "url": "https://www.freelancer.com/projects/ai-automation/gohighlevel-lead-follow-workflow",
+      "budget": "$214",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "AI Strategy",
+        "AI Workflow Automation",
+        "GoHighLevel",
+        "Lead Generation"
+      ],
+      "score": 48,
+      "reason": "Il s’agit d’une automatisation claire de workflow avec déclencheurs, délais, SMS et conditions d’arrêt, mais elle dépend fortement de GoHighLevel et comporte peu de développement logiciel ou d’IA véritable. Le budget de 214 $ est cohérent seulement pour un workflow simple."
+    },
+    {
+      "id": "freelancer:/projects/embedded-systems/virtualbox-toolchain-for",
+      "source": "freelancer",
+      "title": "VirtualBox Toolchain for ES2832",
+      "url": "https://www.freelancer.com/projects/embedded-systems/virtualbox-toolchain-for",
+      "budget": "$128",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Debugging",
+        "Documentation",
+        "Embedded Systems",
+        "Firmware Development",
+        "Programming",
+        "Scripting",
+        "Software Development"
+      ],
+      "score": 44,
+      "reason": "La mission demande du scripting et du développement embarqué avec une automatisation de compilation et de flash, mais elle est éloignée des domaines privilégiés Python/Node/IA/API. Le budget de 128 $ est faible pour fournir une toolchain complète et reproductible."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/build-gym-whatsapp-automation",
+      "source": "freelancer",
+      "title": "Build Gym WhatsApp AI Automation",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/build-gym-whatsapp-automation",
+      "budget": "$43",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "Automation",
+        "Google Sheets",
+        "Graphic Design",
+        "HTML",
+        "n8n",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 43,
+      "reason": "Le sujet est pertinent pour l’automatisation, n8n, WhatsApp et OpenAI, avec des fonctionnalités concrètes. Néanmoins, 43 $ est totalement disproportionné pour une intégration complète et la présence d’un numéro WhatsApp dans l’annonce est un signal de faible qualité."
+    },
+    {
+      "id": "freelancer:/projects/web-development/forex-trading-dashboard",
+      "source": "freelancer",
+      "title": "AI Forex Trading Dashboard",
+      "url": "https://www.freelancer.com/projects/web-development/forex-trading-dashboard",
+      "budget": "$189",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Visualization",
+        "FastAPI",
+        "Java",
+        "JavaScript",
+        "Next.js",
+        "Python",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 43,
+      "reason": "Le projet implique Python/FastAPI, WebSockets, API de marché et visualisation temps réel, mais le périmètre est large et la logique IA reste peu définie. Le budget de 189 $ est très insuffisant pour un dashboard de trading fiable."
+    },
+    {
+      "id": "freelancer:/projects/web-development/forex-trading-dashboard",
+      "source": "freelancer",
+      "title": "AI Forex Trading Dashboard",
+      "url": "https://www.freelancer.com/projects/web-development/forex-trading-dashboard",
+      "budget": "$189",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Visualization",
+        "FastAPI",
+        "Java",
+        "JavaScript",
+        "Next.js",
+        "Python",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 43,
+      "reason": "Le projet implique Python/FastAPI, WebSockets, API de marché et visualisation temps réel, mais le périmètre est large et la logique IA reste peu définie. Le budget de 189 $ est très insuffisant pour un dashboard de trading fiable."
+    },
+    {
+      "id": "freelancer:/projects/automation/gmail-email-pdf-automation",
+      "source": "freelancer",
+      "title": "Gmail Email-to-PDF Automation",
+      "url": "https://www.freelancer.com/projects/automation/gmail-email-pdf-automation",
+      "budget": "$10",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "Python",
+        "Scripting",
+        "Windows Server"
+      ],
+      "score": 42,
+      "reason": "Le besoin est bien défini et correspond à une petite automatisation Python/API Gmail, mais la gestion de nombreux formats de pièces jointes et d’un serveur Windows complexifie le travail. Le budget de 10 $ est un signal très défavorable et probablement non viable."
+    },
+    {
+      "id": "freelancer:/projects/database-management/access-database-upgrade-usability",
+      "source": "freelancer",
+      "title": "Access Database Upgrade and Usability Improvement",
+      "url": "https://www.freelancer.com/projects/database-management/access-database-upgrade-usability",
+      "budget": "$489",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Visualization",
+        "Database Development",
+        "Database Management",
+        "Database Programming",
+        "Microsoft Access",
+        "SQL",
+        "Usability Testing"
+      ],
+      "score": 39,
+      "reason": "La mission est claire et le budget de 489 $ est plus crédible, mais elle relève surtout de Microsoft Access, de migration et de mise en forme de rapports plutôt que de développement logiciel backend/API. Elle correspond donc peu aux technologies et domaines recherchés."
+    },
+    {
+      "id": "freelancer:/projects/angular-js/companion-rental-platform-build",
+      "source": "freelancer",
+      "title": "Companion Rental Platform Build",
+      "url": "https://www.freelancer.com/projects/angular-js/companion-rental-platform-build",
+      "budget": "$262",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "Laravel",
+        "Mobile App Development",
+        "PHP",
+        "UI / User Interface",
+        "User Experience Research",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 35,
+      "reason": "Le projet contient du développement web/mobile, des paiements, du chat et des contrôles de sécurité, mais son périmètre est très important et peu compatible avec le budget de 262 $. Il ne cible pas particulièrement les domaines techniques privilégiés."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/event-ticketing-website-build",
+      "source": "freelancer",
+      "title": "Event Ticketing Website Build",
+      "url": "https://www.freelancer.com/projects/full-stack-development/event-ticketing-website-build",
+      "budget": "$121",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "CSS",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 31,
+      "reason": "Il s’agit bien de développement full-stack avec paiements, gestion de sièges, QR codes et panneau d’administration. Cependant, le budget de 121 $ est largement insuffisant pour une billetterie fiable avec disponibilité temps réel et interface de sélection de places."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/full-abdm-integration-for-hmis",
+      "source": "freelancer",
+      "title": "Full ABDM Integration for HMIS",
+      "url": "https://www.freelancer.com/projects/api-developmet/full-abdm-integration-for-hmis",
+      "budget": "$75",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon Web Services",
+        "API Development",
+        "API Integration",
+        "Data Integration",
+        "Healthcare Software",
+        "MySQL",
+        "Node.js",
+        "React.js",
+        "REST API",
+        "Software Testing"
+      ],
+      "score": 30,
+      "reason": "L’intégration d’API, de FHIR et de workflows de consentement est techniquement intéressante, mais le périmètre réglementaire M1-M4 est extrêmement complexe. Le budget de 75 $ est manifestement irréaliste pour une mise en production hospitalière."
+    }
+  ]
+}
