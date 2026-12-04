@@ -1,0 +1,423 @@
+{
+  "generated_at": "2026-12-04T05:42:40.510570+00:00",
+  "new_listings_scanned": 310,
+  "missions": [
+    {
+      "id": "codeur:493941",
+      "source": "codeur",
+      "title": "Migration WinDev / HFSQL vers ASP.NET Core / Blazor / SQL Server",
+      "url": "https://www.codeur.com/projects/493941-migration-windev-hfsql-vers-asp-net-core-blazor-sql-server",
+      "budget": "10 000 € et plus",
+      "offers": 12,
+      "views": "1138 Vues",
+      "tags": [
+        "Développement spécifique",
+        "Windev, Webdev",
+        ".NET"
+      ],
+      "score": 88,
+      "reason": "Mission de développement logiciel très claire, techniquement riche et bien rémunérée, avec migration applicative, API potentielle et reprise de données. Elle correspond toutefois surtout à l’écosystème C#/.NET et exige une double expertise WinDev assez spécialisée."
+    },
+    {
+      "id": "freelancer:/projects/php/website-change-monitoring-scraper",
+      "source": "freelancer",
+      "title": "Website Change Monitoring Scraper",
+      "url": "https://www.freelancer.com/projects/php/website-change-monitoring-scraper",
+      "budget": "$374",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "PHP",
+        "Software Architecture",
+        "Web Scraping",
+        "Website Design"
+      ],
+      "score": 72,
+      "reason": "Le besoin de scraping et de suivi de modifications est clairement défini et correspond directement aux compétences recherchées. Le budget de 374 $ reste toutefois modeste pour gérer plusieurs types de changements et d’alertes."
+    },
+    {
+      "id": "freelancer:/projects/solidity/smart-contract-compilation-fix",
+      "source": "freelancer",
+      "title": "Smart Contract Compilation Fix",
+      "url": "https://www.freelancer.com/projects/solidity/smart-contract-compilation-fix",
+      "budget": "$377",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Blockchain",
+        "Ethereum",
+        "Hardhat",
+        "JavaScript",
+        "Node.js",
+        "Smart Contracts",
+        "Solidity",
+        "Typescript"
+      ],
+      "score": 72,
+      "reason": "Tâche de développement précise et probablement de taille limitée, avec critères d’acceptation clairs et documentation attendue. Le domaine blockchain est spécialisé, mais le budget de 377 $ est cohérent si le problème reste effectivement ponctuel."
+    },
+    {
+      "id": "freelancer:/projects/javascript/updating-asp-net-web-forms-40849216",
+      "source": "freelancer",
+      "title": "Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - Only Bid if your a senior full stack dev - Don't waste my time FIXED PRICE",
+      "url": "https://www.freelancer.com/projects/javascript/updating-asp-net-web-forms-40849216",
+      "budget": "$567",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "ASP.NET",
+        "Backend Development",
+        "CSS",
+        "Database Administration",
+        "Frontend Development",
+        "Full Stack Development",
+        "HTML",
+        "JavaScript",
+        "VB.NET"
+      ],
+      "score": 70,
+      "reason": "Mission de développement full-stack très détaillée, avec modernisation d’une application existante, backend, base SQL, sécurité et responsive design. Le budget de 567 $ paraît néanmoins faible au regard de l’audit et de l’ampleur du périmètre."
+    },
+    {
+      "id": "freelancer:/projects/database-management/crm-contact-management-overhaul",
+      "source": "freelancer",
+      "title": "CRM Contact Management Overhaul",
+      "url": "https://www.freelancer.com/projects/database-management/crm-contact-management-overhaul",
+      "budget": "$104",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "CRM",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 65,
+      "reason": "Brief clair et directement orienté développement applicatif, avec API, recherche tolérante, optimisation SQL et composants frontend. Le budget de 104 $ est bas, mais le périmètre semble potentiellement limité à une fonctionnalité ciblée."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/hellodoctor-android-app-development",
+      "source": "freelancer",
+      "title": "HelloDoctor Android App Development",
+      "url": "https://www.freelancer.com/projects/android-app-development/hellodoctor-android-app-development",
+      "budget": "$1032",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "API Integration",
+        "Backend Development",
+        "Hybrid App",
+        "iPhone",
+        "JavaScript",
+        "Mobile App Development",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 65,
+      "reason": "Mission applicative complète et bien spécifiée, avec intégrations API, paiements, vidéo, notifications et backend existant, pour un budget supérieur à 1 000 $. Le périmètre reste très vaste et principalement orienté mobile Android plutôt que Python, Node.js ou IA."
+    },
+    {
+      "id": "freelancer:/projects/natural-language-processing/retail-nlp-maintenance-patterns",
+      "source": "freelancer",
+      "title": "Retail NLP Maintenance & Patterns",
+      "url": "https://www.freelancer.com/projects/natural-language-processing/retail-nlp-maintenance-patterns",
+      "budget": "$61",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Management",
+        "Data Mining",
+        "Data Processing",
+        "Database Administration",
+        "Java",
+        "Machine Learning (ML)",
+        "Natural Language Processing",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "Le travail combine Python, NLP, analyse de données et maintenance applicative avec un brief particulièrement détaillé. Le budget annoncé de 61 $ est toutefois très faible et la mission inclut une part importante de support et d’administration."
+    },
+    {
+      "id": "codeur:493945",
+      "source": "codeur",
+      "title": "Application web mobile aide développement payer a l'heure",
+      "url": "https://www.codeur.com/projects/493945-application-web-mobile-aide-developpement-payer-a-l-heure",
+      "budget": "Moins de 200 €/jour",
+      "offers": 19,
+      "views": "505 Vues",
+      "tags": [
+        "Développement spécifique",
+        "Full-stack",
+        "Application mobile"
+      ],
+      "score": 55,
+      "reason": "Il s’agit bien d’accompagnement au développement, de correction de bugs et d’intégration de fonctionnalités, avec une communication francophone. Le brief reste très général, le budget est bas et la concurrence approche déjà le seuil défavorable."
+    },
+    {
+      "id": "freelancer:/projects/workflow-automation/tally-prime-workflow-customization",
+      "source": "freelancer",
+      "title": "Tally Prime Workflow Customization",
+      "url": "https://www.freelancer.com/projects/workflow-automation/tally-prime-workflow-customization",
+      "budget": "$208",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Software Development",
+        "Workflow Automation"
+      ],
+      "score": 55,
+      "reason": "Le besoin d’automatisation métier et de développement TDL est précis et comporte une vraie logique applicative. La technologie est très spécifique et le budget de 208 $ semble faible pour une personnalisation complète et fiable de Tally."
+    },
+    {
+      "id": "freelancer:/projects/database-management/scale-telegram-bot-storage",
+      "source": "freelancer",
+      "title": "Scale Telegram Bot Storage",
+      "url": "https://www.freelancer.com/projects/database-management/scale-telegram-bot-storage",
+      "budget": "$97",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "Database Management",
+        "Docker",
+        "JavaScript",
+        "MySQL",
+        "Performance Tuning",
+        "PHP",
+        "PostgreSQL",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "La mission comporte du développement backend, de l’architecture de stockage, de la migration et des tests de performance. Le budget de 97 $ est cependant très faible pour garantir une migration sans perte et une capacité multipliée par dix."
+    },
+    {
+      "id": "freelancer:/projects/react-native/react-java-booking-app",
+      "source": "freelancer",
+      "title": "React & Java Booking App",
+      "url": "https://www.freelancer.com/projects/react-native/react-java-booking-app",
+      "budget": "$258",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "Backend Development",
+        "Frontend Development",
+        "Java",
+        "JavaScript",
+        "Mobile App Development",
+        "React Native"
+      ],
+      "score": 45,
+      "reason": "Le projet est un vrai développement logiciel avec application mobile, backend Java, API, authentification et paiements. Le budget de 258 $ est toutefois très faible pour une architecture complète et une publication sur deux stores."
+    },
+    {
+      "id": "freelancer:/projects/scrapy/high-volume-people-data-scraper",
+      "source": "freelancer",
+      "title": "High Volume People Data Scraper",
+      "url": "https://www.freelancer.com/projects/scrapy/high-volume-people-data-scraper",
+      "budget": "$405",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Data Extraction",
+        "Data Processing",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Scrapy",
+        "Software Architecture",
+        "Web Development",
+        "Web Scraping"
+      ],
+      "score": 35,
+      "reason": "La mission est techniquement précise et correspond au scraping Python/Node.js à grande échelle. Elle porte cependant sur la collecte massive de données personnelles sensibles, avec contournement d’anti-bot, pour un budget très faible de 405 $."
+    },
+    {
+      "id": "freelancer:/projects/python/build-gis-survey-platform",
+      "source": "freelancer",
+      "title": "Build AI GIS Survey Platform",
+      "url": "https://www.freelancer.com/projects/python/build-gis-survey-platform",
+      "budget": "$141",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "AI Model Development",
+        "AI Text-to-text",
+        "Cartography & Maps",
+        "Django",
+        "Geolocation",
+        "Geospatial",
+        "HTML5",
+        "Python",
+        "Web Development"
+      ],
+      "score": 35,
+      "reason": "Le projet combine Python, IA/LLM, géospatial et application web avec un besoin fonctionnel compréhensible. Le budget de 141 $ est totalement disproportionné pour une plateforme complète avec cartographie, administration et analyse multilingue."
+    },
+    {
+      "id": "freelancer:/projects/javascript/complete-neela-speak-onboarding-flow",
+      "source": "freelancer",
+      "title": "Complete Neela Speak Onboarding Flow",
+      "url": "https://www.freelancer.com/projects/javascript/complete-neela-speak-onboarding-flow",
+      "budget": "$45",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Audio Processing",
+        "Frontend Development",
+        "JavaScript",
+        "OpenAI Codex",
+        "React Native",
+        "Software Development",
+        "Typescript",
+        "Web Application Audit",
+        "WebRTC",
+        "Windows API"
+      ],
+      "score": 35,
+      "reason": "Le projet utilise JavaScript, TypeScript, API OpenAI, WebRTC et une application vocale existante, ce qui est pertinent techniquement. Le budget de 45 $ est toutefois très faible pour un parcours complet avec audio, tests mobile et intégration au produit."
+    },
+    {
+      "id": "freelancer:/projects/web-development/multi-service-online-recharge-portal",
+      "source": "freelancer",
+      "title": "Multi Service Online Recharge Portal",
+      "url": "https://www.freelancer.com/projects/web-development/multi-service-online-recharge-portal",
+      "budget": "$254",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "HTML",
+        "Laravel",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 35,
+      "reason": "Le projet implique du développement web, des API, des paiements et un back-office, avec un brief fonctionnel assez clair. Le budget de 254 $ est beaucoup trop faible pour les intégrations télécom, utilitaires, paiement sécurisé et exigences de conformité."
+    },
+    {
+      "id": "freelancer:/projects/python/custom-intraday-screener-build",
+      "source": "freelancer",
+      "title": "Custom Intraday Screener Build",
+      "url": "https://www.freelancer.com/projects/python/custom-intraday-screener-build",
+      "budget": "$82",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "FastAPI",
+        "HTML",
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 30,
+      "reason": "Le projet utilise Python, API et dashboard temps réel, mais le périmètre est important et lié au trading, avec un budget irréaliste de 82 $. L’intégration à Groww et l’envoi d’ordres ajoutent aussi des incertitudes techniques."
+    },
+    {
+      "id": "freelancer:/projects/deep-learning/search-for-novel-drugs",
+      "source": "freelancer",
+      "title": "AI Search for Novel Drugs",
+      "url": "https://www.freelancer.com/projects/deep-learning/search-for-novel-drugs",
+      "budget": "$221",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Mining",
+        "Deep Learning",
+        "Machine Learning (ML)",
+        "Python",
+        "Pytorch",
+        "Reinforcement Learning",
+        "Statistics",
+        "Tensorflow"
+      ],
+      "score": 30,
+      "reason": "Le projet correspond bien à Python, machine learning et IA, avec un objectif techniquement intéressant et un brief relativement structuré. Le périmètre scientifique est immense et le budget de 221 $ est incompatible avec un pipeline de recherche reproductible sérieux."
+    },
+    {
+      "id": "freelancer:/projects/pine-script/gold-analysis-livestream-automation",
+      "source": "freelancer",
+      "title": "24/7 Gold Analysis Livestream Automation -- 2",
+      "url": "https://www.freelancer.com/projects/pine-script/gold-analysis-livestream-automation",
+      "budget": "$187",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "After Effects",
+        "AI Agents",
+        "Animation",
+        "Audio Services",
+        "Automation",
+        "Cloud Computing",
+        "Pine Script",
+        "Python",
+        "Voice Talent"
+      ],
+      "score": 25,
+      "reason": "La mission contient de l’automatisation Python et de l’IA, mais elle est très large et principalement orientée streaming, VPS, OBS et supervision d’infrastructure. Le budget de 187 $ est irréaliste pour ce périmètre et le volet trading augmente le risque."
+    },
+    {
+      "id": "freelancer:/projects/web-scraping/usd-max-bid-add-amazon",
+      "source": "freelancer",
+      "title": "10 usd max bid - add amazon uk price to spreedsheet for my ebay products",
+      "url": "https://www.freelancer.com/projects/web-scraping/usd-max-bid-add-amazon",
+      "budget": "$21",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon",
+        "Data Analysis",
+        "Data Entry",
+        "Data Management",
+        "Data Processing",
+        "eBay",
+        "Excel",
+        "Web Scraping"
+      ],
+      "score": 25,
+      "reason": "Il s’agit d’un petit script de scraping ou d’automatisation potentiellement pertinent, mais le budget maximal de 21 $ est extrêmement faible. La recherche de prix Amazon pour des centaines d’articles peut en outre poser des problèmes de fiabilité et de blocage."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/full-stack-developer-needed-for-40849707",
+      "source": "freelancer",
+      "title": "Full-Stack Developer Needed for Existing Web Application Customization & Feature Updates",
+      "url": "https://www.freelancer.com/projects/full-stack-development/full-stack-developer-needed-for-40849707",
+      "budget": "$22",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Frontend Development",
+        "Full Stack Development",
+        "HTML",
+        "JavaScript",
+        "Laravel",
+        "MySQL",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "Le besoin concerne bien du développement full-stack, des API et une base de données, mais le brief reste générique et le budget de 22 $ est manifestement insuffisant. La présence de WordPress réduit également l’adéquation avec une mission logicielle technique bien valorisée."
+    }
+  ]
+}
