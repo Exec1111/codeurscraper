@@ -1,0 +1,421 @@
+{
+  "generated_at": "2026-12-05T13:58:39.568379+00:00",
+  "new_listings_scanned": 307,
+  "missions": [
+    {
+      "id": "freelancer:/projects/desktop-application/windows-desktop-app-for-existing",
+      "source": "freelancer",
+      "title": "Windows Desktop App for Existing Python Audio Engine (Music Leveling)",
+      "url": "https://www.freelancer.com/projects/desktop-application/windows-desktop-app-for-existing",
+      "budget": "$4241",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Desktop Application",
+        "NumPy",
+        "Python",
+        "SciPy",
+        "Software Development",
+        "Windows Desktop"
+      ],
+      "score": 95,
+      "reason": "Mission très bien cadrée, fortement orientée développement Python et application desktop, avec un budget de 4 000 à 5 000 $ cohérent et des jalons clairement définis. Le test initial est rémunéré, ce qui renforce le sérieux de la proposition."
+    },
+    {
+      "id": "freelancer:/projects/data-visualization/python-patient-voltage-data",
+      "source": "freelancer",
+      "title": "Python Patient Voltage Data Visualization",
+      "url": "https://www.freelancer.com/projects/data-visualization/python-patient-voltage-data",
+      "budget": "$202",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Visualization",
+        "Machine Learning (ML)",
+        "Pandas",
+        "Python",
+        "Software Architecture",
+        "Statistical Analysis",
+        "Statistics"
+      ],
+      "score": 73,
+      "reason": "Mission Python bien délimitée, avec pandas, visualisation, seuils d'alerte et livrables réutilisables. Le budget de 202 $ est modeste mais cohérent pour un script ou notebook de petite taille, et le brief est suffisamment précis."
+    },
+    {
+      "id": "freelancer:/projects/telegram-api/fix-telegram-multi-channel-bot",
+      "source": "freelancer",
+      "title": "Fix Telegram Multi-Channel Bot",
+      "url": "https://www.freelancer.com/projects/telegram-api/fix-telegram-multi-channel-bot",
+      "budget": "$346",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "C# Programming",
+        "C++ Programming",
+        "Java",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Telegram API"
+      ],
+      "score": 65,
+      "reason": "Mission claire et directement orientée automatisation Python/API avec un périmètre raisonnablement limité : réparer un bot Telegram et gérer plusieurs types de médias. Le budget de 346 $ est faible mais peut rester cohérent pour un dépannage ciblé, sous réserve de l'état réel du code existant."
+    },
+    {
+      "id": "freelancer:/projects/project-management/home-health-staffing-automation-solution",
+      "source": "freelancer",
+      "title": "Home Health Staffing Automation Solution with Zoho Developer",
+      "url": "https://www.freelancer.com/projects/project-management/home-health-staffing-automation-solution",
+      "budget": "$3474",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Cloud Computing",
+        "Database Management",
+        "Payroll",
+        "Project Management",
+        "Software Development",
+        "System Administration"
+      ],
+      "score": 63,
+      "reason": "La mission présente un vrai besoin d'automatisation métier avec affectation par disponibilité et distance, suivi des visites et calcul de paie. Elle est néanmoins vague sur l'architecture et impose Zoho, ce qui la rend moins attractive qu'une mission backend plus ouverte."
+    },
+    {
+      "id": "freelancer:/projects/project-management/home-health-staffing-automation-solution",
+      "source": "freelancer",
+      "title": "Home Health Staffing Automation Solution with Zoho Developer",
+      "url": "https://www.freelancer.com/projects/project-management/home-health-staffing-automation-solution",
+      "budget": "$3496",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Cloud Computing",
+        "Database Management",
+        "Payroll",
+        "Project Management",
+        "Software Development",
+        "System Administration"
+      ],
+      "score": 63,
+      "reason": "La mission présente un vrai besoin d'automatisation métier avec affectation par disponibilité et distance, suivi des visites et calcul de paie. Elle est néanmoins vague sur l'architecture et impose Zoho, ce qui la rend moins attractive qu'une mission backend plus ouverte."
+    },
+    {
+      "id": "freelancer:/projects/software-development/automated-property-matching-software",
+      "source": "freelancer",
+      "title": "Automated Property Matching Software",
+      "url": "https://www.freelancer.com/projects/software-development/automated-property-matching-software",
+      "budget": "$797",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "C Programming",
+        "C# Programming",
+        "PHP",
+        "Property Management",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 63,
+      "reason": "Besoin simple et pertinent d'automatisation, de filtrage de données et d'intégration WhatsApp, avec un périmètre compréhensible. Le budget de 797 $ est acceptable pour un MVP limité, mais le brief ne précise ni les sources de biens ni l'architecture attendue."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/build-claude-powered-office-automation",
+      "source": "freelancer",
+      "title": "Build Claude-Powered Office Automation Platform",
+      "url": "https://www.freelancer.com/projects/ai-agents/build-claude-powered-office-automation",
+      "budget": "$1613",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "API Integration",
+        "Excel",
+        "Google Sheets",
+        "LLM Integration",
+        "n8n",
+        "Python",
+        "Software Architecture",
+        "Web Scraping"
+      ],
+      "score": 58,
+      "reason": "Mission très pertinente sur l'automatisation, Python, intégrations API, LLM, scraping autorisé et traitement documentaire. Le périmètre est cependant extrêmement large et transversal au regard du budget de 1 613 $, avec un risque élevé de sous-estimation."
+    },
+    {
+      "id": "codeur:493959",
+      "source": "codeur",
+      "title": "Création d'un bot vocal 3CX / Zendesk",
+      "url": "https://www.codeur.com/projects/493959-creation-d-un-bot-vocal-3cx-zendesk",
+      "budget": "200 à 500 €/jour",
+      "offers": 56,
+      "views": "5181 Vues",
+      "tags": [
+        "Chatbot",
+        "Téléphonie et Télécom",
+        "Développement spécifique"
+      ],
+      "score": 58,
+      "reason": "Très bonne mission d'intégration IA/voicebot avec 3CX, Zendesk, base documentaire, cloisonnement des clients et exigences RGPD clairement détaillées. Toutefois, les 56 offres indiquent une concurrence excessive et le sujet nécessite une expertise téléphonie spécialisée."
+    },
+    {
+      "id": "freelancer:/projects/automation/home-health-staffing-automation-solution",
+      "source": "freelancer",
+      "title": "Home Health Staffing Automation Solution",
+      "url": "https://www.freelancer.com/projects/automation/home-health-staffing-automation-solution",
+      "budget": "$1896",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Cloud Computing",
+        "Database Management",
+        "Payroll",
+        "Project Management",
+        "Software Development",
+        "System Administration"
+      ],
+      "score": 56,
+      "reason": "Le sujet est pertinent pour du développement et de l'automatisation, mais le périmètre fonctionnel est insuffisamment spécifié et le budget de 1 904 $ paraît limité. La dépendance à Zoho réduit également l'intérêt pour un profil Python/Node/IA."
+    },
+    {
+      "id": "freelancer:/projects/automation/home-health-staffing-automation-solution",
+      "source": "freelancer",
+      "title": "Home Health Staffing Automation Solution",
+      "url": "https://www.freelancer.com/projects/automation/home-health-staffing-automation-solution",
+      "budget": "$1904",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Cloud Computing",
+        "Database Management",
+        "Payroll",
+        "Project Management",
+        "Software Development",
+        "System Administration"
+      ],
+      "score": 56,
+      "reason": "Le sujet est pertinent pour du développement et de l'automatisation, mais le périmètre fonctionnel est insuffisamment spécifié et le budget de 1 904 $ paraît limité. La dépendance à Zoho réduit également l'intérêt pour un profil Python/Node/IA."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/chatbot-integration-needed",
+      "source": "freelancer",
+      "title": "AI Chatbot Integration Needed",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/chatbot-integration-needed",
+      "budget": "$392",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Integration",
+        "ChatGPT",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "WordPress"
+      ],
+      "score": 55,
+      "reason": "Mission pertinente en intégration de chatbot, base de connaissances et traitement de documents, avec un brief relativement clair. Le budget de 392 $ est toutefois faible et l'intégration dans WordPress est plus orientée configuration que développement logiciel approfondi."
+    },
+    {
+      "id": "codeur:494006",
+      "source": "codeur",
+      "title": "Autmatisation planning des chantiers /relances de devis ERP Wavesoft)",
+      "url": "https://www.codeur.com/projects/494006-autmatisation-planning-des-chantiers-relances-de-devis-erp-wavesoft",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 52,
+      "views": "636 Vues",
+      "tags": [
+        "Développement spécifique",
+        "ERP",
+        "API"
+      ],
+      "score": 45,
+      "reason": "Très bonne adéquation technique : automatisation de workflows, extraction de PDF, SQL Server, Gmail et intégration ERP sans écriture directe en base. La mission est claire et le budget semble correct, mais les 52 offres dépassent largement le seuil de concurrence souhaité."
+    },
+    {
+      "id": "freelancer:/projects/javascript/updating-asp-net-web-forms-40851611",
+      "source": "freelancer",
+      "title": "Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - Only Bid if your a senior full stack dev - Don't waste my time -- 2",
+      "url": "https://www.freelancer.com/projects/javascript/updating-asp-net-web-forms-40851611",
+      "budget": "$467",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "ASP.NET",
+        "Backend Development",
+        "CSS",
+        "Database Administration",
+        "Frontend Development",
+        "Full Stack Development",
+        "HTML",
+        "JavaScript",
+        "Local Job",
+        "VB.NET"
+      ],
+      "score": 40,
+      "reason": "Mission de développement et de maintenance applicative sérieuse, avec audit, backend, SQL Server, sécurité et responsive design. Elle est cependant très large, centrée sur une stack legacy ASP.NET/VB.NET peu alignée avec les préférences, pour un budget initial de 467 $ seulement."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/frappe-printshop-workflow-integration",
+      "source": "freelancer",
+      "title": "Frappe Printshop Workflow Integration",
+      "url": "https://www.freelancer.com/projects/api-developmet/frappe-printshop-workflow-integration",
+      "budget": "$227",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Docker",
+        "ERPNext",
+        "GraphQL",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 38,
+      "reason": "L'intégration API, les webhooks, les workflows ERP et la synchronisation de stock correspondent au développement applicatif. Cependant, le budget de 227 $ est manifestement trop bas pour ce périmètre et la mission est davantage spécialisée Frappe/ERP que Python ou IA."
+    },
+    {
+      "id": "freelancer:/projects/postgresql/document-evaluation-platform",
+      "source": "freelancer",
+      "title": "Document Evaluation Platform",
+      "url": "https://www.freelancer.com/projects/postgresql/document-evaluation-platform",
+      "budget": "$577",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Celery",
+        "Docker",
+        "FastAPI",
+        "GitHub",
+        "Nginx",
+        "OCR",
+        "PostgreSQL",
+        "Python",
+        "Typescript"
+      ],
+      "score": 35,
+      "reason": "Le projet correspond parfaitement au profil Python, FastAPI, OCR, RAG et IA, avec un cahier des charges exceptionnellement précis. Toutefois, le budget annoncé de 577 $ est totalement disproportionné pour un périmètre aussi vaste et les exigences de sécurité, déploiement et support."
+    },
+    {
+      "id": "codeur:493943",
+      "source": "codeur",
+      "title": "Orchestrateur IA (créateur de produits IA) — freelance 1 an",
+      "url": "https://www.codeur.com/projects/493943-orchestrateur-ia-createur-de-produits-ia-freelance-1-an",
+      "budget": "10 000 € et plus",
+      "offers": 38,
+      "views": "6899 Vues",
+      "tags": [
+        "ChatGPT",
+        "Gestion de projet",
+        "Développement spécifique"
+      ],
+      "score": 35,
+      "reason": "Le poste touche aux agents IA et au pilotage de développement de produits, mais il mélange fortement stratégie, design, marketing, lancement et exploitation plutôt que développement backend ciblé. Les 38 offres dépassent le seuil de concurrence et la candidature demande un projet d'évaluation non rémunéré, même si les droits sont conservés."
+    },
+    {
+      "id": "freelancer:/projects/3d-animation/build-futuristic-jarvis-assistant",
+      "source": "freelancer",
+      "title": "Build Futuristic JARVIS AI Assistant",
+      "url": "https://www.freelancer.com/projects/3d-animation/build-futuristic-jarvis-assistant",
+      "budget": "$237",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Animation",
+        "Animation",
+        "Artificial Intelligence",
+        "Graphic Design",
+        "HTML",
+        "Illustrator",
+        "JavaScript",
+        "Logo Design",
+        "Python",
+        "Three.js"
+      ],
+      "score": 35,
+      "reason": "Le projet inclut une intégration IA et du JavaScript, mais il est principalement orienté interface 3D, animation et design Three.js plutôt que backend, automatisation ou intégration LLM structurée. Le budget de 237 $ est faible pour l'expérience visuelle demandée."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/custom-meta-agent-setup",
+      "source": "freelancer",
+      "title": "Custom Meta AI Agent Setup",
+      "url": "https://www.freelancer.com/projects/ai-agents/custom-meta-agent-setup",
+      "budget": "$88",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Workflow Automation",
+        "Automation",
+        "ChatGPT AI Integration",
+        "Facebook API",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 33,
+      "reason": "Le sujet touche aux agents IA, à Python, aux APIs Meta et à l'automatisation de prospection, ce qui est pertinent sur le fond. Cependant, le workflow est très large, peu spécifié et le budget de 88 $ est beaucoup trop faible pour l'ensemble des intégrations et de la voix."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/enhance-digichakshu-with-new-modules",
+      "source": "freelancer",
+      "title": "Enhance DigiChakshu With New Modules",
+      "url": "https://www.freelancer.com/projects/api-integration/enhance-digichakshu-with-new-modules",
+      "budget": "$252",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "API Integration",
+        "Chatbot Development",
+        "Database Management",
+        "ETL",
+        "Mobile App Development",
+        "MongoDB",
+        "Payment Gateway Integration",
+        "SQL",
+        "Web Development"
+      ],
+      "score": 32,
+      "reason": "Le projet contient des sujets intéressants d'ETL, d'intégration IA, de chatbot WhatsApp et de migration de données. Néanmoins, le périmètre est extrêmement vaste, le brief reste dépendant d'une documentation à venir et le budget de 252 $ est totalement insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/saas-development/all-one-small-business-saas",
+      "source": "freelancer",
+      "title": "All-in-One Small Business SaaS",
+      "url": "https://www.freelancer.com/projects/saas-development/all-one-small-business-saas",
+      "budget": "$730",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "HTML",
+        "JavaScript",
+        "Mobile App Development",
+        "PHP",
+        "SaaS Development",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "Le projet contient des intégrations API et du développement SaaS intéressants, mais il demande simultanément web, mobile, QR, fidélité, menus, avis et montée en charge. Le budget de 730 $ est très insuffisant pour ce périmètre et l'orientation PHP/mobile est moins alignée avec les préférences."
+    }
+  ]
+}
