@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-12-06T14:09:02.324562+00:00",
+  "new_listings_scanned": 323,
+  "missions": [
+    {
+      "id": "freelancer:/projects/security/harden-windows-licensing-anti-tamper",
+      "source": "freelancer",
+      "title": "Harden Windows Licensing Anti-Tamper System",
+      "url": "https://www.freelancer.com/projects/security/harden-windows-licensing-anti-tamper",
+      "budget": "$1926",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "C Programming",
+        "C++ Programming",
+        "Encryption",
+        "Linux",
+        "Python",
+        "Security",
+        "Software Development"
+      ],
+      "score": 70,
+      "reason": "Mission de développement logiciel très technique et bien cadrée, avec C++17, Python, cryptographie, API et sécurisation applicative, pour un budget relativement cohérent de 1 926 $. Elle est toutefois davantage orientée sécurité bas niveau et anti-tamper que backend ou automatisation classique."
+    },
+    {
+      "id": "freelancer:/projects/php/triage-clinic-automation",
+      "source": "freelancer",
+      "title": "AI Triage & Clinic Automation",
+      "url": "https://www.freelancer.com/projects/php/triage-clinic-automation",
+      "budget": "$2213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Automation",
+        "AI Chatbot",
+        "API Development",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 65,
+      "reason": "Projet de développement applicatif riche et clairement décrit, combinant IA, API, automatisation, PHP et gestion de données sensibles. Le périmètre couvre plusieurs produits complexes et le budget de 2 213 $ paraît très insuffisant, ce qui réduit fortement son intérêt."
+    },
+    {
+      "id": "freelancer:/projects/natural-language-processing/quiz-app-from-notes",
+      "source": "freelancer",
+      "title": "AI Quiz App From Notes",
+      "url": "https://www.freelancer.com/projects/natural-language-processing/quiz-app-from-notes",
+      "budget": "$213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Content Creation",
+        "Android",
+        "Mobile App Development",
+        "Natural Language Processing",
+        "PHP",
+        "REST API",
+        "Software Architecture"
+      ],
+      "score": 60,
+      "reason": "Mission alignée avec l’IA/NLP et le développement d’une application complète avec upload de documents, génération de quiz et API. Le brief est exploitable, mais le budget de 213 $ est trop faible pour un MVP réellement fonctionnel avec interface, stockage et qualité de génération."
+    },
+    {
+      "id": "freelancer:/projects/mern/upgrade-adult-directory-mern-platform",
+      "source": "freelancer",
+      "title": "Upgrade Adult Directory MERN Platform",
+      "url": "https://www.freelancer.com/projects/mern/upgrade-adult-directory-mern-platform",
+      "budget": "$1679",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "JavaScript",
+        "MERN",
+        "MongoDB",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "Typescript"
+      ],
+      "score": 60,
+      "reason": "Projet de développement full-stack substantiel, avec Node.js, TypeScript, MongoDB, SSR, APIs, performance et sécurité, correspondant bien à une mission logicielle. Le périmètre est extrêmement large pour 1 679 $, avec un risque élevé de sous-estimation et de dérive."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/leads-booking-automation",
+      "source": "freelancer",
+      "title": "Leads & Booking AI Automation",
+      "url": "https://www.freelancer.com/projects/ai-automation/leads-booking-automation",
+      "budget": "$245",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "HTML",
+        "PHP",
+        "Salesforce.com",
+        "Software Architecture",
+        "Zapier"
+      ],
+      "score": 58,
+      "reason": "Bonne correspondance avec l’automatisation, les chatbots, les intégrations et les webhooks, avec un besoin relativement bien spécifié. Le budget de 245 $ est cependant faible pour trois canaux, la logique conversationnelle, les validations et les tests en conditions réelles."
+    },
+    {
+      "id": "freelancer:/projects/web-application/coin-scanner-prototype-development",
+      "source": "freelancer",
+      "title": "AI Coin Scanner Prototype Development",
+      "url": "https://www.freelancer.com/projects/web-application/coin-scanner-prototype-development",
+      "budget": "$154",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Mobile App Development",
+        "Web Application"
+      ],
+      "score": 58,
+      "reason": "Prototype IA clairement cadré autour d’un upload d’image, d’une intégration de vision et d’une application web, avec une stack compatible Python/Node. Le budget maximal de 250 € est très contraint et les promesses d’identification, de rareté et de valeur sont ambitieuses pour ce montant."
+    },
+    {
+      "id": "freelancer:/projects/devops/agentic-devops-rag-assistant-build",
+      "source": "freelancer",
+      "title": "Build an agentic RAG AI customer support assistant",
+      "url": "https://www.freelancer.com/projects/devops/agentic-devops-rag-assistant-build",
+      "budget": "$179",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Agentic AI",
+        "Large Language Models (LLMs)",
+        "MCP",
+        "Prompt Engineering",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "score": 55,
+      "reason": "Mission très pertinente sur le plan technique : Python, RAG agentique, intégrations API, automatisation et outils MCP. Toutefois, le budget de 179 $ est totalement disproportionné pour un périmètre aussi vaste, incluant bot Slack/Teams, évaluation, déploiement Kubernetes et sécurité."
+    },
+    {
+      "id": "freelancer:/projects/docker/private-self-hosted-music-platform",
+      "source": "freelancer",
+      "title": "Private Self-Hosted Music Platform",
+      "url": "https://www.freelancer.com/projects/docker/private-self-hosted-music-platform",
+      "budget": "$397",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CSS",
+        "Django",
+        "Docker",
+        "HTML",
+        "JavaScript",
+        "Linux",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "Vue.js"
+      ],
+      "score": 55,
+      "reason": "Projet applicatif concret avec authentification, gestion de fichiers, streaming, commentaires, Docker et backend Node/Django possible. Le brief est clair, mais 397 $ reste bas pour une plateforme complète avec contrôle d’accès, compatibilité audio et performances."
+    },
+    {
+      "id": "freelancer:/projects/laravel/directory-website-rebuild-upgrade",
+      "source": "freelancer",
+      "title": "Directory Website Rebuild & Upgrade",
+      "url": "https://www.freelancer.com/projects/laravel/directory-website-rebuild-upgrade",
+      "budget": "$401",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "Laravel",
+        "MVC",
+        "MySQL",
+        "PHP",
+        "SQL",
+        "WordPress"
+      ],
+      "score": 50,
+      "reason": "Reconstruction PHP/Laravel avec migration de données, recherche, filtres, comptes et administration : c’est bien du développement logiciel et le brief est détaillé. Le budget de 401 $ est toutefois très insuffisant pour remplacer proprement un site WordPress complet."
+    },
+    {
+      "id": "freelancer:/projects/docker/java-kafka-kdb-trading-app",
+      "source": "freelancer",
+      "title": "Java /Kafka-KDB+ Trading App Deployment",
+      "url": "https://www.freelancer.com/projects/docker/java-kafka-kdb-trading-app",
+      "budget": "$129",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Apache Kafka",
+        "Docker",
+        "Docker Compose",
+        "J2EE",
+        "Java",
+        "JavaScript",
+        "Microservices",
+        "Risk Management"
+      ],
+      "score": 48,
+      "reason": "Le périmètre est techniquement précis et implique du développement applicatif réel avec Kafka, Java, FIX, kdb+ et Docker. Le budget de 129 $ est néanmoins très inférieur au travail demandé, et la stack est moins proche des préférences Python/Node/IA."
+    },
+    {
+      "id": "freelancer:/projects/zoho-crm/zoho-crm-webform-quote-automation",
+      "source": "freelancer",
+      "title": "Zoho CRM Webform-to-Quote Automation",
+      "url": "https://www.freelancer.com/projects/zoho-crm/zoho-crm-webform-quote-automation",
+      "budget": "$42",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "CRM",
+        "PHP",
+        "Software Architecture",
+        "Workflow Automation",
+        "Zoho Creator",
+        "Zoho CRM"
+      ],
+      "score": 45,
+      "reason": "Automatisation CRM bien définie, avec logique métier claire, Deluge, API et mapping de données ; elle correspond partiellement aux critères. Cependant, le budget de 42 $ est très faible et la mission est fortement dépendante de Zoho plutôt que d’un développement backend généraliste."
+    },
+    {
+      "id": "freelancer:/projects/backend-development/custom-learning-platform-development-est",
+      "source": "freelancer",
+      "title": "Custom E-Learning Platform Development - 06/12/2026 00:45 EST",
+      "url": "https://www.freelancer.com/projects/backend-development/custom-learning-platform-development-est",
+      "budget": "$44",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 40,
+      "reason": "Application web classique avec authentification, CRUD, quiz, suivi de progression et interface d’administration ; le périmètre est compréhensible et relève bien du développement. Le budget de 44 $ est cependant totalement irréaliste pour une plateforme complète."
+    },
+    {
+      "id": "freelancer:/projects/backend-development/custom-learning-platform-development-est",
+      "source": "freelancer",
+      "title": "Custom E-Learning Platform Development - 06/12/2026 00:45 EST",
+      "url": "https://www.freelancer.com/projects/backend-development/custom-learning-platform-development-est",
+      "budget": "$44",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 40,
+      "reason": "Application web classique avec authentification, CRUD, quiz, suivi de progression et interface d’administration ; le périmètre est compréhensible et relève bien du développement. Le budget de 44 $ est cependant totalement irréaliste pour une plateforme complète."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/automate-crm-admin-work",
+      "source": "freelancer",
+      "title": "Automate CRM Admin Work",
+      "url": "https://www.freelancer.com/projects/ai-automation/automate-crm-admin-work",
+      "budget": "$29",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "AI Automation",
+        "Automation",
+        "CRM",
+        "Data Entry",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 35,
+      "reason": "Le thème de l’automatisation CRM est pertinent, mais le brief reste très vague et ne précise ni le CRM, ni les workflows, ni les intégrations à développer. Le budget de 29 $ est rédhibitoire pour une solution fiable et documentée."
+    },
+    {
+      "id": "freelancer:/projects/power-automate/power-automate-sap-report-monitoring",
+      "source": "freelancer",
+      "title": "Power Automate SAP BO Report Monitoring",
+      "url": "https://www.freelancer.com/projects/power-automate/power-automate-sap-report-monitoring",
+      "budget": "$80",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "Business Intelligence",
+        "Cloud Computing",
+        "Data Management",
+        "Power Automate",
+        "Software Development",
+        "Workflow Automation"
+      ],
+      "score": 35,
+      "reason": "Mission d’automatisation clairement décrite, mais principalement centrée sur la configuration Power Automate, Outlook, Teams et SAP BO plutôt que sur l’écriture d’un logiciel applicatif. Le budget de 80 $ est faible et l’intégration SAP risque d’être complexe."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/preserve-character-fidelity-across",
+      "source": "freelancer",
+      "title": "Preserve Character Fidelity Across ChatGPT Versions",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/preserve-character-fidelity-across",
+      "budget": "$413",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot Development",
+        "AI Development",
+        "AI Integration",
+        "AI Writing",
+        "ChatGPT",
+        "ChatGPT Prompt",
+        "Prompt Engineering",
+        "Prompt Writing",
+        "Technical Drawing / Tech Pack"
+      ],
+      "score": 25,
+      "reason": "Le sujet touche aux LLM et au prompt engineering, mais le besoin est très incertain, dépend de versions de modèles non clairement vérifiables et vise un usage dans l’interface ChatGPT plutôt qu’un véritable développement logiciel. Le budget de 413 $ est faible au regard du travail expérimental attendu."
+    },
+    {
+      "id": "codeur:494016",
+      "source": "codeur",
+      "title": "Application web de gestion d'appels d'offres BTP et gestion d'ERP",
+      "url": "https://www.codeur.com/projects/494016-application-web-de-gestion-d-appels-d-offres-btp-et-gestion-d-erp",
+      "budget": "Moins de 500 €",
+      "offers": 84,
+      "views": "4358 Vues",
+      "tags": [
+        "Développement spécifique",
+        "ERP",
+        "API"
+      ],
+      "score": 25,
+      "reason": "Le besoin métier est bien détaillé et implique du développement web ainsi qu’une intégration ERP, mais le budget inférieur à 500 € est trop faible pour le périmètre. Les 84 offres dépassent largement le seuil de concurrence acceptable, ce qui réduit encore l’intérêt de candidater."
+    },
+    {
+      "id": "freelancer:/projects/trading-bot-development/all-indian-market-index-future",
+      "source": "freelancer",
+      "title": "All Indian market index future-synthetic future trading bot",
+      "url": "https://www.freelancer.com/projects/trading-bot-development/all-indian-market-index-future",
+      "budget": "$80",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "C Programming",
+        "Data Analysis",
+        "Financial APIs",
+        "Financial Software Development",
+        "Market Analysis",
+        "Metatrader",
+        "PHP",
+        "Software Architecture",
+        "Trading Bot Development"
+      ],
+      "score": 20,
+      "reason": "Il s’agit bien d’un développement automatisé, mais le brief ne détaille pas les règles de trading ni les API, tandis que le budget de 80 $ est très insuffisant. Le caractère financier et l’exécution en réel ajoutent un risque important sans spécifications ni tests adéquats."
+    },
+    {
+      "id": "freelancer:/projects/data-science/data-scientists-junior-senior-40852486",
+      "source": "freelancer",
+      "title": "US Data Scientists: Junior & Senior -- 2",
+      "url": "https://www.freelancer.com/projects/data-science/data-scientists-junior-senior-40852486",
+      "budget": "$1859",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Mining",
+        "Data Science",
+        "Data Visualization",
+        "SPSS Statistics",
+        "SQL",
+        "Statistical Analysis",
+        "Statistics"
+      ],
+      "score": 20,
+      "reason": "L’offre concerne principalement un recrutement de data scientists à temps plein ou en contrat, sans mission technique ni livrables clairement définis. Elle est donc peu adaptée à un freelance orienté backend, automatisation, IA appliquée ou intégrations."
+    },
+    {
+      "id": "freelancer:/projects/reverse-engineering/reverse-engineer-into-source-code",
+      "source": "freelancer",
+      "title": "Reverse Engineer Into Source Code",
+      "url": "https://www.freelancer.com/projects/reverse-engineering/reverse-engineer-into-source-code",
+      "budget": "$22",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "C++ Programming",
+        "Documentation",
+        "Programming",
+        "Reverse Engineering",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 8,
+      "reason": "Le besoin est trop vague pour évaluer le travail et peut soulever des problèmes de propriété intellectuelle ou de légitimité du produit à reproduire. Le budget de 22 $ est incompatible avec une rétro-ingénierie propre et documentée."
+    }
+  ]
+}
