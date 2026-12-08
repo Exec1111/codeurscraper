@@ -1,0 +1,433 @@
+{
+  "generated_at": "2026-12-08T16:09:19.266326+00:00",
+  "new_listings_scanned": 319,
+  "missions": [
+    {
+      "id": "freelancer:/projects/api-integration/build-two-websites-with-zoho",
+      "source": "freelancer",
+      "title": "Build Two Websites With Zoho Integration - Freelance Developer – WordPress to Rust (or Equivalent) Migration and Webhook Integration",
+      "url": "https://www.freelancer.com/projects/api-integration/build-two-websites-with-zoho",
+      "budget": "$4481",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "GitHub",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Application",
+        "Web Development",
+        "Website Design",
+        "Zoho"
+      ],
+      "score": 78,
+      "reason": "Mission bien définie, correctement budgétée et comprenant du développement de webhooks, des intégrations Zoho, une migration applicative et du code backend. Elle comporte néanmoins une part importante de migration WordPress, d’hébergement et d’administration système."
+    },
+    {
+      "id": "freelancer:/projects/php/scrap-latest-social-feed-profile-32020744",
+      "source": "freelancer",
+      "title": "Scrap Latest Social feed of my profile -- 2",
+      "url": "https://www.freelancer.com/projects/php/scrap-latest-social-feed-profile-32020744",
+      "budget": "$638",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Software Architecture",
+        "Web Scraping"
+      ],
+      "score": 75,
+      "reason": "Mission de scraping et d’intégration web bien ciblée, avec un résultat attendu clair et un budget de 638 $ relativement cohérent. Il existe toutefois un risque technique lié à l’absence d’API ou de widgets officiels sur les plateformes concernées."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/android-native-rpc-stability-poc",
+      "source": "freelancer",
+      "title": "Android Native RPC Stability PoC",
+      "url": "https://www.freelancer.com/projects/android-app-development/android-native-rpc-stability-poc",
+      "budget": "$397",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "C++ Programming",
+        "Debugging",
+        "Java",
+        "Mobile Development",
+        "Software Testing"
+      ],
+      "score": 68,
+      "reason": "PoC technique précis en Android NDK/C++, avec des critères de stabilité et de performance explicitement définis. Le budget est plus cohérent que dans beaucoup d’autres annonces, même si la mission ne concerne ni Python, Node.js ni IA."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/ios-android-water-vending-app",
+      "source": "freelancer",
+      "title": "iOS & Android Water Vending App",
+      "url": "https://www.freelancer.com/projects/android-app-development/ios-android-water-vending-app",
+      "budget": "$1082",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "App Design",
+        "App Development",
+        "iOS",
+        "iOS Development",
+        "iPhone",
+        "Mobile App Development",
+        "Mobile Development",
+        "Objective C"
+      ],
+      "score": 62,
+      "reason": "Développement mobile concret avec QR code, communication sécurisée et interaction avec une machine, pour un budget de 1082 $ relativement crédible. Le brief ne précise toutefois pas les protocoles de communication ni le backend, ce qui rend l’estimation incertaine."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/enabled-solutions-for-old-erp",
+      "source": "freelancer",
+      "title": "AI Enabled Solutions for my Old ERP",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/enabled-solutions-for-old-erp",
+      "budget": "$99",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Development",
+        "AI Integration",
+        "API Integration",
+        "ERP Software",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 60,
+      "reason": "Projet pertinent autour d’un chatbot IA intégré à un ERP, avec un besoin fonctionnel relativement clair et des enjeux d’accès aux données. Le budget de 99 $ est cependant largement insuffisant pour une intégration fiable dans une application PHP existante."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/fix-android-place-order-layout",
+      "source": "freelancer",
+      "title": "Fix Android 17 Place Order Layout",
+      "url": "https://www.freelancer.com/projects/android-app-development/fix-android-place-order-layout",
+      "budget": "$60",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "Android Studio",
+        "HTML5",
+        "Mobile App Development",
+        "PHP",
+        "UI / User Interface"
+      ],
+      "score": 60,
+      "reason": "Bug précis, facilement délimitable et avec un résultat attendu clair, ce qui peut convenir à une petite mission de développement. La technologie Android est moins alignée avec les préférences et le budget de 60 $ limite l’intérêt, sans être nécessairement incohérent pour une correction ponctuelle."
+    },
+    {
+      "id": "freelancer:/projects/webrtc/comcom-cybersecurity",
+      "source": "freelancer",
+      "title": "ComCom_Cybersecurity",
+      "url": "https://www.freelancer.com/projects/webrtc/comcom-cybersecurity",
+      "budget": "$163",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Computer Security",
+        "Full Stack Development",
+        "Java",
+        "Mobile App Development",
+        "React Native",
+        "Spring Boot",
+        "Testing / QA",
+        "Typescript",
+        "WebRTC"
+      ],
+      "score": 58,
+      "reason": "Projet applicatif complexe mêlant backend, WebRTC, SIP, tests et sécurité, avec un brief très détaillé. Il est toutefois principalement orienté audit, durcissement et stabilisation d’une plateforme existante, et le budget de 163 $ est très insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/java/platform-architecture-consultation",
+      "source": "freelancer",
+      "title": "AI Platform Architecture Consultation -",
+      "url": "https://www.freelancer.com/projects/java/platform-architecture-consultation",
+      "budget": "$40",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Consulting",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "AI Strategy",
+        "Graphic Design",
+        "Java",
+        "UML Design",
+        "Website Design"
+      ],
+      "score": 58,
+      "reason": "La consultation porte directement sur l’architecture IA, les workflows et les intégrations, avec une perspective de développement ultérieur. Elle ne constitue toutefois pas une mission de développement immédiate et le budget de 40 $ n’est pas précisé comme tarif ou durée."
+    },
+    {
+      "id": "freelancer:/projects/api/fix-api-issues-saas",
+      "source": "freelancer",
+      "title": "Fix AI API Issues in SaaS",
+      "url": "https://www.freelancer.com/projects/api/fix-api-issues-saas",
+      "budget": "$130",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Development",
+        "API",
+        "API Integration",
+        "HTML",
+        "JavaScript",
+        "Next.js",
+        "PHP",
+        "PostgreSQL",
+        "Supabase",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Mission très technique et bien cadrée, avec intégrations IA, API, paiements, PostgreSQL et Supabase. Toutefois, le budget de 130 $ est très faible pour 15 à 25 heures incluant audit de sécurité et corrections."
+    },
+    {
+      "id": "freelancer:/projects/mysql/fix-node-asterisk-agent-login",
+      "source": "freelancer",
+      "title": "Fix Node.js Asterisk Agent Login",
+      "url": "https://www.freelancer.com/projects/mysql/fix-node-asterisk-agent-login",
+      "budget": "$72",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CentOs",
+        "JavaScript",
+        "MySQL",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "VoIP",
+        "Web Development"
+      ],
+      "score": 55,
+      "reason": "Bug backend clairement décrit dans une stack Node.js, React, MySQL et Asterisk, avec un vrai travail de diagnostic applicatif. La spécialisation téléphonie et l’environnement legacy sont des contraintes, tandis que le budget de 72 $ reste faible."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/android-cyber-security-monitoring-app",
+      "source": "freelancer",
+      "title": "Android Cyber Security Monitoring App",
+      "url": "https://www.freelancer.com/projects/android-app-development/android-cyber-security-monitoring-app",
+      "budget": "$1164",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "Android Studio",
+        "Java",
+        "Mobile App Development",
+        "Mobile Development",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "Le développement d’une application Android de supervision de sécurité est un projet logiciel intéressant, avec un budget de 1164 $ acceptable. Le brief est cependant très vague sur les capacités réellement accessibles sur Android et sur les mécanismes de détection attendus."
+    },
+    {
+      "id": "freelancer:/projects/nextjs/complete-next-supabase-commerce",
+      "source": "freelancer",
+      "title": "Complete Next.js Supabase E-commerce Marketplace",
+      "url": "https://www.freelancer.com/projects/nextjs/complete-next-supabase-commerce",
+      "budget": "$55",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "Next.js",
+        "PHP",
+        "PostgreSQL",
+        "React.js",
+        "Supabase",
+        "Website Design"
+      ],
+      "score": 52,
+      "reason": "Projet applicatif concret en Next.js, TypeScript, Supabase et PostgreSQL, avec des fonctionnalités CRUD clairement listées. Le budget de 55 $ est néanmoins incompatible avec la reprise, la correction et la finalisation d’un marketplace e-commerce."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/secure-pdf-library-tutor-app",
+      "source": "freelancer",
+      "title": "Secure PDF Library and AI Tutor App",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/secure-pdf-library-tutor-app",
+      "budget": "$264",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "Android",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "Objective C"
+      ],
+      "score": 50,
+      "reason": "Le projet combine application mobile, abonnements, IA, gestion de documents et intégrations d’authentification, ce qui est techniquement intéressant. Le périmètre est très large et le budget de 264 $ est trop bas, notamment pour les exigences de publication et de protection des PDF."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/android-store-app-with-bluetooth",
+      "source": "freelancer",
+      "title": "Android Store App With Bluetooth Printing",
+      "url": "https://www.freelancer.com/projects/android-app-development/android-store-app-with-bluetooth",
+      "budget": "$96",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "Android Studio",
+        "Bluetooth",
+        "Java",
+        "Mobile App Development",
+        "Software Architecture"
+      ],
+      "score": 50,
+      "reason": "Mission de développement Android avec intégration Bluetooth et impression thermique, donc techniquement réelle et assez spécifique. La conversion complète d’une application de gestion pour seulement 96 $ est cependant très sous-budgétée."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/medical-records-reviewing-summarizing",
+      "source": "freelancer",
+      "title": "Medical Records Reviewing (Summarizing) AI Platform",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/medical-records-reviewing-summarizing",
+      "budget": "$83",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Content Creation",
+        "AI Integration",
+        "AI Text-to-text",
+        "AI Workflow Automation",
+        "Machine Learning (ML)",
+        "Medical Coding",
+        "Medical Writing",
+        "Natural Language Generation",
+        "Natural Language Processing"
+      ],
+      "score": 45,
+      "reason": "Mission intéressante sur l’intégration LLM, l’OCR et le traitement de documents PDF, avec un enjeu de confidentialité pertinent. Le brief reste incomplet sur l’architecture et le budget de 83 $ est trop faible pour une plateforme médicale fiable."
+    },
+    {
+      "id": "freelancer:/projects/backend-development/automate-marketplace-order-acceptance",
+      "source": "freelancer",
+      "title": "Automate Marketplace Order Acceptance",
+      "url": "https://www.freelancer.com/projects/backend-development/automate-marketplace-order-acceptance",
+      "budget": "$24",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Backend Development",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Scripting",
+        "Software Architecture"
+      ],
+      "score": 42,
+      "reason": "Petite mission de scripting et d’automatisation backend correspondant au profil, avec un besoin fonctionnel compréhensible. Le budget de 24 $ est très bas et l’automatisation d’acceptation peut présenter des risques de dépendance ou de conformité à la plateforme."
+    },
+    {
+      "id": "freelancer:/projects/automation/order-automation-system-with",
+      "source": "freelancer",
+      "title": "Order Automation System with UI",
+      "url": "https://www.freelancer.com/projects/automation/order-automation-system-with",
+      "budget": "$43",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Graphic Design",
+        "UI / User Interface",
+        "User Experience Research",
+        "User Interface / IA",
+        "UX / User Experience",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 40,
+      "reason": "Le besoin d’automatiser des commandes provenant de plusieurs canaux est pertinent, mais le brief reste très vague sur les APIs, les workflows et l’architecture. Le budget de 43 $ et la forte composante UI/UX réduisent nettement l’intérêt."
+    },
+    {
+      "id": "freelancer:/projects/web-development/job-posting-website-development",
+      "source": "freelancer",
+      "title": "Job Posting Website Development",
+      "url": "https://www.freelancer.com/projects/web-development/job-posting-website-development",
+      "budget": "$131",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Frontend Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "User Interface / IA",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 40,
+      "reason": "Le projet contient des fonctionnalités applicatives classiques de comptes, publication et gestion d’annonces. Le brief reste générique, le budget de 131 $ est faible pour un site complet et il n’y a pas d’alignement particulier avec Python, Node.js ou l’IA."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/autonomous-sales-agent-platform",
+      "source": "freelancer",
+      "title": "Autonomous AI Sales Agent Platform",
+      "url": "https://www.freelancer.com/projects/ai-automation/autonomous-sales-agent-platform",
+      "budget": "$454",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Voice Agents",
+        "Artificial Intelligence",
+        "Asterisk PBX",
+        "Java",
+        "Large Language Models (LLMs)",
+        "Linux",
+        "VoIP"
+      ],
+      "score": 35,
+      "reason": "Brief très détaillé et fortement orienté IA, agents, intégrations API et automatisation, donc techniquement pertinent. Cependant, le périmètre couvre plusieurs produits complexes et le budget de 454 $ est totalement disproportionné."
+    },
+    {
+      "id": "freelancer:/projects/web-development/community-website-takeover-maintenance",
+      "source": "freelancer",
+      "title": "Community Website Takeover & Maintenance",
+      "url": "https://www.freelancer.com/projects/web-development/community-website-takeover-maintenance",
+      "budget": "$23",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "GitHub",
+        "Next.js",
+        "Vercel",
+        "Web Development"
+      ],
+      "score": 35,
+      "reason": "La reprise d’une application existante avec corrections, API et évolutions correspond au développement logiciel. Le périmètre est toutefois ouvert et le budget annoncé de 23 $ est extrêmement faible, avec une composante maintenance et déploiement importante."
+    }
+  ]
+}
