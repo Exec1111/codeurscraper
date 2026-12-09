@@ -1,0 +1,433 @@
+{
+  "generated_at": "2026-12-09T18:38:37.901176+00:00",
+  "new_listings_scanned": 322,
+  "missions": [
+    {
+      "id": "freelancer:/projects/full-stack-development/build-erp-for-pig-farm",
+      "source": "freelancer",
+      "title": "Build ERP for Pig Farm Operations",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-erp-for-pig-farm",
+      "budget": "$3911",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Business Analysis",
+        "Database Design",
+        "Database Programming",
+        "ERP",
+        "Full Stack Development",
+        "Software Architecture",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 86,
+      "reason": "Très bonne mission de développement logiciel avec analyse d’un existant, conception de base de données, ERP, workflows métier, sécurité et application web. Le brief est concret, le budget est cohérent et le projet offre un vrai périmètre backend/full-stack."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/mcx-upstox-trading-dashboard-development",
+      "source": "freelancer",
+      "title": "MCX Upstox Trading Dashboard Development",
+      "url": "https://www.freelancer.com/projects/api-developmet/mcx-upstox-trading-dashboard-development",
+      "budget": "$1051",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Financial Software Development",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Trading",
+        "Web Development"
+      ],
+      "score": 82,
+      "reason": "Mission très pertinente de développement logiciel avec API broker, WebSocket, moteur d’exécution, protections métier et automatisation. Le brief est clair et le budget dépasse 1000 $, même si les contraintes de faible latence et de trading rendent le projet techniquement exigeant."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/mcx-upstox-trading-dashboard-development",
+      "source": "freelancer",
+      "title": "MCX Upstox Trading Dashboard Development",
+      "url": "https://www.freelancer.com/projects/api-developmet/mcx-upstox-trading-dashboard-development",
+      "budget": "$1050",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Financial Software Development",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Trading",
+        "Web Development"
+      ],
+      "score": 82,
+      "reason": "Mission très pertinente de développement logiciel avec API broker, WebSocket, moteur d’exécution, protections métier et automatisation. Le brief est clair et le budget dépasse 1000 $, même si les contraintes de faible latence et de trading rendent le projet techniquement exigeant."
+    },
+    {
+      "id": "freelancer:/projects/workflow-automation/powered-recruitment-workflow-automation",
+      "source": "freelancer",
+      "title": "AI-Powered Recruitment Workflow Automation",
+      "url": "https://www.freelancer.com/projects/workflow-automation/powered-recruitment-workflow-automation",
+      "budget": "$485",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "AI Model Development",
+        "Artificial Intelligence",
+        "Candidate Screening",
+        "Data Management",
+        "Data Processing",
+        "Data Protection",
+        "Workflow Automation"
+      ],
+      "score": 78,
+      "reason": "Mission très pertinente en IA, automatisation, parsing de CV, intégrations API, WhatsApp et gestion de workflows. Le brief est exceptionnellement détaillé, mais le budget de 485 $ paraît très insuffisant pour l’ensemble du périmètre et des exigences GDPR."
+    },
+    {
+      "id": "freelancer:/projects/oracle/complete-edwards-fta-integration",
+      "source": "freelancer",
+      "title": "Complete JD Edwards FTA Integration (e-invoicing)",
+      "url": "https://www.freelancer.com/projects/oracle/complete-edwards-fta-integration",
+      "budget": "$985",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "ERP",
+        "Oracle",
+        "Oracle Analytics",
+        "Oracle Database",
+        "Oracle EBS Tech Integration",
+        "Oracle Hyperion",
+        "Oracle Retail"
+      ],
+      "score": 77,
+      "reason": "Bonne mission d’intégration API et de développement logiciel autour d’un ERP existant, avec gestion des statuts, erreurs, retries et traçabilité. Le brief est précis et concret, mais le budget de 985 $ semble limité et la spécialisation JD Edwards/FTA réduit l’accessibilité."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/build-website-chatbot-side-hustle",
+      "source": "freelancer",
+      "title": "Build AI Website Chatbot Side Hustle",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/build-website-chatbot-side-hustle",
+      "budget": "$2443",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Development",
+        "API Integration",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 72,
+      "reason": "Bonne correspondance avec l’IA, les chatbots, les intégrations API et le développement web, avec un budget confortable. La description reste cependant très générale et ressemble davantage à une demande de cadrage et de création d’offre qu’à un cahier des charges précis."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/school-university-events-platform",
+      "source": "freelancer",
+      "title": "School-University Events Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/school-university-events-platform",
+      "budget": "$848",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "User Interface / IA",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 72,
+      "reason": "Le besoin est clair et concerne une vraie application full-stack avec rôles, authentification et workflows d’approbation. Le budget de 848 $ est faible pour une application sécurisée complète, et la technologie préférée n’est pas spécifiée."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/school-university-events-platform",
+      "source": "freelancer",
+      "title": "School-University Events Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/school-university-events-platform",
+      "budget": "$848",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "User Interface / IA",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 72,
+      "reason": "Le besoin est clair et concerne une vraie application full-stack avec rôles, authentification et workflows d’approbation. Le budget de 848 $ est faible pour une application sécurisée complète, et la technologie préférée n’est pas spécifiée."
+    },
+    {
+      "id": "freelancer:/projects/computer-vision/multi-camera-movement-detection-face",
+      "source": "freelancer",
+      "title": "Multi-Camera Movement Detection & Face Recognition System",
+      "url": "https://www.freelancer.com/projects/computer-vision/multi-camera-movement-detection-face",
+      "budget": "$662",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Cloud Computing",
+        "Computer Vision",
+        "Face Recognition",
+        "FastAPI",
+        "OpenCV",
+        "Python"
+      ],
+      "score": 65,
+      "reason": "Excellente correspondance avec Python, OpenCV, vision par ordinateur, FastAPI et IA, avec un brief technique précis. Le périmètre industriel, les exigences de haute fiabilité, le cloud GPU et les déplacements obligatoires sont incompatibles avec un budget de 662 $."
+    },
+    {
+      "id": "freelancer:/projects/make-com/screenpipe-make-com-gmail-todoist",
+      "source": "freelancer",
+      "title": "Screenpipe, Make.com, Gmail, Todoist Automation for use with ChatGPT, Claude + Others",
+      "url": "https://www.freelancer.com/projects/make-com/screenpipe-make-com-gmail-todoist",
+      "budget": "$72",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "HTML",
+        "JavaScript",
+        "Make.com",
+        "OCR",
+        "PHP",
+        "Software Architecture",
+        "TeamViewer"
+      ],
+      "score": 65,
+      "reason": "Bonne adéquation avec l’automatisation, les webhooks, l’IA et les intégrations Gmail/Todoist. Le périmètre est relativement ciblé, mais le budget de 72 $ est faible et la mission dépend fortement d’une session de configuration en direct ainsi que d’outils propriétaires."
+    },
+    {
+      "id": "freelancer:/projects/ai-integration/connect-tools-for-internal-operations",
+      "source": "freelancer",
+      "title": "Connect AI Tools for Internal Operations",
+      "url": "https://www.freelancer.com/projects/ai-integration/connect-tools-for-internal-operations",
+      "budget": "$998",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Integration",
+        "AI Workflow Automation",
+        "Automation",
+        "Data Entry",
+        "Data Management",
+        "Data Processing",
+        "Email Marketing"
+      ],
+      "score": 65,
+      "reason": "Le sujet porte directement sur l’intégration d’outils IA et l’automatisation de tâches avec emails, calendriers et tableurs. Le budget est correct, mais le brief reste trop vague sur les outils, les workflows et les livrables techniques."
+    },
+    {
+      "id": "freelancer:/projects/fintech/senior-software-engineer-java-fintech",
+      "source": "freelancer",
+      "title": "Senior Software Engineer – Java, FinTech & AWS",
+      "url": "https://www.freelancer.com/projects/fintech/senior-software-engineer-java-fintech",
+      "budget": "$4247",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon Web Services",
+        "Apache",
+        "API Development",
+        "Cloud Computing",
+        "FinTech",
+        "Java",
+        "JavaScript",
+        "Linux",
+        "Python",
+        "Software Development"
+      ],
+      "score": 60,
+      "reason": "Mission de développement backend et d’API bien définie, avec un budget mensuel conséquent et un environnement technique sérieux. Elle correspond moins aux préférences Python/Node/IA, impose un poste à temps plein et exige une forte expérience Java/FinTech ainsi qu’une localisation dans certains pays."
+    },
+    {
+      "id": "freelancer:/projects/fintech/senior-software-engineer-java-fintech",
+      "source": "freelancer",
+      "title": "Senior Software Engineer – Java, FinTech & AWS",
+      "url": "https://www.freelancer.com/projects/fintech/senior-software-engineer-java-fintech",
+      "budget": "$4224",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon Web Services",
+        "Apache",
+        "API Development",
+        "Cloud Computing",
+        "FinTech",
+        "Java",
+        "JavaScript",
+        "Linux",
+        "Python",
+        "Software Development"
+      ],
+      "score": 60,
+      "reason": "Mission de développement backend et d’API bien définie, avec un budget mensuel conséquent et un environnement technique sérieux. Elle correspond moins aux préférences Python/Node/IA, impose un poste à temps plein et exige une forte expérience Java/FinTech ainsi qu’une localisation dans certains pays."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/fix-asterisk-agentcallbacklogin-errors",
+      "source": "freelancer",
+      "title": "Fix Asterisk AgentCallbackLogin Errors",
+      "url": "https://www.freelancer.com/projects/api-developmet/fix-asterisk-agentcallbacklogin-errors",
+      "budget": "$205",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Asterisk PBX",
+        "Backend Development",
+        "Debugging",
+        "Linux",
+        "Node.js",
+        "Troubleshooting",
+        "VoIP"
+      ],
+      "score": 58,
+      "reason": "Il s’agit bien de débogage applicatif Node.js avec interaction avec Asterisk, et le problème est relativement ciblé. Le budget de 205 $ est bas et la mission est fortement spécialisée VoIP/Linux, un domaine moins prioritaire pour le profil recherché."
+    },
+    {
+      "id": "freelancer:/projects/ai-model-development/improve-prediction-accuracy",
+      "source": "freelancer",
+      "title": "Improve AI Prediction Accuracy -- 2",
+      "url": "https://www.freelancer.com/projects/ai-model-development/improve-prediction-accuracy",
+      "budget": "$26",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Development",
+        "AI Model Development",
+        "AI Quality Assurance",
+        "AI Training Data",
+        "Deep Learning",
+        "Machine Learning (ML)",
+        "Model Evaluation"
+      ],
+      "score": 58,
+      "reason": "Le sujet correspond directement à l’amélioration d’un modèle IA existant et à l’analyse de code et d’évaluation. Le brief est trop peu détaillé et le budget de 26 $ est très insuffisant pour diagnostiquer sérieusement les causes d’une mauvaise précision."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-website-with-code-verification",
+      "source": "freelancer",
+      "title": "Build Website With Code Verification",
+      "url": "https://www.freelancer.com/projects/web-development/build-website-with-code-verification",
+      "budget": "$973",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CSS",
+        "Graphic Design",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "La fonctionnalité de vérification implique un peu de backend, de base de données et d’API, ce qui constitue un développement réel. Néanmoins, la mission est majoritairement un site statique avec déploiement et administration VPS, domaines explicitement peu recherchés, pour un budget modéré."
+    },
+    {
+      "id": "freelancer:/projects/3d-modelling/container-loading-optimizer",
+      "source": "freelancer",
+      "title": "3D Container Loading Optimizer",
+      "url": "https://www.freelancer.com/projects/3d-modelling/container-loading-optimizer",
+      "budget": "$447",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Modelling",
+        "3D Rendering",
+        "3D Visualization",
+        "HTML",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Three.js",
+        "Web Development"
+      ],
+      "score": 54,
+      "reason": "Projet logiciel intéressant avec algorithme d’optimisation, import de données, export PDF et visualisation web 3D. Cependant, le périmètre est très ambitieux pour 445 $, et il s’éloigne des préférences Python/Node/IA/automatisation."
+    },
+    {
+      "id": "freelancer:/projects/3d-modelling/container-loading-optimizer",
+      "source": "freelancer",
+      "title": "3D Container Loading Optimizer",
+      "url": "https://www.freelancer.com/projects/3d-modelling/container-loading-optimizer",
+      "budget": "$445",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Modelling",
+        "3D Rendering",
+        "3D Visualization",
+        "HTML",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Three.js",
+        "Web Development"
+      ],
+      "score": 54,
+      "reason": "Projet logiciel intéressant avec algorithme d’optimisation, import de données, export PDF et visualisation web 3D. Cependant, le périmètre est très ambitieux pour 445 $, et il s’éloigne des préférences Python/Node/IA/automatisation."
+    },
+    {
+      "id": "freelancer:/projects/embedded-systems/sensor-based-motor-control-firmware",
+      "source": "freelancer",
+      "title": "Sensor-Based Motor Control Firmware",
+      "url": "https://www.freelancer.com/projects/embedded-systems/sensor-based-motor-control-firmware",
+      "budget": "$206",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Arduino",
+        "C Programming",
+        "Electronics",
+        "Embedded Systems",
+        "Firmware Development",
+        "Microcontroller",
+        "Motor Control",
+        "Sensor Integration"
+      ],
+      "score": 52,
+      "reason": "Il s’agit bien de développement logiciel concret avec intégration de capteurs et contrôle moteur. Toutefois, la mission est orientée firmware/C embarqué plutôt que Python, Node.js ou IA, et le brief comme le budget de 206 $ restent très limités."
+    },
+    {
+      "id": "freelancer:/projects/web-development/offline-python-tool-complex-flowchart",
+      "source": "freelancer",
+      "title": "Offline Python Tool: Complex Flowchart & Architecture Image to Editable Visio (.vsdx) Converter",
+      "url": "https://www.freelancer.com/projects/web-development/offline-python-tool-complex-flowchart",
+      "budget": "$40",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "PHP",
+        "SEO",
+        "Web Application",
+        "Web Design",
+        "Web Development",
+        "Website Design",
+        "WordPress"
+      ],
+      "score": 45,
+      "reason": "Très forte adéquation technique avec Python, vision par ordinateur, OCR et génération de fichiers Visio éditables. Toutefois, le budget de 40 $ est totalement disproportionné par rapport à un périmètre aussi complexe, ce qui rend la mission peu crédible."
+    }
+  ]
+}
