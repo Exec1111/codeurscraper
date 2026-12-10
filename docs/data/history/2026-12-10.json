@@ -1,0 +1,425 @@
+{
+  "generated_at": "2026-12-10T20:30:35.782302+00:00",
+  "new_listings_scanned": 316,
+  "missions": [
+    {
+      "id": "freelancer:/projects/full-stack-development/senior-full-stack-developer-build",
+      "source": "freelancer",
+      "title": "# Senior Full-Stack Developer – Build Approva SaaS Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/senior-full-stack-developer-build",
+      "budget": "$407",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Management",
+        "Full Stack Development",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "SaaS Development",
+        "Typescript",
+        "Vercel",
+        "Web Development"
+      ],
+      "score": 82,
+      "reason": "Excellent projet de développement logiciel avec Node.js, TypeScript, PostgreSQL, API, SaaS multi-tenant, sécurité et paiements, décrit avec beaucoup de précision. L’absence de budget fixe est positive, même si l’ampleur du projet implique une charge importante et une sélection probablement exigeante."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/workflow-automation-specialist",
+      "source": "freelancer",
+      "title": "AI Workflow Automation Specialist",
+      "url": "https://www.freelancer.com/projects/ai-automation/workflow-automation-specialist",
+      "budget": "$978",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Development",
+        "AI Integration",
+        "AI Workflow Automation",
+        "Data Management",
+        "Data Processing",
+        "Excel",
+        "Software Architecture",
+        "Visual Basic",
+        "Visual Basic for Apps"
+      ],
+      "score": 78,
+      "reason": "Mission claire d’automatisation applicative combinant système public, Outlook, Excel, alertes et traitement de données, avec un budget relativement cohérent. Elle correspond bien aux compétences recherchées, même si le niveau d’IA attendu et les modalités d’accès au système judiciaire restent à préciser."
+    },
+    {
+      "id": "freelancer:/projects/web-development/casting-agency-website-development",
+      "source": "freelancer",
+      "title": "Casting Agency Website Development",
+      "url": "https://www.freelancer.com/projects/web-development/casting-agency-website-development",
+      "budget": "$1870",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Airtable",
+        "Backend Development",
+        "CSS",
+        "Database Development",
+        "Database Programming",
+        "Frontend Development",
+        "HTML",
+        "Web Application",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 78,
+      "reason": "Il s’agit d’une véritable application web avec backend, base de données, authentification, profils, médias et contrôle d’accès, avec un budget de 1 870 $ relativement cohérent. Le projet est moins orienté Python/IA, mais reste une mission de développement logiciel claire et pertinente."
+    },
+    {
+      "id": "freelancer:/projects/data-collection/long-term-web-scraping-data",
+      "source": "freelancer",
+      "title": "Long-Term Web Scraping Data Team",
+      "url": "https://www.freelancer.com/projects/data-collection/long-term-web-scraping-data",
+      "budget": "$372",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Collection",
+        "Data Entry",
+        "Data Extraction",
+        "Data Management",
+        "Data Mining",
+        "Database Development",
+        "Excel",
+        "Web Scraping"
+      ],
+      "score": 75,
+      "reason": "Mission directement liée au scraping, à l’extraction, au nettoyage, à la déduplication et aux bases de données, avec une perspective récurrente. Le budget de 372 $ est acceptable pour un périmètre initial, mais les tâches de collecte peuvent être davantage opérationnelles que du développement applicatif."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/cross-platform-pdf-chatbot",
+      "source": "freelancer",
+      "title": "Cross-Platform PDF Chatbot",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/cross-platform-pdf-chatbot",
+      "budget": "$580",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Content Creation",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "Desktop Application",
+        "PDF"
+      ],
+      "score": 72,
+      "reason": "Projet pertinent en IA/LLM avec traitement de PDF, recherche documentaire et application desktop multiplateforme, et livrables clairement spécifiés. Le budget de 580 $ reste faible pour deux versions Windows et Mac avec une expérience fiable, mais le périmètre est nettement plus réaliste que les grands projets listés."
+    },
+    {
+      "id": "freelancer:/projects/c-sharp-programming/decrypt-xml-generate-pins",
+      "source": "freelancer",
+      "title": "Decrypt XML and Generate PINs -- 2",
+      "url": "https://www.freelancer.com/projects/c-sharp-programming/decrypt-xml-generate-pins",
+      "budget": "$1266",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "Java",
+        "PHP",
+        "Software Architecture",
+        "XML"
+      ],
+      "score": 70,
+      "reason": "Mission technique précise, avec déchiffrement XML, extraction de champs, génération algorithmique et remise du code source. Le budget de 1 266 $ est cohérent avec un développement ciblé, même si le langage principal C# est moins proche des préférences Python/Node.js."
+    },
+    {
+      "id": "freelancer:/projects/data-extraction/extract-government-public-records",
+      "source": "freelancer",
+      "title": "Extract Government Public Records",
+      "url": "https://www.freelancer.com/projects/data-extraction/extract-government-public-records",
+      "budget": "$198",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Cleansing",
+        "Data Entry",
+        "Data Extraction",
+        "Data Management",
+        "Data Processing",
+        "Excel",
+        "Web Scraping"
+      ],
+      "score": 62,
+      "reason": "Le besoin de scraping et d’extraction est clair et techniquement accessible, avec un livrable bien défini en CSV ou Excel. Il s’agit toutefois d’une tâche ponctuelle et assez limitée, avec peu de développement applicatif réutilisable."
+    },
+    {
+      "id": "freelancer:/projects/api/telegram-message-capture-api",
+      "source": "freelancer",
+      "title": "Telegram Message Capture API",
+      "url": "https://www.freelancer.com/projects/api/telegram-message-capture-api",
+      "budget": "$109",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "C# Programming",
+        "Database Management",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Telegram API",
+        "Web Development"
+      ],
+      "score": 60,
+      "reason": "Mission technique bien cadrée autour d’une API Telegram, d’un stockage structuré et de la gestion de pièces jointes. Le périmètre semble faisable, mais le budget de 109 $ est bas et les technologies proposées ne correspondent pas particulièrement à Python ou Node.js."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/connect-whatsapp-business-lark-base",
+      "source": "freelancer",
+      "title": "Connect WhatsApp Business to Lark Base",
+      "url": "https://www.freelancer.com/projects/api-integration/connect-whatsapp-business-lark-base",
+      "budget": "$167",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "Database Management",
+        "Workflow Automation"
+      ],
+      "score": 58,
+      "reason": "Intégration API et automatisation clairement définies, avec synchronisation de données et gestion de statuts. Le budget de 167 $ est cependant faible pour une intégration WhatsApp-Lark fiable, notamment selon l’API WhatsApp retenue."
+    },
+    {
+      "id": "freelancer:/projects/email-marketing/pabbly-automation-for-edtech-funnel",
+      "source": "freelancer",
+      "title": "Pabbly Automation for EdTech Funnel",
+      "url": "https://www.freelancer.com/projects/email-marketing/pabbly-automation-for-edtech-funnel",
+      "budget": "$241",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Email Marketing",
+        "Lead Generation",
+        "Payment Processing",
+        "Sales",
+        "Workflow Automation"
+      ],
+      "score": 58,
+      "reason": "Brief très détaillé et intéressant pour l’automatisation d’API, WhatsApp, CRM et paiements, avec des critères d’acceptation explicites. Toutefois, 13 workflows complexes pour 241 $ constituent un budget très faible, et la mission repose fortement sur une plateforme no-code plutôt que sur du développement logiciel."
+    },
+    {
+      "id": "freelancer:/projects/software-development/custom-lead-management-crm-development",
+      "source": "freelancer",
+      "title": "Custom Lead Management CRM Development /Dialer",
+      "url": "https://www.freelancer.com/projects/software-development/custom-lead-management-crm-development",
+      "budget": "$500",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Bank Reconciliation",
+        "CRM",
+        "Database Management",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 55,
+      "reason": "Le projet comporte du développement applicatif, des intégrations API, un CRM et de l’automatisation de leads, avec une demande de livraison du code source. Cependant, le budget maximal de 500 $ est très bas pour l’ensemble du périmètre, et l’intégration de plusieurs plateformes risque d’être sous-estimée."
+    },
+    {
+      "id": "freelancer:/projects/machine-learning/senior-engineer-for-production-systems",
+      "source": "freelancer",
+      "title": "Senior AI/ML Engineer for Production Systems",
+      "url": "https://www.freelancer.com/projects/machine-learning/senior-engineer-for-production-systems",
+      "budget": "$124",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Deep Learning",
+        "Graphic Design",
+        "Java",
+        "Machine Learning (ML)",
+        "Python",
+        "Pytorch",
+        "Software Architecture",
+        "Tensorflow"
+      ],
+      "score": 45,
+      "reason": "Le contenu est très pertinent pour l’IA, Python et les systèmes de production. Néanmoins, le périmètre couvre de nombreux domaines complexes et le budget annoncé de 124 $ est manifestement incompatible avec un profil senior et une livraison complète."
+    },
+    {
+      "id": "freelancer:/projects/ai-image-generation/image-generation-specialist",
+      "source": "freelancer",
+      "title": "AI Image Generation Specialist",
+      "url": "https://www.freelancer.com/projects/ai-image-generation/image-generation-specialist",
+      "budget": "$221",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Modelling",
+        "AI Image Generation",
+        "Computer Vision",
+        "Deep Learning",
+        "Image Processing",
+        "Machine Learning (ML)",
+        "Matlab and Mathematica",
+        "Photoshop"
+      ],
+      "score": 45,
+      "reason": "Mission cohérente avec le machine learning, la vision et l’IA générative, mais elle demande du fine-tuning et des pipelines d’entraînement avancés. Le budget de 221 $ est beaucoup trop faible pour ce niveau d’expertise et la mission est moins alignée avec le backend, les API ou l’automatisation recherchés."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/telegram-swiggy-food-ordering-bot",
+      "source": "freelancer",
+      "title": "Telegram Swiggy Food Ordering Bot",
+      "url": "https://www.freelancer.com/projects/api-integration/telegram-swiggy-food-ordering-bot",
+      "budget": "$82",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Bot Development",
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Python",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "Le bot Telegram, le panier partagé et l’intégration d’une API officielle constituent un développement applicatif intéressant et légalement mieux cadré. Néanmoins, le budget de 82 $ est très insuffisant pour un bot complet avec dashboard, gestion des commandes et dépendance à l’accès partenaire."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-global-social-posting-platform",
+      "source": "freelancer",
+      "title": "Build Global Social Posting Platform",
+      "url": "https://www.freelancer.com/projects/web-development/build-global-social-posting-platform",
+      "budget": "$414",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "PHP",
+        "User Interface / IA",
+        "Web Development",
+        "Website Design",
+        "WordPress"
+      ],
+      "score": 45,
+      "reason": "La mission implique du backend, une base de données, des règles d’expiration et des permissions, donc un vrai développement applicatif. Cependant, le périmètre reste assez large pour 414 $, avec une composante site/social et potentiellement WordPress qui correspond moins aux préférences."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-integrated-digital-transformation",
+      "source": "freelancer",
+      "title": "Build Integrated Digital Transformation Platform",
+      "url": "https://www.freelancer.com/projects/web-development/build-integrated-digital-transformation",
+      "budget": "$2131",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Angular",
+        "API Integration",
+        "Mobile App Development",
+        "MongoDB",
+        "Next.js",
+        "PHP",
+        "Python",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 35,
+      "reason": "Le projet contient bien du développement logiciel, des API, un CRM et un backend, mais il cumule site, portail, mobile, événements, annuaire et analytics dans un périmètre gigantesque. Le budget de 2 131 $ est insuffisant et la contrainte de présence sur site à Delhi NCR est fortement pénalisante."
+    },
+    {
+      "id": "freelancer:/projects/unity/unity-baseball-simulator-animation",
+      "source": "freelancer",
+      "title": "Unity Baseball Simulator Animation",
+      "url": "https://www.freelancer.com/projects/unity/unity-baseball-simulator-animation",
+      "budget": "$301",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Animation",
+        "3D Design",
+        "3D Modelling",
+        "C# Programming",
+        "Game Development",
+        "Mobile App Development",
+        "Unity",
+        "Unity 3D"
+      ],
+      "score": 35,
+      "reason": "Le projet est techniquement détaillé et implique une simulation temps réel ainsi qu’une intégration de données, mais il relève surtout de Unity, du jeu vidéo, de la 3D et du matériel de projection. Le budget de 301 $ est trop faible pour une expérience multi-écrans complète."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/job-search-automation-platform",
+      "source": "freelancer",
+      "title": "AI Job Search Automation Platform",
+      "url": "https://www.freelancer.com/projects/ai-automation/job-search-automation-platform",
+      "budget": "$86",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Automation",
+        "AI Integration",
+        "AI Model Development",
+        "Automation",
+        "HTML",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "Le sujet correspond à l’IA, au scraping et à l’automatisation, et le brief prend en compte les restrictions des plateformes. Toutefois, l’automatisation de candidatures est complexe et potentiellement limitée par les conditions d’utilisation, tandis que le budget strict de 75 AUD est dérisoire."
+    },
+    {
+      "id": "freelancer:/projects/firmware-development/faucet-status-monitor",
+      "source": "freelancer",
+      "title": "Wi-Fi Faucet Status Monitor",
+      "url": "https://www.freelancer.com/projects/firmware-development/faucet-status-monitor",
+      "budget": "$116",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Arduino",
+        "Electrical Engineering",
+        "Electronics",
+        "Embedded Systems",
+        "Firmware Development",
+        "Microcontroller",
+        "Sensor Integration"
+      ],
+      "score": 25,
+      "reason": "Le projet comporte une partie firmware et communication API, mais il est principalement orienté conception matérielle, capteur et électronique. Le budget de 116 $ est en outre trop faible pour fournir un prototype IoT complet et fiable."
+    },
+    {
+      "id": "codeur:494261",
+      "source": "codeur",
+      "title": "Application SaaS hygiène pour cabinets dentaires, hébergement HDS",
+      "url": "https://www.codeur.com/projects/494261-application-saas-hygiene-pour-cabinets-dentaires-hebergement-hds",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 96,
+      "views": "3983 Vues",
+      "tags": [
+        "SaaS",
+        "Développement spécifique",
+        "Full-stack"
+      ],
+      "score": 22,
+      "reason": "Le projet SaaS et la conformité technique pourraient correspondre à du développement logiciel, mais l’exigence d’expérience HDS est très spécialisée et il y a déjà 96 offres, largement au-dessus du seuil de concurrence souhaité. La mission est donc peu intéressante malgré un budget potentiellement correct."
+    }
+  ]
+}
