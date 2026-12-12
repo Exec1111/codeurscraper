@@ -1,0 +1,430 @@
+{
+  "generated_at": "2026-12-12T20:20:37.343229+00:00",
+  "new_listings_scanned": 294,
+  "missions": [
+    {
+      "id": "codeur:494373",
+      "source": "codeur",
+      "title": "Développeur blockchain, Développeur back-end, Développeur full-stack",
+      "url": "https://www.codeur.com/projects/494373-developpeur-blockchain-developpeur-back-end-developpeur-full-stack",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 18,
+      "views": "846 Vues",
+      "tags": [
+        "Blockchain",
+        "Back-end",
+        "Full-stack"
+      ],
+      "score": 82,
+      "reason": "Mission technique et bien cadrée, avec un budget cohérent et un vrai besoin de reprise backend, blockchain et sécurité. Elle exige cependant une forte expertise Rust/Solidity très spécialisée et comporte déjà 18 offres."
+    },
+    {
+      "id": "freelancer:/projects/python/development-ortho-decision-powered",
+      "source": "freelancer",
+      "title": "Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software",
+      "url": "https://www.freelancer.com/projects/python/development-ortho-decision-powered",
+      "budget": "$78",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Integration",
+        "AI Model Development",
+        "AI Research",
+        "AI Workflow Automation",
+        "API Development",
+        "Database Management",
+        "Python",
+        "Streamlit"
+      ],
+      "score": 72,
+      "reason": "Très forte adéquation avec Python, IA, intégrations d’API et génération de rapports, dans un brief particulièrement détaillé. Le prototype demandé reste conséquent et le budget de 78 $ est totalement disproportionné."
+    },
+    {
+      "id": "freelancer:/projects/anomaly-detection/behavioural-intrusion-detection-system",
+      "source": "freelancer",
+      "title": "AI Behavioural Intrusion Detection System",
+      "url": "https://www.freelancer.com/projects/anomaly-detection/behavioural-intrusion-detection-system",
+      "budget": "$540",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Anomaly Detection",
+        "Flask",
+        "Java",
+        "Machine Learning (ML)",
+        "Python",
+        "Software Architecture",
+        "SQLite",
+        "Streamlit"
+      ],
+      "score": 70,
+      "reason": "Projet pertinent en Python et machine learning, avec des fonctionnalités et une stack précisément décrites. Le périmètre est important pour un budget de 540 $, notamment avec le temps réel, le dashboard et les réponses automatisées."
+    },
+    {
+      "id": "freelancer:/projects/flutter/complete-flutter-firebase-transport-erp",
+      "source": "freelancer",
+      "title": "Complete Flutter Firebase Transport ERP",
+      "url": "https://www.freelancer.com/projects/flutter/complete-flutter-firebase-transport-erp",
+      "budget": "$559",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Cloud Computing",
+        "Dart",
+        "Flutter",
+        "Mobile App Development",
+        "Payment Processing",
+        "Software Testing"
+      ],
+      "score": 70,
+      "reason": "Brief structuré, code existant à reprendre et nombreuses tâches applicatives concrètes en Flutter, Firebase et Node.js, avec une méthode par audit et milestones. Le périmètre reste important pour 559 $, notamment pour les modules financiers, rapports et tests."
+    },
+    {
+      "id": "freelancer:/projects/react-js/website-for-gaming-bating",
+      "source": "freelancer",
+      "title": "Website for gaming bating",
+      "url": "https://www.freelancer.com/projects/react-js/website-for-gaming-bating",
+      "budget": "$1016",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "Mobile App Development",
+        "Node.js",
+        "PHP",
+        "React.js",
+        "Website Design"
+      ],
+      "score": 68,
+      "reason": "Projet de développement full-stack intéressant avec API temps réel, WebSockets, backend Node.js et système de comptes, pour un budget relativement supérieur aux autres offres. Le périmètre est néanmoins large et le contexte de paris/gaming peut impliquer des contraintes réglementaires."
+    },
+    {
+      "id": "freelancer:/projects/powerapps/powerapps-delivery-tracking-integration",
+      "source": "freelancer",
+      "title": "PowerApps QR Delivery Tracking Integration",
+      "url": "https://www.freelancer.com/projects/powerapps/powerapps-delivery-tracking-integration",
+      "budget": "$366",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "C# Programming",
+        "JavaScript",
+        "PHP",
+        "PowerApps",
+        "Python",
+        "Sharepoint",
+        "Software Architecture"
+      ],
+      "score": 65,
+      "reason": "Brief concret mêlant génération de QR codes, logique Python, intégration SharePoint/PowerApps et suivi de livraison. Le budget de 366 $ est limité mais le périmètre semble plus raisonnable qu’une application complète."
+    },
+    {
+      "id": "freelancer:/projects/ai-content-creation/multilingual-writing-tools-integration",
+      "source": "freelancer",
+      "title": "Multilingual AI Writing Tools Integration",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/multilingual-writing-tools-integration",
+      "budget": "$352",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Content Creation",
+        "AI Integration",
+        "AI Writing",
+        "Arabic Translator",
+        "Article Writing",
+        "Content Management System (CMS)",
+        "Content Writing",
+        "Translation"
+      ],
+      "score": 65,
+      "reason": "Bonne adéquation avec l’intégration d’outils IA et de workflows de contenu, avec des besoins fonctionnels bien identifiés. Le budget de 352 $ est limité, et la qualité réelle des sorties multilingues devra être précisée."
+    },
+    {
+      "id": "freelancer:/projects/web-development/php-mysql-lead-points-platform",
+      "source": "freelancer",
+      "title": "PHP MySQL Lead Points Platform",
+      "url": "https://www.freelancer.com/projects/web-development/php-mysql-lead-points-platform",
+      "budget": "$230",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Management",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 63,
+      "reason": "Mission backend claire avec gestion de comptes, points, accès conditionnel aux leads et administration. La stack PHP/MySQL est exploitable, mais le budget de 230 $ reste faible pour une implémentation sécurisée et complète."
+    },
+    {
+      "id": "freelancer:/projects/data-processing/hotel-scraper-development",
+      "source": "freelancer",
+      "title": "Hotel Scraper Development",
+      "url": "https://www.freelancer.com/projects/data-processing/hotel-scraper-development",
+      "budget": "$133",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "Data Processing",
+        "MySQL",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Web Development",
+        "Web Scraping"
+      ],
+      "score": 62,
+      "reason": "Mission très alignée avec le scraping Python, la gestion de sessions authentifiées et le traitement de données, avec un brief relativement clair. Le budget de 133 $ est toutefois faible pour deux sites et un scraper robuste."
+    },
+    {
+      "id": "freelancer:/projects/binance/binance-futures-listing-trading-bot",
+      "source": "freelancer",
+      "title": "Binance Futures Listing Trading Bot",
+      "url": "https://www.freelancer.com/projects/binance/binance-futures-listing-trading-bot",
+      "budget": "$192",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "API",
+        "Binance",
+        "Financial APIs",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Risk Management",
+        "Software Architecture",
+        "Trading Bot Development"
+      ],
+      "score": 60,
+      "reason": "Mission techniquement intéressante en automatisation, API Binance et trading algorithmique, avec un brief exploitable. Le budget de 192 $ reste très faible pour un bot de trading robuste, sécurisé et testable."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-click-view-location-map",
+      "source": "freelancer",
+      "title": "Build Click-to-View Location Map",
+      "url": "https://www.freelancer.com/projects/web-development/build-click-view-location-map",
+      "budget": "$122",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "CSS",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 58,
+      "reason": "Fonctionnalité bien définie, techniquement simple, avec gestion des permissions et compatibilité mobile/desktop. Le budget de 122 $ est acceptable pour un petit module, mais la mission est limitée et peu orientée backend."
+    },
+    {
+      "id": "freelancer:/projects/binance/binance-futures-listing-trading-bot-40863279",
+      "source": "freelancer",
+      "title": "Binance Futures Listing Trading Bot -- 2",
+      "url": "https://www.freelancer.com/projects/binance/binance-futures-listing-trading-bot-40863279",
+      "budget": "$71",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "API",
+        "Binance",
+        "Financial APIs",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Risk Management",
+        "Software Architecture",
+        "Trading Bot Development"
+      ],
+      "score": 55,
+      "reason": "Le développement d’un bot Python/API/WebSocket correspond bien aux critères d’automatisation et d’intégration. Le budget de 71 $ est néanmoins très insuffisant pour une exécution fiable sur des marchés financiers et la gestion des risques."
+    },
+    {
+      "id": "freelancer:/projects/database-management/gold-loan-management-software",
+      "source": "freelancer",
+      "title": "Gold Loan Management Software",
+      "url": "https://www.freelancer.com/projects/database-management/gold-loan-management-software",
+      "budget": "$281",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Entry",
+        "Data Management",
+        "Database Management",
+        "Desktop Application",
+        "Financial Software Development",
+        "Payment Processing",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 55,
+      "reason": "Le besoin logiciel et les fonctionnalités de calcul, suivi et rappels sont compréhensibles. Le projet est toutefois assez large, peu spécifié techniquement et sous-budgeté à 281 $."
+    },
+    {
+      "id": "freelancer:/projects/web-development/revamp-site-with-wallet-payments",
+      "source": "freelancer",
+      "title": "Revamp Site With Wallet Payments",
+      "url": "https://www.freelancer.com/projects/web-development/revamp-site-with-wallet-payments",
+      "budget": "$129",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Graphic Design",
+        "HTML",
+        "Payment Gateway Integration",
+        "PHP",
+        "UI / User Interface",
+        "Web Development",
+        "Website Design",
+        "Website Development"
+      ],
+      "score": 55,
+      "reason": "Mission applicative claire autour d’un wallet, de Razorpay et de transactions sécurisées sur une base existante. Le budget de 129 $ est faible pour garantir une implémentation financière correcte, et le volet redesign est moins pertinent."
+    },
+    {
+      "id": "freelancer:/projects/ui-design/equine-health-rodeo-app-development",
+      "source": "freelancer",
+      "title": "Equine Health & Rodeo App Development",
+      "url": "https://www.freelancer.com/projects/ui-design/equine-health-rodeo-app-development",
+      "budget": "$173",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Design",
+        "Graphic Design",
+        "Mobile Accessibility",
+        "Mobile App Development",
+        "Mobile App Testing",
+        "Mobile Development",
+        "UI / User Interface",
+        "User Experience Research",
+        "Website Design"
+      ],
+      "score": 45,
+      "reason": "Le projet comporte de la gestion de documents, des notifications, des rôles et des workflows applicatifs intéressants. Cependant, il s’agit d’une application mobile assez large, peu détaillée techniquement et très sous-budgetée à 173 $."
+    },
+    {
+      "id": "freelancer:/projects/data-analysis/one-word",
+      "source": "freelancer",
+      "title": "One word r",
+      "url": "https://www.freelancer.com/projects/data-analysis/one-word",
+      "budget": "$261",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Accounting",
+        "Business Analysis",
+        "Business Intelligence",
+        "Data Analysis",
+        "Data Integration",
+        "Data Management",
+        "Data Visualization",
+        "Financial Analysis",
+        "Software Architecture"
+      ],
+      "score": 40,
+      "reason": "Le besoin inclut intégration de données, dashboards et prévisions, ce qui est pertinent pour du développement analytique. Le brief reste très vague sur les sources, les méthodes et les livrables, avec un budget limité à 261 $."
+    },
+    {
+      "id": "freelancer:/projects/postgresql/indian-restaurant-pos-aggregator",
+      "source": "freelancer",
+      "title": "Indian Restaurant POS and Aggregator Integration",
+      "url": "https://www.freelancer.com/projects/postgresql/indian-restaurant-pos-aggregator",
+      "budget": "$87",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "API Integration",
+        "Backend Development",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "PostgreSQL",
+        "Rust",
+        "SaaS",
+        "Website Design"
+      ],
+      "score": 38,
+      "reason": "Le projet est un vrai développement backend SaaS avec intégrations API et architecture multi-tenant, mais son périmètre est extrêmement vaste. Le budget affiché de 87 $ est incohérent avec les exigences, malgré la mention d’un budget négociable de 5 000 $ dans le brief."
+    },
+    {
+      "id": "freelancer:/projects/ai-app-development/build-career-development-platform",
+      "source": "freelancer",
+      "title": "Build AI Career Development Platform",
+      "url": "https://www.freelancer.com/projects/ai-app-development/build-career-development-platform",
+      "budget": "$264",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Chatbot",
+        "CRM",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "SEO",
+        "Website Design"
+      ],
+      "score": 35,
+      "reason": "Le projet comporte des fonctionnalités IA et CRM intéressantes, mais demande une plateforme complète avec UX, SEO, sécurité et administration. Le budget de 264 $ est très insuffisant pour ce périmètre et le brief reste peu technique."
+    },
+    {
+      "id": "freelancer:/projects/ios/user-connection-mobile-app-development",
+      "source": "freelancer",
+      "title": "User Connection Mobile App Development",
+      "url": "https://www.freelancer.com/projects/ios/user-connection-mobile-app-development",
+      "budget": "$93",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Backend Development",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "UI / User Interface",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 35,
+      "reason": "Le besoin de messagerie temps réel et de backend correspond au développement logiciel, mais le brief reste générique et demande une application iOS/Android complète. Le budget de 93 $ est clairement insuffisant pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/software-development/custom-windows-browser-for-metaverse",
+      "source": "freelancer",
+      "title": "Custom Windows Browser for Metaverse Learn",
+      "url": "https://www.freelancer.com/projects/software-development/custom-windows-browser-for-metaverse",
+      "budget": "$66",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Application Packaging",
+        "C# Programming",
+        "Desktop Application",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering",
+        "Web Development",
+        "Web Services",
+        "Windows Desktop"
+      ],
+      "score": 30,
+      "reason": "Développement applicatif réel autour d’un navigateur Windows personnalisé, mais le périmètre inclut packaging, sécurité, administration et compatibilité avec une plateforme externe. Le budget de 66 $ est manifestement irréaliste."
+    }
+  ]
+}
