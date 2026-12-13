@@ -1,0 +1,432 @@
+{
+  "generated_at": "2026-12-13T19:41:11.516262+00:00",
+  "new_listings_scanned": 319,
+  "missions": [
+    {
+      "id": "freelancer:/projects/informatica-powercenter-etl/build-school-data-platform-with",
+      "source": "freelancer",
+      "title": "Build a School Data Platform with Automated Imports, Dashboards and Reports",
+      "url": "https://www.freelancer.com/projects/informatica-powercenter-etl/build-school-data-platform-with",
+      "budget": "$3634",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Data Visualization",
+        "Informatica Powercenter ETL",
+        "PostgreSQL",
+        "Process Automation",
+        "Python",
+        "React.js",
+        "Server to Server Facebook API Integration",
+        "Software Testing"
+      ],
+      "score": 88,
+      "reason": "Excellent alignement avec le développement backend, Python, ETL, automatisation, bases de données et dashboards, avec un brief particulièrement précis. Le périmètre reste important, mais le budget est plus cohérent et le découpage pilote/full rollout est professionnel."
+    },
+    {
+      "id": "freelancer:/projects/nextjs/sales-forecasting-chat-agent",
+      "source": "freelancer",
+      "title": "AI Sales Forecasting Chat Agent",
+      "url": "https://www.freelancer.com/projects/nextjs/sales-forecasting-chat-agent",
+      "budget": "$940",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "Next.js",
+        "PHP",
+        "SEO",
+        "Website Design"
+      ],
+      "score": 70,
+      "reason": "Bon sujet IA/LLM avec analyse de données, prévisions et interface conversationnelle, dans une stack web exploitable. Le brief manque toutefois de précisions sur les données, la méthode de forecasting et le budget de 940 $ reste limité."
+    },
+    {
+      "id": "freelancer:/projects/marketplace-development/solar-panel-marketplace-application",
+      "source": "freelancer",
+      "title": "Solar Panel Marketplace Application",
+      "url": "https://www.freelancer.com/projects/marketplace-development/solar-panel-marketplace-application",
+      "budget": "$1968",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "C# Programming",
+        "Database Management",
+        "Logistics",
+        "Marketplace Development",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 69,
+      "reason": "Projet applicatif bien orienté backend, API, marketplace, paiement et intégration logistique, avec un budget plus crédible que la plupart des annonces. Le périmètre reste large et le brief ne précise pas suffisamment la plateforme cible, les règles métier et les étapes de livraison."
+    },
+    {
+      "id": "freelancer:/projects/amazon-web-services/amazon-api-automated-repricing-tool",
+      "source": "freelancer",
+      "title": "Amazon SP-API Automated Repricing Tool",
+      "url": "https://www.freelancer.com/projects/amazon-web-services/amazon-api-automated-repricing-tool",
+      "budget": "$222",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon Web Services",
+        "API Development",
+        "Automation",
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 68,
+      "reason": "Mission très bien spécifiée, fortement orientée Python/Node.js, API et automatisation. Le budget de 222 $ est toutefois très faible pour une intégration Amazon SP-API complète avec interface, planification, tests et documentation."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/automate-bpo-data-documents",
+      "source": "freelancer",
+      "title": "Automate BPO Data and Documents",
+      "url": "https://www.freelancer.com/projects/ai-agents/automate-bpo-data-documents",
+      "budget": "$615",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "Data Entry",
+        "Excel",
+        "Java",
+        "PHP",
+        "Software Architecture",
+        "Workflow Automation"
+      ],
+      "score": 68,
+      "reason": "Mission directement centrée sur les agents IA, l’extraction de documents, les emails et les intégrations d’outils métier. Le brief reste assez général et 615 $ est probablement faible pour une solution fiable couvrant tous ces flux."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/automate-bpo-data-documents",
+      "source": "freelancer",
+      "title": "Automate BPO Data and Documents",
+      "url": "https://www.freelancer.com/projects/ai-agents/automate-bpo-data-documents",
+      "budget": "$615",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "Data Entry",
+        "Excel",
+        "Java",
+        "PHP",
+        "Software Architecture",
+        "Workflow Automation"
+      ],
+      "score": 68,
+      "reason": "Mission directement centrée sur les agents IA, l’extraction de documents, les emails et les intégrations d’outils métier. Le brief reste assez général et 615 $ est probablement faible pour une solution fiable couvrant tous ces flux."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/whatsapp-instagram-sales-agent-for",
+      "source": "freelancer",
+      "title": "AI WhatsApp & Instagram Sales Agent for a Fashion Store (with MCP)",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/whatsapp-instagram-sales-agent-for",
+      "budget": "$197",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Development",
+        "AI Integration",
+        "Mobile App Development",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "WooCommerce"
+      ],
+      "score": 67,
+      "reason": "Très bon alignement avec les agents IA, les API Meta, WooCommerce, les intégrations et l’automatisation commerciale, avec des besoins clairement listés. La phase de faisabilité est raisonnable, mais le budget annoncé est faible pour le produit complet et certaines fonctions peuvent être contraintes par les API."
+    },
+    {
+      "id": "freelancer:/projects/ai-content-creation/integrate-multilingual-writing-tools",
+      "source": "freelancer",
+      "title": "Integrate Multilingual AI Writing Tools",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/integrate-multilingual-writing-tools",
+      "budget": "$358",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Content Creation",
+        "AI Integration",
+        "AI Writing",
+        "Content Management System (CMS)",
+        "HTML",
+        "Mobile App Development",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 63,
+      "reason": "Intégration d’IA générative clairement ciblée avec sélection de langue et génération de contenu, ce qui correspond bien aux critères. Le brief reste peu détaillé sur la stack existante, la sécurité et les limites de génération, avec un budget modeste."
+    },
+    {
+      "id": "freelancer:/projects/celery/develop-google-search-maps-rank",
+      "source": "freelancer",
+      "title": "Develop Google Search and Maps Rank Tracker",
+      "url": "https://www.freelancer.com/projects/celery/develop-google-search-maps-rank",
+      "budget": "$750",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Celery",
+        "CSS",
+        "Data Management",
+        "Database Development",
+        "Figma",
+        "Full Stack Development",
+        "Google Analytics",
+        "JavaScript",
+        "JSON",
+        "Python",
+        "REST API",
+        "SEO",
+        "SEO Auditing",
+        "UX / User Experience"
+      ],
+      "score": 62,
+      "reason": "Projet techniquement pertinent en Python, scraping/API, Celery et dashboard, avec un brief détaillé. Le périmètre est cependant très large et le budget de 750 $ paraît nettement insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/flutter/laravel-flutter-development-existing",
+      "source": "freelancer",
+      "title": "Laravel and Flutter Development; existing code needs fixing",
+      "url": "https://www.freelancer.com/projects/flutter/laravel-flutter-development-existing",
+      "budget": "$633",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Flutter",
+        "Laravel",
+        "Mobile App Development",
+        "MySQL",
+        "PHP",
+        "Web Development",
+        "Website Development"
+      ],
+      "score": 61,
+      "reason": "Mission de développement et correction applicative concrète sur Laravel et Flutter, avec un processus de test explicite. L’absence de périmètre précis et le fonctionnement en demandes successives à budget fixe rendent toutefois la sélection moins prévisible."
+    },
+    {
+      "id": "freelancer:/projects/javascript/photobooth-system-phase",
+      "source": "freelancer",
+      "title": "QR Photobooth System Phase 2",
+      "url": "https://www.freelancer.com/projects/javascript/photobooth-system-phase",
+      "budget": "$132",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Management",
+        "Google Analytics",
+        "iPhone",
+        "JavaScript",
+        "Mobile App Development",
+        "PostgreSQL",
+        "UI / User Interface",
+        "User Experience Research",
+        "Web Development",
+        "Website Optimization"
+      ],
+      "score": 60,
+      "reason": "Périmètre applicatif assez concret autour des rôles, files de traitement, persistance et reprise après incident. Le budget de 132 $ est très faible et la stack semble plutôt JavaScript/mobile que Python ou backend moderne."
+    },
+    {
+      "id": "freelancer:/projects/artificial-intelligence/document-symbol-recognition-software",
+      "source": "freelancer",
+      "title": "Document Symbol Recognition Software",
+      "url": "https://www.freelancer.com/projects/artificial-intelligence/document-symbol-recognition-software",
+      "budget": "$270",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Computer Vision",
+        "Data Processing",
+        "Image Analysis",
+        "Image Processing",
+        "OCR",
+        "PDF",
+        "Software Development"
+      ],
+      "score": 57,
+      "reason": "Bon alignement avec la vision par ordinateur, l’OCR, le traitement PDF et le développement logiciel. Le besoin d’interface et de reconnaissance robuste est conséquent au regard du budget de 270 $."
+    },
+    {
+      "id": "codeur:494427",
+      "source": "codeur",
+      "title": "Logiciel caméra thermique",
+      "url": "https://www.codeur.com/projects/494427-logiciel-camera-thermique",
+      "budget": "10 000 € et plus",
+      "offers": 38,
+      "views": "1177 Vues",
+      "tags": [
+        "Développement spécifique",
+        "Logiciel",
+        "Système embarqué"
+      ],
+      "score": 56,
+      "reason": "Projet de développement logiciel embarqué très intéressant, combinant caméra thermique, ESP32, acquisition, analyse d’images et génération de rapports. Il correspond bien techniquement, mais les 38 offres dépassent le seuil de concurrence souhaité."
+    },
+    {
+      "id": "freelancer:/projects/automation/automate-bulk-video-downloads",
+      "source": "freelancer",
+      "title": "Automate Bulk Video Downloads",
+      "url": "https://www.freelancer.com/projects/automation/automate-bulk-video-downloads",
+      "budget": "$18",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Linux",
+        "Python",
+        "Scripting",
+        "Software Architecture",
+        "Video Editing",
+        "Video Processing",
+        "Web Scraping"
+      ],
+      "score": 55,
+      "reason": "Petit script Python d’automatisation clairement décrit et techniquement réalisable. Le budget de 18 $ est néanmoins très bas, même pour un périmètre limité."
+    },
+    {
+      "id": "freelancer:/projects/ai-app-development/build-personal-stylist-app",
+      "source": "freelancer",
+      "title": "Build AI Personal Stylist App",
+      "url": "https://www.freelancer.com/projects/ai-app-development/build-personal-stylist-app",
+      "budget": "$255",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Integration",
+        "AI Model Development",
+        "Graphic Design",
+        "iPhone",
+        "Machine Learning (ML)",
+        "Mobile App Development",
+        "Photoshop",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 54,
+      "reason": "Le projet combine IA, analyse d’images et recommandations personnalisées, donc il est techniquement intéressant. Il demande toutefois une application mobile complète et plusieurs modèles ou intégrations pour seulement 255 $."
+    },
+    {
+      "id": "freelancer:/projects/web-scraping/lead-discovery-crawler-find-people",
+      "source": "freelancer",
+      "title": "Lead-Discovery Crawler to Find People Wanting to Import from China",
+      "url": "https://www.freelancer.com/projects/web-scraping/lead-discovery-crawler-find-people",
+      "budget": "$226",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Data Annotation",
+        "Data Mining",
+        "Lead Generation",
+        "Web Crawling",
+        "Web Scraping"
+      ],
+      "score": 48,
+      "reason": "Le crawling et l’IA de détection d’intention correspondent aux compétences recherchées, mais les sources, la conformité et les critères de qualification restent à définir. Le budget est faible pour un crawler fiable et maintenable."
+    },
+    {
+      "id": "freelancer:/projects/ai-integration/operations-insights-integration",
+      "source": "freelancer",
+      "title": "AI Operations Insights Integration",
+      "url": "https://www.freelancer.com/projects/ai-integration/operations-insights-integration",
+      "budget": "$428",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "Data Analysis",
+        "Data Analytics",
+        "Data Management",
+        "Data Visualization"
+      ],
+      "score": 48,
+      "reason": "Le thème de l’analyse opérationnelle par IA est pertinent, mais la description est trop vague sur les sources de données, les workflows et les livrables. Le budget de 428 $ limite fortement la faisabilité."
+    },
+    {
+      "id": "freelancer:/projects/graphic-design/cto-for-game-platform",
+      "source": "freelancer",
+      "title": "CTO for AI Game Platform",
+      "url": "https://www.freelancer.com/projects/graphic-design/cto-for-game-platform",
+      "budget": "$238",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Model Development",
+        "CAD/CAM",
+        "Game Development",
+        "Generative AI",
+        "Graphic Design",
+        "Large Language Models (LLMs)",
+        "LLM Prompt Engineering",
+        "Logo Design",
+        "Machine Learning (ML)",
+        "UML Design"
+      ],
+      "score": 46,
+      "reason": "Le sujet LLM et plateforme de génération de jeux est pertinent, mais la mission porte principalement sur une stratégie de CTO, une roadmap et du conseil plutôt que sur du développement applicatif. Le budget de 238 $ est faible pour une intervention de cette portée."
+    },
+    {
+      "id": "freelancer:/projects/mobile-app-development/build-real-time-transit-tracking",
+      "source": "freelancer",
+      "title": "Build Real-Time Transit Tracking Platform",
+      "url": "https://www.freelancer.com/projects/mobile-app-development/build-real-time-transit-tracking",
+      "budget": "$128",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Backend Development",
+        "Flutter",
+        "Geographical Information System (GIS)",
+        "GPS",
+        "iPhone",
+        "Mobile App Development"
+      ],
+      "score": 42,
+      "reason": "Le backend temps réel, le GPS, les algorithmes et les applications Flutter correspondent partiellement au profil recherché. Mais le périmètre est très vaste, implique du mobile complexe et le budget de 128 $ est irréaliste."
+    },
+    {
+      "id": "freelancer:/projects/mobile-app-development/build-real-time-transit-tracking",
+      "source": "freelancer",
+      "title": "Build Real-Time Transit Tracking Platform",
+      "url": "https://www.freelancer.com/projects/mobile-app-development/build-real-time-transit-tracking",
+      "budget": "$128",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Backend Development",
+        "Flutter",
+        "Geographical Information System (GIS)",
+        "GPS",
+        "iPhone",
+        "Mobile App Development"
+      ],
+      "score": 42,
+      "reason": "Le backend temps réel, le GPS, les algorithmes et les applications Flutter correspondent partiellement au profil recherché. Mais le périmètre est très vaste, implique du mobile complexe et le budget de 128 $ est irréaliste."
+    }
+  ]
+}
