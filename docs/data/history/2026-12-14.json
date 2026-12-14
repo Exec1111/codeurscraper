@@ -1,0 +1,426 @@
+{
+  "generated_at": "2026-12-14T21:55:00.102348+00:00",
+  "new_listings_scanned": 310,
+  "missions": [
+    {
+      "id": "freelancer:/projects/machine-learning/data-engineer-paid-scoping-for",
+      "source": "freelancer",
+      "title": "Data / AI Engineer — Paid Scoping for Our Data Pipeline",
+      "url": "https://www.freelancer.com/projects/machine-learning/data-engineer-paid-scoping-for",
+      "budget": "$3583",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "AI Model Development",
+        "AI Quality Assurance",
+        "AI Training Data",
+        "AI Workflow Automation",
+        "Data Analysis",
+        "Data Architecture",
+        "Machine Learning (ML)",
+        "PostgreSQL",
+        "Python"
+      ],
+      "score": 88,
+      "reason": "Mission très alignée avec Python, data engineering, IA/LLM et évaluation de modèles, avec un brief précis et une phase de cadrage rémunérée. Le budget de 3 583 $ est cohérent et une phase de développement ultérieure est possible."
+    },
+    {
+      "id": "freelancer:/projects/three-js/harden-three-architectural-walkthrough",
+      "source": "freelancer",
+      "title": "Harden Three.js Architectural Walkthrough Engine",
+      "url": "https://www.freelancer.com/projects/three-js/harden-three-architectural-walkthrough",
+      "budget": "$140",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Architectural Visualization",
+        "Game Development",
+        "JavaScript",
+        "Mobile Development",
+        "Python",
+        "Software Engineering",
+        "Three.js",
+        "Web Development"
+      ],
+      "score": 68,
+      "reason": "Mission techniquement intéressante et bien cadrée, mêlant Three.js, Python, tests, optimisation et robustesse d’un produit existant, avec paiement par jalon. Elle reste toutefois spécialisée en 3D/web et le budget de 140 $ pour le premier jalon paraît faible."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/autonomous-tradingview-alert-agent",
+      "source": "freelancer",
+      "title": "Autonomous TradingView AI Alert Agent",
+      "url": "https://www.freelancer.com/projects/ai-automation/autonomous-tradingview-alert-agent",
+      "budget": "$143",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "Le projet combine Python, IA, automatisation, analyse d’images ou de graphiques et notifications Telegram, avec un cahier des charges relativement précis. Cependant, la complexité technique, la fiabilité 24/7 et les contraintes d’accès à TradingView sont incompatibles avec un budget de 143 $."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/autonomous-tradingview-alert-agent",
+      "source": "freelancer",
+      "title": "Autonomous TradingView AI Alert Agent",
+      "url": "https://www.freelancer.com/projects/ai-automation/autonomous-tradingview-alert-agent",
+      "budget": "$143",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "Le projet combine Python, IA, automatisation, analyse d’images ou de graphiques et notifications Telegram, avec un cahier des charges relativement précis. Cependant, la complexité technique, la fiabilité 24/7 et les contraintes d’accès à TradingView sont incompatibles avec un budget de 143 $."
+    },
+    {
+      "id": "freelancer:/projects/bot-development/project-40866721",
+      "source": "freelancer",
+      "title": "تطوير بوت للرومات الصوتية",
+      "url": "https://www.freelancer.com/projects/bot-development/project-40866721",
+      "budget": "$115",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Audio Services",
+        "Automation",
+        "Bot Development",
+        "Cloud Computing",
+        "Cloud Security",
+        "Python",
+        "Reverse Engineering",
+        "Voice Agents"
+      ],
+      "score": 52,
+      "reason": "Le besoin relève de Python, de l’automatisation et du développement de bot, avec un comportement fonctionnel clairement décrit. Le budget de 115 $ est faible et la demande de connexion directe à une application peut impliquer du reverse engineering ou des contraintes de conformité."
+    },
+    {
+      "id": "freelancer:/projects/api/scrape-public-website-listings",
+      "source": "freelancer",
+      "title": "Scrape Public Website Listings",
+      "url": "https://www.freelancer.com/projects/api/scrape-public-website-listings",
+      "budget": "$30",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "Data Analysis",
+        "Data Collection",
+        "Data Entry",
+        "Data Management",
+        "Data Mining",
+        "Data Scraping",
+        "PHP",
+        "Web Scraping"
+      ],
+      "score": 48,
+      "reason": "Le scraping de données publiques correspond directement aux compétences recherchées et le périmètre est clairement limité à un site et une extraction ponctuelle. Toutefois, le budget de 30 $ est extrêmement faible et la mission semble davantage relever de la collecte basique que d’un développement substantiel."
+    },
+    {
+      "id": "freelancer:/projects/software-development/tallyprime-silver-chain-manufacturing",
+      "source": "freelancer",
+      "title": "TallyPrime Silver chain Manufacturing TDL Customization",
+      "url": "https://www.freelancer.com/projects/software-development/tallyprime-silver-chain-manufacturing",
+      "budget": "$61",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Accounting",
+        "Automation",
+        "Business Analysis",
+        "Data Analysis",
+        "Excel",
+        "Jewellery",
+        "PHP",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 45,
+      "reason": "La mission comporte de l’automatisation métier, des calculs, des rapports et une personnalisation logicielle détaillée. Elle est cependant très spécialisée sur TallyPrime/TDL et le budget de 61 $ est disproportionné, avec en plus du support gratuit demandé."
+    },
+    {
+      "id": "freelancer:/projects/automation/build-monday-com-media-workflow",
+      "source": "freelancer",
+      "title": "Build Monday.com Media Workflow",
+      "url": "https://www.freelancer.com/projects/automation/build-monday-com-media-workflow",
+      "budget": "$544",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "CRM",
+        "Database Management",
+        "Monday.com",
+        "Project Management",
+        "Workflow Automation"
+      ],
+      "score": 43,
+      "reason": "La mission concerne l’automatisation de workflows et la structuration de données opérationnelles, ce qui est partiellement pertinent. Elle semble néanmoins principalement basée sur la configuration de Monday.com plutôt que sur du développement applicatif, avec un brief tronqué."
+    },
+    {
+      "id": "freelancer:/projects/devops/full-stack-aws-devops-developer",
+      "source": "freelancer",
+      "title": "Full-Stack AWS AI DevOps Developer",
+      "url": "https://www.freelancer.com/projects/devops/full-stack-aws-devops-developer",
+      "budget": "$48",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "Amazon Web Services",
+        "AngularJS",
+        "CI/CD",
+        "DevOps",
+        "Full Stack Development",
+        "Java",
+        "PHP"
+      ],
+      "score": 38,
+      "reason": "La mission contient du développement full-stack et de l’intégration LLM, mais elle est aussi fortement orientée AWS, infrastructure, CI/CD, sécurité et exploitation. Le budget annoncé de 48 $ et les conditions d’engagement sont particulièrement incohérents."
+    },
+    {
+      "id": "freelancer:/projects/ai-image-generation/integrate-system-into-website",
+      "source": "freelancer",
+      "title": "Integrate AI System Into Website",
+      "url": "https://www.freelancer.com/projects/ai-image-generation/integrate-system-into-website",
+      "budget": "$58",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Image Generation",
+        "AI Integration",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "HTML",
+        "PHP",
+        "SEO",
+        "Web Development",
+        "WordPress"
+      ],
+      "score": 35,
+      "reason": "L’intégration d’un système de génération d’images IA dans un parcours web est pertinente, mais le brief est peu détaillé et semble inclure WordPress/SEO. Le budget de 58 $ est irréaliste pour une expérience complète avec upload, génération photoréaliste et interface avant/après."
+    },
+    {
+      "id": "freelancer:/projects/stripe/wordpress-real-estate-portal-development",
+      "source": "freelancer",
+      "title": "WordPress Real Estate Portal Development",
+      "url": "https://www.freelancer.com/projects/stripe/wordpress-real-estate-portal-development",
+      "budget": "$984",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "Payment Gateway Integration",
+        "PHP",
+        "Real Estate",
+        "Stripe",
+        "Web Development",
+        "Website Design",
+        "WordPress"
+      ],
+      "score": 35,
+      "reason": "Il y a du développement PHP, des workflows métier, Stripe et plusieurs intégrations API, donc un réel volet applicatif. Néanmoins, la mission est principalement WordPress et le budget de 984 $ est très faible pour un portail MLS complexe avec SkySlope, Zoom et pipeline multi-étapes."
+    },
+    {
+      "id": "freelancer:/projects/content-management-system/engineering-software-subscription",
+      "source": "freelancer",
+      "title": "Engineering Software Subscription Website",
+      "url": "https://www.freelancer.com/projects/content-management-system/engineering-software-subscription",
+      "budget": "$155",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Content Management System (CMS)",
+        "Graphic Design",
+        "HTML",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development",
+        "Website Design",
+        "Website Optimization"
+      ],
+      "score": 35,
+      "reason": "Le projet inclut abonnement, paiement, gestion de licences et livraison automatisée, donc un vrai volet backend/intégration. Il reste toutefois assez générique, probablement orienté site web/PHP, et le budget de 155 $ est très insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/shopify-development/custom-shopify-wellness-site-development",
+      "source": "freelancer",
+      "title": "Custom Shopify Wellness Site Development",
+      "url": "https://www.freelancer.com/projects/shopify-development/custom-shopify-wellness-site-development",
+      "budget": "$449",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "CSS",
+        "CSS3",
+        "HTML",
+        "HTML5",
+        "PHP",
+        "Shopify Development",
+        "Website Design"
+      ],
+      "score": 32,
+      "reason": "La mission demande du développement custom, des intégrations API et du JavaScript, mais elle est principalement centrée sur Shopify/Liquid et la personnalisation de site marchand. Le budget de 449 $ est bas au regard d’environ vingt pages, de Zenoti, Klaviyo et des contraintes santé."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/seeking-senior-full-stack-engineer",
+      "source": "freelancer",
+      "title": "Seeking Senior Full Stack Engineer To Fix some Bugs",
+      "url": "https://www.freelancer.com/projects/full-stack-development/seeking-senior-full-stack-engineer",
+      "budget": "$370",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CSS",
+        "Full Stack Development",
+        "HTML",
+        "JavaScript",
+        "Node.js",
+        "Project Management",
+        "React.js",
+        "Software Development"
+      ],
+      "score": 32,
+      "reason": "Une mission de correction de bugs Node.js/React peut correspondre au développement logiciel recherché, mais aucun bug ni volume de travail n’est décrit. Le budget de 370 $ et la demande de captures avant contractualisation réduisent l’intérêt."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/build-agentic-sales-workflow-automation",
+      "source": "freelancer",
+      "title": "Build Agentic Sales Workflow Automation",
+      "url": "https://www.freelancer.com/projects/ai-automation/build-agentic-sales-workflow-automation",
+      "budget": "$236",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Integration",
+        "CRM",
+        "PHP",
+        "Software Architecture",
+        "Website Design",
+        "Workflow Automation"
+      ],
+      "score": 28,
+      "reason": "Le sujet correspond bien aux agents IA, intégrations CRM et automatisation, avec un besoin fonctionnel compréhensible. Toutefois, 236 $ est beaucoup trop faible pour une solution end-to-end avec plusieurs intégrations et une orchestration fiable."
+    },
+    {
+      "id": "freelancer:/projects/app-development/build-shiifter-employee-scheduling-app",
+      "source": "freelancer",
+      "title": "Build Shiifter Employee Scheduling App",
+      "url": "https://www.freelancer.com/projects/app-development/build-shiifter-employee-scheduling-app",
+      "budget": "$422",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Development",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "PHP",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 28,
+      "reason": "L’application de planning comporte un besoin logiciel identifiable avec rôles et workflows, mais elle est principalement orientée mobile et le brief reste peu détaillé. Le budget de 422 $ est trop faible pour une application complète et robuste."
+    },
+    {
+      "id": "freelancer:/projects/payroll/india-payroll-management-app",
+      "source": "freelancer",
+      "title": "India Payroll Management App",
+      "url": "https://www.freelancer.com/projects/payroll/india-payroll-management-app",
+      "budget": "$244",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Accounting",
+        "App Design",
+        "App Development",
+        "Business Consulting",
+        "Database Management",
+        "Mobile App Development",
+        "Payroll",
+        "Tax Compliance"
+      ],
+      "score": 27,
+      "reason": "Il s’agit bien d’une application métier avec calculs, données et paiements, mais le domaine payroll/fiscal nécessite une forte expertise réglementaire et le brief reste sommaire. Le budget de 244 $ est trop faible pour une solution fiable."
+    },
+    {
+      "id": "freelancer:/projects/ai-app-development/build-commerce-platform",
+      "source": "freelancer",
+      "title": "Build AI E-Commerce Platform",
+      "url": "https://www.freelancer.com/projects/ai-app-development/build-commerce-platform",
+      "budget": "$415",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Automation",
+        "AI Integration",
+        "eCommerce",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "Le projet inclut une intégration IA et du développement applicatif, mais le brief reste très générique et le périmètre e-commerce complet est important. Le budget de 415 $ est insuffisant pour une plateforme production-ready sécurisée et testée."
+    },
+    {
+      "id": "freelancer:/projects/android/build-nepal-digital-wallet",
+      "source": "freelancer",
+      "title": "Build Nepal Digital Wallet",
+      "url": "https://www.freelancer.com/projects/android/build-nepal-digital-wallet",
+      "budget": "$196",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "iOS",
+        "iPhone",
+        "Java",
+        "Mobile App Development",
+        "Payment Processing",
+        "Security"
+      ],
+      "score": 25,
+      "reason": "Le développement d’API, de comptes utilisateurs et de paiements peut correspondre au profil, mais le domaine du portefeuille financier exige une architecture, une conformité et une sécurité importantes. Le budget de 196 $ est très insuffisant et le brief reste au stade de proposition générale."
+    },
+    {
+      "id": "codeur:494486",
+      "source": "codeur",
+      "title": "Développement d'une application web de suivi et de statistiques pour u",
+      "url": "https://www.codeur.com/projects/494486-developpement-d-une-application-web-de-suivi-et-de-statistiques-pour-u",
+      "budget": "10 000 € et plus",
+      "offers": 77,
+      "views": "1509 Vues",
+      "tags": [
+        "Développement spécifique",
+        "SaaS",
+        "Base de données"
+      ],
+      "score": 24,
+      "reason": "Le projet est techniquement solide et comprend une application métier, une base de données, des droits fins et des données sensibles, avec un budget conséquent. Cependant, il compte déjà 77 offres, dépassant largement le seuil de concurrence recherché, et la procédure ressemble davantage à un appel d’offres structuré qu’à une mission freelance accessible."
+    }
+  ]
+}
