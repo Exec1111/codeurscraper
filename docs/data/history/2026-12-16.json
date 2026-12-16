@@ -1,0 +1,423 @@
+{
+  "generated_at": "2026-12-16T00:53:19.223551+00:00",
+  "new_listings_scanned": 348,
+  "missions": [
+    {
+      "id": "codeur:494539",
+      "source": "codeur",
+      "title": "Ingénieur ML - tâches, évaluation de modèles IA (Python, PyTorch)",
+      "url": "https://www.codeur.com/projects/494539-ingenieur-ml-taches-evaluation-de-modeles-ia-python-pytorch",
+      "budget": "10 000 € et plus",
+      "offers": 6,
+      "views": "1917 Vues",
+      "tags": [
+        "Machine Learning",
+        "Python",
+        "Test, recette, qualification"
+      ],
+      "score": 95,
+      "reason": "Mission très fortement alignée avec la recherche : Python, machine learning, évaluation de modèles et tâches techniques clairement spécifiées. Le budget est excellent et le brief est particulièrement précis."
+    },
+    {
+      "id": "freelancer:/projects/python/expert-partition-wall-detection-take",
+      "source": "freelancer",
+      "title": "AI expert: partition wall detection and take-off from architectural plans (PDF, DWG, IFC) - paid proof of concept",
+      "url": "https://www.freelancer.com/projects/python/expert-partition-wall-detection-take",
+      "budget": "$746",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AutoCAD",
+        "Computer Vision",
+        "Construction Engineering",
+        "Data Analysis",
+        "GeoJSON",
+        "Linux",
+        "Python"
+      ],
+      "score": 91,
+      "reason": "Excellent alignement avec Python, computer vision, géométrie, traitement PDF/CAD et IA appliquée, avec un brief très précis et un POC rémunéré. Le délai de cinq jours et le budget inférieur à 1000 € rendent néanmoins la mission exigeante."
+    },
+    {
+      "id": "codeur:494524",
+      "source": "codeur",
+      "title": "Solveur de puzzles (coding) - Python/C++, Codeforces",
+      "url": "https://www.codeur.com/projects/494524-solveur-de-puzzles-coding-python-c-codeforces",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 6,
+      "views": "2778 Vues",
+      "tags": [
+        "Python",
+        "C++",
+        "Développement spécifique"
+      ],
+      "score": 89,
+      "reason": "Mission technique claire en Python/C++ et algorithmique, avec rémunération annoncée élevée et faible concurrence. Elle correspond bien au développement et à l'IA, même si elle consiste principalement à résoudre des tâches plutôt qu'à construire un produit client."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-custom-rfp-bidding-portal",
+      "source": "freelancer",
+      "title": "Build a Custom RFP Bidding Portal",
+      "url": "https://www.freelancer.com/projects/web-development/build-custom-rfp-bidding-portal",
+      "budget": "$13663",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "MySQL",
+        "Next.js",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "PHP",
+        "PostgreSQL",
+        "Python",
+        "Web Development"
+      ],
+      "score": 86,
+      "reason": "Projet applicatif complet et bien cadré : portail multi-rôles, API, base de données, workflows métier et budget cohérent de 15 000 à 35 000 $. La contrainte d'une équipe basée aux États-Unis peut toutefois exclure le candidat."
+    },
+    {
+      "id": "freelancer:/projects/nodejs/build-rbi-compliant-digital-lending",
+      "source": "freelancer",
+      "title": "Build RBI-Compliant Digital Lending Platform",
+      "url": "https://www.freelancer.com/projects/nodejs/build-rbi-compliant-digital-lending",
+      "budget": "$4170",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Flutter",
+        "iPhone",
+        "Mobile App Development",
+        "Node.js",
+        "PHP",
+        "PostgreSQL",
+        "React Native"
+      ],
+      "score": 76,
+      "reason": "Projet backend/mobile très technique avec Node.js ou Python, nombreuses intégrations API, moteur de règles et workflows métier clairement décrits. Le périmètre réglementaire et multi-plateforme est toutefois énorme au regard du budget de 4170 $."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/whatsapp-assistant-saas-platform-for-40868480",
+      "source": "freelancer",
+      "title": "AI WhatsApp Assistant SaaS Platform for Appointment-Based Businesses",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/whatsapp-assistant-saas-platform-for-40868480",
+      "budget": "$215",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Chatbot Development",
+        "API",
+        "API Development",
+        "Database Management",
+        "Node.js",
+        "OpenAI",
+        "React.js",
+        "SaaS Development"
+      ],
+      "score": 72,
+      "reason": "Très bon alignement avec les agents IA, OpenAI, API WhatsApp, automatisation et SaaS multi-tenant. Le périmètre est vaste alors que le budget annoncé de 215 $ est manifestement trop faible pour un MVP sérieux."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/whatsapp-tutor-automation-system",
+      "source": "freelancer",
+      "title": "WhatsApp Tutor Automation System",
+      "url": "https://www.freelancer.com/projects/api-integration/whatsapp-tutor-automation-system",
+      "budget": "$253",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "Database Development",
+        "Database Management",
+        "Database Programming",
+        "Microsoft Access",
+        "PHP",
+        "Software Development"
+      ],
+      "score": 69,
+      "reason": "Projet pertinent en automatisation, intégration API, gestion d'état, planification et éventuellement IA. Le brief reste incomplet sur la stack et le budget de 253 $ est faible pour une solution destinée à plusieurs milliers d'utilisateurs."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/high-performance-android-assistant-app",
+      "source": "freelancer",
+      "title": "High-Performance Android Assistant App",
+      "url": "https://www.freelancer.com/projects/android-app-development/high-performance-android-assistant-app",
+      "budget": "$421",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "C++ Programming",
+        "Java",
+        "Kotlin",
+        "Project Management",
+        "Security",
+        "Technical Documentation"
+      ],
+      "score": 69,
+      "reason": "Mission de développement logiciel concrète avec POC rémunéré, intégration autorisée d'une plateforme et exigences techniques détaillées. Elle est cependant centrée sur Android natif/Kotlin/C++ plutôt que sur les stacks privilégiées, avec un budget de POC assez bas."
+    },
+    {
+      "id": "freelancer:/projects/web-development/real-time-commodity-data-pipeline",
+      "source": "freelancer",
+      "title": "Real-Time Commodity Data Pipeline",
+      "url": "https://www.freelancer.com/projects/web-development/real-time-commodity-data-pipeline",
+      "budget": "$410",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Excel",
+        "FastAPI",
+        "Google App Engine",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Web Development"
+      ],
+      "score": 68,
+      "reason": "Bon projet de développement Python/Node.js avec API, temps réel, WebSockets, intégration Excel et gestion d'erreurs bien détaillées. Le budget de 410 $ paraît toutefois très faible pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/web-development/real-time-commodity-data-pipeline",
+      "source": "freelancer",
+      "title": "Real-Time Commodity Data Pipeline",
+      "url": "https://www.freelancer.com/projects/web-development/real-time-commodity-data-pipeline",
+      "budget": "$410",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Excel",
+        "FastAPI",
+        "Google App Engine",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Web Development"
+      ],
+      "score": 68,
+      "reason": "Bon projet de développement Python/Node.js avec API, temps réel, WebSockets, intégration Excel et gestion d'erreurs bien détaillées. Le budget de 410 $ paraît toutefois très faible pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/arduino/existing-esp-tuya-smart-life",
+      "source": "freelancer",
+      "title": "Existing ESP32 Tuya (Smart Life) no longer pairing",
+      "url": "https://www.freelancer.com/projects/arduino/existing-esp-tuya-smart-life",
+      "budget": "$404",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Arduino",
+        "Debugging",
+        "Electronics",
+        "Embedded Software",
+        "Embedded Systems",
+        "Firmware Development",
+        "Home Automation"
+      ],
+      "score": 67,
+      "reason": "Mission de débogage logiciel embarqué concrète, avec code source, documentation et procédure de diagnostic disponibles. Elle correspond moins aux stacks Python/Node/IA recherchées, mais le budget est plus cohérent que beaucoup d'autres offres."
+    },
+    {
+      "id": "freelancer:/projects/image-processing/automated-vehicle-monitoring-payment",
+      "source": "freelancer",
+      "title": "Automated Vehicle Monitoring and Payment System",
+      "url": "https://www.freelancer.com/projects/image-processing/automated-vehicle-monitoring-payment",
+      "budget": "$285",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Data Integration",
+        "Database Management",
+        "Image Processing",
+        "Mobile App Development",
+        "Payment Processing",
+        "PHP",
+        "Software Architecture",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 66,
+      "reason": "Bon alignement avec l'automatisation, le traitement d'image, l'intégration de matériel et les flux temps réel. Le brief ne précise toutefois ni les protocoles de la balance/caméra ni les livrables, et le budget de 285 $ est faible."
+    },
+    {
+      "id": "freelancer:/projects/erpnext/erpnext-technical-audit",
+      "source": "freelancer",
+      "title": "ERPNext v16 Technical Audit",
+      "url": "https://www.freelancer.com/projects/erpnext/erpnext-technical-audit",
+      "budget": "$408",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Docker",
+        "ERPNext",
+        "Git",
+        "JavaScript",
+        "MariaDB",
+        "Python",
+        "Security Auditing",
+        "Software Architecture",
+        "Software Testing",
+        "Technical Documentation"
+      ],
+      "score": 63,
+      "reason": "La présence de Python et d'ERPNext rend la mission techniquement intéressante, mais il s'agit principalement d'un audit, d'architecture et de recommandations plutôt que d'écriture de logiciel. Le budget est faible pour une analyse senior approfondie."
+    },
+    {
+      "id": "freelancer:/projects/amazon/multi-marketplace-amazon-pricing",
+      "source": "freelancer",
+      "title": "Multi-Marketplace Amazon Pricing Automation",
+      "url": "https://www.freelancer.com/projects/amazon/multi-marketplace-amazon-pricing",
+      "budget": "$255",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Amazon",
+        "Amazon Web Services",
+        "API Development",
+        "Automation",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 62,
+      "reason": "L'automatisation via API et marketplaces est pertinente, mais le cahier des charges est très succinct et le budget de 255 $ est faible. Les détails sur les règles de pricing, les marketplaces et les livrables manquent."
+    },
+    {
+      "id": "codeur:494509",
+      "source": "codeur",
+      "title": "Recherche développeur mobile",
+      "url": "https://www.codeur.com/projects/494509-recherche-developpeur-mobile",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 107,
+      "views": "12055 Vues",
+      "tags": [
+        "Full-stack",
+        "Développement spécifique",
+        "API"
+      ],
+      "score": 57,
+      "reason": "Le sujet IA/API et le développement web/mobile sont pertinents, avec un budget potentiellement correct. Cependant, les 107 offres dépassent largement le seuil de concurrence recherché et le périmètre reste encore exploratoire."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-global-gift-card-crypto",
+      "source": "freelancer",
+      "title": "Build Global Gift Card to Crypto Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-global-gift-card-crypto",
+      "budget": "$552",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Cryptocurrency",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Le projet comporte des API, du backend, des workflows, du temps réel et des contrôles anti-fraude, donc une vraie composante applicative. Toutefois, le domaine crypto/cadeaux est risqué, le périmètre est très large et le budget de 555 $ est insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-global-gift-card-crypto",
+      "source": "freelancer",
+      "title": "Build Global Gift Card to Crypto Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-global-gift-card-crypto",
+      "budget": "$555",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Cryptocurrency",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Le projet comporte des API, du backend, des workflows, du temps réel et des contrôles anti-fraude, donc une vraie composante applicative. Toutefois, le domaine crypto/cadeaux est risqué, le périmètre est très large et le budget de 555 $ est insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/twilio/twilio-studio-intercom-voice-flow",
+      "source": "freelancer",
+      "title": "Twilio Studio Intercom Voice Flow",
+      "url": "https://www.freelancer.com/projects/twilio/twilio-studio-intercom-voice-flow",
+      "budget": "$16",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API",
+        "Asterisk PBX",
+        "Telecommunications Engineering",
+        "Twilio",
+        "Voice Assistance Devices",
+        "Voice Talent",
+        "VoIP"
+      ],
+      "score": 53,
+      "reason": "Tâche technique claire d'intégration Twilio et téléphonie, réalisable rapidement avec peu d'ambiguïté. Elle reste toutefois très petite, limitée à de la configuration Studio, et le budget de 20 $ est extrêmement faible."
+    },
+    {
+      "id": "freelancer:/projects/web-development/nbfc-payday-loan-software-platform",
+      "source": "freelancer",
+      "title": "NBFC Payday Loan Software Platform",
+      "url": "https://www.freelancer.com/projects/web-development/nbfc-payday-loan-software-platform",
+      "budget": "$1147",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "Backend Development",
+        "Frontend Development",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "PHP",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 47,
+      "reason": "La mission contient du backend, des intégrations API et de l'automatisation métier, mais elle demande simultanément mobile, web, WhatsApp et gestion de prêts. Le budget de 1147 $ est très insuffisant pour ce périmètre et ce niveau de sécurité."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-all-one-utility-tools",
+      "source": "freelancer",
+      "title": "Build All-in-One Utility Tools Website",
+      "url": "https://www.freelancer.com/projects/web-development/build-all-one-utility-tools",
+      "budget": "$228",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "CSS",
+        "Graphic Design",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "SEO",
+        "Web Design",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 45,
+      "reason": "Il y a du développement web et potentiellement des API, mais la mission est surtout un site de contenu/outils générique avec SEO et design. Le budget de 228 $ est incompatible avec le nombre de fonctionnalités demandé."
+    }
+  ]
+}
