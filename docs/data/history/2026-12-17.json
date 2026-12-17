@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-12-17T11:24:53.598332+00:00",
+  "new_listings_scanned": 288,
+  "missions": [
+    {
+      "id": "freelancer:/projects/ai-integration/integration-automation-partner",
+      "source": "freelancer",
+      "title": "AI Integration & Automation Partner",
+      "url": "https://www.freelancer.com/projects/ai-integration/integration-automation-partner",
+      "budget": "$969",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Development",
+        "AI Integration",
+        "AI Model Integration",
+        "AI Research",
+        "AI Strategy",
+        "Data Processing",
+        "Workflow Automation"
+      ],
+      "score": 66,
+      "reason": "Bonne adéquation avec l'intégration d'API IA, le traitement de données et l'automatisation, avec un budget relativement correct de 969 $. Le brief reste toutefois vague, orienté collaboration récurrente et limité aux freelances de certains pays."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-scalable-food-delivery-mvp",
+      "source": "freelancer",
+      "title": "Build Scalable Food Delivery MVP",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-scalable-food-delivery-mvp",
+      "budget": "$517",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Database Design",
+        "Flutter",
+        "Full Stack Development",
+        "Google Firebase",
+        "Mobile App Development",
+        "Next.js",
+        "React.js",
+        "Supabase",
+        "Web Development"
+      ],
+      "score": 55,
+      "reason": "Le brief est très détaillé et porte sur un véritable développement logiciel full-stack avec règles métier, APIs, inventaire, paiements et architecture évolutive. La mission est néanmoins fortement sous-budgetée à 517 $ pour un MVP aussi vaste, malgré une bonne adéquation technique."
+    },
+    {
+      "id": "freelancer:/projects/database-development/real-time-telegram-chat-database",
+      "source": "freelancer",
+      "title": "Real-Time Telegram Chat Database",
+      "url": "https://www.freelancer.com/projects/database-development/real-time-telegram-chat-database",
+      "budget": "$130",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Cloud Computing",
+        "Database Administration",
+        "Database Development",
+        "Java",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 50,
+      "reason": "Bonne mission d'intégration API, collecte automatisée et stockage de données en temps réel, avec un besoin fonctionnel compréhensible. Le budget de 130 $ est faible pour gérer les médias, la fiabilité et l'hébergement, et la description ne précise pas les contraintes d'accès Telegram."
+    },
+    {
+      "id": "freelancer:/projects/artificial-intelligence/intelligent-backgammon-engine",
+      "source": "freelancer",
+      "title": "Intelligent Backgammon AI Engine Integration",
+      "url": "https://www.freelancer.com/projects/artificial-intelligence/intelligent-backgammon-engine",
+      "budget": "$180",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithm",
+        "Artificial Intelligence",
+        "C++ Programming",
+        "Data Analysis",
+        "Machine Learning (ML)",
+        "Python",
+        "Simulation"
+      ],
+      "score": 49,
+      "reason": "La mission correspond directement aux domaines IA, Python, simulation et intégration logicielle. Le périmètre est cependant beaucoup trop vaste au regard du budget de 176 $, ce qui la rend peu réaliste."
+    },
+    {
+      "id": "freelancer:/projects/artificial-intelligence/intelligent-backgammon-engine",
+      "source": "freelancer",
+      "title": "Intelligent Backgammon AI Engine Integration",
+      "url": "https://www.freelancer.com/projects/artificial-intelligence/intelligent-backgammon-engine",
+      "budget": "$176",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithm",
+        "Artificial Intelligence",
+        "C++ Programming",
+        "Data Analysis",
+        "Machine Learning (ML)",
+        "Python",
+        "Simulation"
+      ],
+      "score": 49,
+      "reason": "La mission correspond directement aux domaines IA, Python, simulation et intégration logicielle. Le périmètre est cependant beaucoup trop vaste au regard du budget de 176 $, ce qui la rend peu réaliste."
+    },
+    {
+      "id": "freelancer:/projects/opencv/windows-vision-ocr-monitoring-app",
+      "source": "freelancer",
+      "title": "Windows Vision OCR Monitoring App",
+      "url": "https://www.freelancer.com/projects/opencv/windows-vision-ocr-monitoring-app",
+      "budget": "$563",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C Programming",
+        "C# Programming",
+        "C++ Programming",
+        "Image Processing",
+        "OCR",
+        "OpenCV",
+        "Qt",
+        "Software Architecture"
+      ],
+      "score": 48,
+      "reason": "Bonne correspondance avec le développement applicatif, OpenCV, OCR, traitement d'image et architecture modulaire. Le budget de 563 $ reste faible pour une application Windows complète et stable avec exigences de performance et de support."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-secure-peptide-distribution",
+      "source": "freelancer",
+      "title": "Build Secure Peptide Distribution Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-secure-peptide-distribution",
+      "budget": "$609",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "B2B Marketing",
+        "Database Management",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 48,
+      "reason": "La mission implique un vrai développement full-stack avec portail client, rôles, inventaire, documents et base de données, et le brief est assez structuré. Le budget de 605 $ est néanmoins très insuffisant pour le périmètre, la sécurité et les exigences de conformité d'une plateforme réglementée."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-secure-peptide-distribution",
+      "source": "freelancer",
+      "title": "Build Secure Peptide Distribution Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-secure-peptide-distribution",
+      "budget": "$605",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "B2B Marketing",
+        "Database Management",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 48,
+      "reason": "La mission implique un vrai développement full-stack avec portail client, rôles, inventaire, documents et base de données, et le brief est assez structuré. Le budget de 605 $ est néanmoins très insuffisant pour le périmètre, la sécurité et les exigences de conformité d'une plateforme réglementée."
+    },
+    {
+      "id": "freelancer:/projects/computer-vision/windows-game-automation-vision-software",
+      "source": "freelancer",
+      "title": "Windows Game Automation Vision Software",
+      "url": "https://www.freelancer.com/projects/computer-vision/windows-game-automation-vision-software",
+      "budget": "$579",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C Programming",
+        "C++ Programming",
+        "Computer Vision",
+        "Game Development",
+        "OCR",
+        "OpenCV",
+        "Software Architecture",
+        "Software Testing"
+      ],
+      "score": 46,
+      "reason": "Le projet mobilise C++, OpenCV, OCR, vision par ordinateur et automatisation, domaines techniquement pertinents. Le périmètre est important pour 579 $, et l'automatisation d'un MMORPG présente un risque de conformité et de maintenance élevé."
+    },
+    {
+      "id": "freelancer:/projects/seo/marketing-automation-for-four-websites",
+      "source": "freelancer",
+      "title": "AI Marketing Automation for Four Websites",
+      "url": "https://www.freelancer.com/projects/seo/marketing-automation-for-four-websites",
+      "budget": "$464",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "API Integration",
+        "ChatGPT",
+        "OpenAI",
+        "SEO"
+      ],
+      "score": 45,
+      "reason": "La mission implique de nombreuses intégrations d'API, OpenAI, WordPress, n8n et automatisations métier, avec un brief très précis. Mais le périmètre couvre quatre sites, le SEO et la publicité à grande échelle pour seulement 464 $, ce qui est fortement sous-évalué et partiellement éloigné du développement logiciel."
+    },
+    {
+      "id": "freelancer:/projects/optical-character-recognition/korean-mmorpg-automation-platform",
+      "source": "freelancer",
+      "title": "Korean MMORPG Automation Platform Development",
+      "url": "https://www.freelancer.com/projects/optical-character-recognition/korean-mmorpg-automation-platform",
+      "budget": "$474",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "C# Programming",
+        "C++ Programming",
+        "Game Development",
+        "OCR",
+        "OpenCV",
+        "PHP",
+        "Python"
+      ],
+      "score": 44,
+      "reason": "Mission techniquement intéressante en automatisation, OCR, vision par ordinateur et développement Windows, avec un brief détaillé. Le budget de 474 $ est très faible pour une plateforme complète avec serveur de licences, dashboard et support long terme, et l'automatisation de jeu ajoute un risque de conformité."
+    },
+    {
+      "id": "freelancer:/projects/mern/mern-role-based-admin-dashboard",
+      "source": "freelancer",
+      "title": "MERN Role-Based Admin Dashboard",
+      "url": "https://www.freelancer.com/projects/mern/mern-role-based-admin-dashboard",
+      "budget": "$86",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Express JS",
+        "Frontend Development",
+        "JavaScript",
+        "MERN",
+        "MongoDB",
+        "MySQL",
+        "Node.js",
+        "PHP",
+        "React.js Framework"
+      ],
+      "score": 43,
+      "reason": "Le projet est clairement défini et correspond au développement backend/frontend Node.js, React et gestion des rôles. Le budget de 86 $ est toutefois très faible pour une application MERN complète avec authentification et contrôle d'accès sécurisé."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/verify-raw-cme-mbofd-data",
+      "source": "freelancer",
+      "title": "Verify Raw CME MBOFD Data API",
+      "url": "https://www.freelancer.com/projects/api-integration/verify-raw-cme-mbofd-data",
+      "budget": "$124",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "API Integration",
+        "C++ Programming",
+        "Financial Markets",
+        "Python"
+      ],
+      "score": 41,
+      "reason": "Mission techniquement orientée API, Python et flux temps réel, avec des critères d'acceptation très précis. Elle demande cependant une expertise financière très spécialisée, propose un budget limité et conditionne le paiement à une vérification complexe."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/android-input-recorder-replayer",
+      "source": "freelancer",
+      "title": "Android Input Recorder and Replayer",
+      "url": "https://www.freelancer.com/projects/android-app-development/android-input-recorder-replayer",
+      "budget": "$255",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "Android Studio",
+        "Java",
+        "Mobile App Development",
+        "Mobile App Testing",
+        "Mobile Development",
+        "Software Architecture"
+      ],
+      "score": 40,
+      "reason": "Le projet relève du développement applicatif Android et de l'automatisation d'entrées, avec un besoin relativement clair. Le budget de 255 $ est faible pour assurer la compatibilité avec de nombreux appareils et une relecture fiable en boucle."
+    },
+    {
+      "id": "freelancer:/projects/chatbot-development/create-chatbot-for-english-course-40871303",
+      "source": "freelancer",
+      "title": "Create Chatbot for English Course for Mexicans -- 3",
+      "url": "https://www.freelancer.com/projects/chatbot-development/create-chatbot-for-english-course-40871303",
+      "budget": "$104",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Content Creation",
+        "Chatbot Development",
+        "Facebook Marketing",
+        "Python",
+        "Software Architecture",
+        "Spanish Translator",
+        "Translation"
+      ],
+      "score": 38,
+      "reason": "L'intégration d'un chatbot ManyChat, de Messenger et de Hotmart est pertinente pour l'automatisation et les intégrations. Le besoin est assez simple mais le budget annoncé de 30 $ est très bas et comporte une dimension marketing importante."
+    },
+    {
+      "id": "freelancer:/projects/data-processing/excel-driven-form-automation",
+      "source": "freelancer",
+      "title": "Excel-Driven Form Automation",
+      "url": "https://www.freelancer.com/projects/data-processing/excel-driven-form-automation",
+      "budget": "$14",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "Data Processing",
+        "Excel",
+        "PHP",
+        "Scripting",
+        "Software Architecture",
+        "Visual Basic"
+      ],
+      "score": 25,
+      "reason": "L'automatisation de formulaires à partir d'Excel correspond au profil recherché et le besoin est relativement clair. Le budget de 14 $ est néanmoins extrêmement insuffisant, avec en plus une gestion de cookies potentiellement délicate."
+    },
+    {
+      "id": "freelancer:/projects/python/build-data-automation-tool",
+      "source": "freelancer",
+      "title": "Build Data Automation Tool",
+      "url": "https://www.freelancer.com/projects/python/build-data-automation-tool",
+      "budget": "$30",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Adobe InDesign",
+        "After Effects",
+        "AI Video Editing",
+        "Animation",
+        "C++ Programming",
+        "HTML",
+        "JavaScript",
+        "Logo Design",
+        "Photo Compositing",
+        "Python"
+      ],
+      "score": 23,
+      "reason": "Le thème de l'automatisation et les technologies proposées correspondent aux critères. La description est cependant extrêmement vague et le budget de 30 $ est incompatible avec la réalisation d'un outil fiable."
+    },
+    {
+      "id": "freelancer:/projects/web-development/medireport",
+      "source": "freelancer",
+      "title": "MediReport",
+      "url": "https://www.freelancer.com/projects/web-development/medireport",
+      "budget": "$36",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Frontend Development",
+        "Full Stack Development",
+        "HTML",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 22,
+      "reason": "Il s'agit bien de développement full-stack avec authentification, rôles et gestion de données sensibles. Toutefois, le périmètre médical est très large, les exigences de sécurité sont importantes et le budget de 36 $ est manifestement irréaliste."
+    },
+    {
+      "id": "codeur:494625",
+      "source": "codeur",
+      "title": "Automatiser des calculs mécaniques sur logiciel Simsolid",
+      "url": "https://www.codeur.com/projects/494625-automatiser-des-calculs-mecaniques-sur-logiciel-simsolid",
+      "budget": "500 € à 1 000 €",
+      "offers": 41,
+      "views": "958 Vues",
+      "tags": [
+        "Développement spécifique",
+        "Logiciel",
+        "CAO"
+      ],
+      "score": 20,
+      "reason": "L'automatisation de calculs via fichiers, logiciel métier et génération de rapports correspond bien au développement d'outils. Cependant, les 41 offres dépassent largement le seuil de concurrence acceptable, ce qui réduit fortement sa pertinence pratique."
+    },
+    {
+      "id": "freelancer:/projects/python/automate-excel-report-updates",
+      "source": "freelancer",
+      "title": "Automate Excel Report Updates",
+      "url": "https://www.freelancer.com/projects/python/automate-excel-report-updates",
+      "budget": "$10",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Accounting",
+        "Data Analysis",
+        "Data Processing",
+        "Data Visualization",
+        "Excel",
+        "Excel Macros",
+        "Python",
+        "Visual Basic"
+      ],
+      "score": 17,
+      "reason": "Python et automatisation de rapports sont pertinents, mais l'annonce ressemble davantage à la présentation d'un produit existant qu'à une mission de développement clairement définie. Le budget de 10 $ est rédhibitoire."
+    }
+  ]
+}
