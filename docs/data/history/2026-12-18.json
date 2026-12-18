@@ -1,0 +1,428 @@
+{
+  "generated_at": "2026-12-18T10:55:38.085568+00:00",
+  "new_listings_scanned": 318,
+  "missions": [
+    {
+      "id": "freelancer:/projects/full-stack-development/launch-credit-education-saas",
+      "source": "freelancer",
+      "title": "Launch AI Credit Education SaaS",
+      "url": "https://www.freelancer.com/projects/full-stack-development/launch-credit-education-saas",
+      "budget": "$3617",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "FastAPI",
+        "Full Stack Development",
+        "MySQL",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Vite"
+      ],
+      "score": 91,
+      "reason": "Excellente correspondance avec le développement applicatif : Python/FastAPI, React, APIs tierces, IA, paiements et base de données. Le budget est cohérent, même si le délai de 7 à 10 jours, les exigences de disponibilité et la composante sécurité/infrastructure rendent la mission exigeante."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-powered-fintech-dashboard",
+      "source": "freelancer",
+      "title": "Build AI-Powered Fintech Dashboard",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-powered-fintech-dashboard",
+      "budget": "$3487",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "Data Visualization",
+        "Financial Analysis",
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "Node.js",
+        "React.js",
+        "SQL",
+        "Website Design"
+      ],
+      "score": 82,
+      "reason": "Projet full-stack substantiel avec ingestion de données, dashboards, SQL et possibilités d’automatisation IA, donc très proche des critères recherchés. Le brief reste partiellement exploratoire et le budget de 3 487 $ semble bas pour une première version fintech sécurisée."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/build-job-search-agent",
+      "source": "freelancer",
+      "title": "Build AI Job Search Agent",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/build-job-search-agent",
+      "budget": "$551",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Adobe InDesign",
+        "AI App Development",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Model Development",
+        "Graphic Design",
+        "PDF",
+        "PHP"
+      ],
+      "score": 75,
+      "reason": "Très bon alignement avec l’IA, l’automatisation, l’extraction d’offres et l’analyse de CV, avec un objectif fonctionnel compréhensible. Le périmètre multi-sites est ambitieux et le budget de 551 $ paraît nettement insuffisant pour une solution fiable et durable."
+    },
+    {
+      "id": "freelancer:/projects/sqlite/build-python-file-integrity-scanner",
+      "source": "freelancer",
+      "title": "Build Python File Integrity Scanner",
+      "url": "https://www.freelancer.com/projects/sqlite/build-python-file-integrity-scanner",
+      "budget": "$126",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Java",
+        "JSON",
+        "Linux",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "Software Testing",
+        "SQLite"
+      ],
+      "score": 68,
+      "reason": "Le périmètre est précis et correspond bien au développement Python, aux scripts et à l’automatisation, avec SQLite, tests et documentation. Le budget de 150 $ reste faible au regard des nombreuses fonctionnalités et exigences de qualité."
+    },
+    {
+      "id": "freelancer:/projects/web-development/fix-registration-error-add-otp",
+      "source": "freelancer",
+      "title": "Fix Registration Error & Add OTP",
+      "url": "https://www.freelancer.com/projects/web-development/fix-registration-error-add-otp",
+      "budget": "$510",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "Mobile App Development",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 65,
+      "reason": "Mission de développement concrète mêlant diagnostic, intégration d’API SMS, sécurité anti-abus et évolution PHP/JavaScript, avec un brief assez détaillé. La demande de tester gratuitement le site avant candidature est un point négatif, et le redesign élargit le périmètre pour 510 $."
+    },
+    {
+      "id": "freelancer:/projects/data-extraction/fix-build-mobile-scraper",
+      "source": "freelancer",
+      "title": "Fix or Build Mobile.de Scraper",
+      "url": "https://www.freelancer.com/projects/data-extraction/fix-build-mobile-scraper",
+      "budget": "$25",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Data Analysis",
+        "Data Extraction",
+        "Data Management",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 62,
+      "reason": "Mission très pertinente techniquement pour le scraping Python/JavaScript, avec un brief clair et un livrable maintenable. Le budget de 25 $ est toutefois totalement disproportionné pour l’audit et la réparation ou réécriture d’un scraper fiable."
+    },
+    {
+      "id": "freelancer:/projects/ui-design/mobile-otp-registration-page-redesign",
+      "source": "freelancer",
+      "title": "Mobile OTP Registration Page Redesign",
+      "url": "https://www.freelancer.com/projects/ui-design/mobile-otp-registration-page-redesign",
+      "budget": "$523",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "HTML",
+        "Mobile App Development",
+        "Mobile Development",
+        "PHP",
+        "UI / User Interface",
+        "Web Design"
+      ],
+      "score": 60,
+      "reason": "L’intégration OTP, l’API SMS et la validation côté serveur relèvent bien du développement applicatif, avec un cahier des charges assez clair. La mission inclut néanmoins beaucoup d’UI/design et demande un test préalable non rémunéré, ce qui réduit sa pertinence."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/full-stack-saas-development-integration",
+      "source": "freelancer",
+      "title": "Full-Stack SaaS Development & AI Integration",
+      "url": "https://www.freelancer.com/projects/full-stack-development/full-stack-saas-development-integration",
+      "budget": "$247",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "API Development",
+        "Full Stack Development",
+        "Graphic Design",
+        "PHP",
+        "SaaS Development",
+        "User Interface / IA",
+        "Website Design"
+      ],
+      "score": 58,
+      "reason": "Le besoin porte bien sur du SaaS full-stack, des intégrations IA/API et la correction de problèmes existants. Cependant, le budget de 247 $ est très faible et le brief ne précise ni la stack actuelle ni un périmètre suffisamment détaillé."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/mobile-app-customer-assistant",
+      "source": "freelancer",
+      "title": "Mobile App AI Customer Assistant",
+      "url": "https://www.freelancer.com/projects/ai-automation/mobile-app-customer-assistant",
+      "budget": "$456",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Content Creation",
+        "Graphic Design",
+        "Illustrator",
+        "Mobile App Development",
+        "Photoshop",
+        "User Experience Research"
+      ],
+      "score": 58,
+      "reason": "L’intégration d’un assistant IA dans une application mobile correspond aux critères, mais la description reste très générale et ne précise ni la stack, ni la source de connaissances, ni les exigences techniques. Le budget de 456 $ limite fortement la portée réaliste."
+    },
+    {
+      "id": "freelancer:/projects/wix/wix-image-api-processing-integration",
+      "source": "freelancer",
+      "title": "Wix Image API Processing Integration",
+      "url": "https://www.freelancer.com/projects/wix/wix-image-api-processing-integration",
+      "budget": "$129",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "HTML",
+        "Image Processing",
+        "JavaScript",
+        "PHP",
+        "Web Development",
+        "Website Design",
+        "Wix"
+      ],
+      "score": 55,
+      "reason": "Il s’agit d’une vraie intégration API avec du code JavaScript/Velo et un workflow d’upload, traitement et téléchargement. La mission est toutefois centrée sur Wix et le budget de 129 $ est faible, même pour un périmètre réduit."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/android-guidance-php-production",
+      "source": "freelancer",
+      "title": "Android Guidance and PHP Production Deployment",
+      "url": "https://www.freelancer.com/projects/api-developmet/android-guidance-php-production",
+      "budget": "$415",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "API Development",
+        "Database Management",
+        "Mobile App Development",
+        "MySQL",
+        "PHP"
+      ],
+      "score": 55,
+      "reason": "La création d’APIs PHP, de notifications, de tests et la gestion de médias signés constituent du développement applicatif pertinent. Le périmètre est extrêmement large, mélange développement mobile, support Android et mise en production, pour seulement environ 414 $."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/android-guidance-php-production",
+      "source": "freelancer",
+      "title": "Android Guidance and PHP Production Deployment",
+      "url": "https://www.freelancer.com/projects/api-developmet/android-guidance-php-production",
+      "budget": "$414",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android SDK",
+        "API Development",
+        "Database Management",
+        "Mobile App Development",
+        "MySQL",
+        "PHP"
+      ],
+      "score": 55,
+      "reason": "La création d’APIs PHP, de notifications, de tests et la gestion de médias signés constituent du développement applicatif pertinent. Le périmètre est extrêmement large, mélange développement mobile, support Android et mise en production, pour seulement environ 414 $."
+    },
+    {
+      "id": "freelancer:/projects/web-development/personal-expense-tracker-dashboard",
+      "source": "freelancer",
+      "title": "Personal Expense Tracker Dashboard",
+      "url": "https://www.freelancer.com/projects/web-development/personal-expense-tracker-dashboard",
+      "budget": "$217",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 55,
+      "reason": "Application de développement clairement définie, avec persistance MySQL, logique métier, reporting et visualisation, pour un périmètre raisonnablement compréhensible. Elle n’utilise toutefois ni Python, ni Node, ni IA, et le budget reste limité."
+    },
+    {
+      "id": "freelancer:/projects/ai-integration/powered-erp-development-40873387",
+      "source": "freelancer",
+      "title": "AI-Powered ERP Development -- 2",
+      "url": "https://www.freelancer.com/projects/ai-integration/powered-erp-development-40873387",
+      "budget": "$252",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Integration",
+        "Automation",
+        "Database Programming",
+        "ERP",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 48,
+      "reason": "L’IA, les agents et les intégrations de données sont très pertinents, mais le projet couvre pratiquement un ERP complet avec finance, paie, stock et nombreux connecteurs. Le budget de 252 $ est manifestement incompatible avec le périmètre."
+    },
+    {
+      "id": "freelancer:/projects/ai-integration/powered-erp-development",
+      "source": "freelancer",
+      "title": "AI-Powered ERP Development",
+      "url": "https://www.freelancer.com/projects/ai-integration/powered-erp-development",
+      "budget": "$244",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Integration",
+        "Automation",
+        "Database Programming",
+        "ERP",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 48,
+      "reason": "L’IA, les agents et les intégrations de données sont très pertinents, mais le projet couvre pratiquement un ERP complet avec finance, paie, stock et nombreux connecteurs. Le budget de 244 $ est manifestement incompatible avec le périmètre."
+    },
+    {
+      "id": "freelancer:/projects/mobile-app-testing/fix-mobile-app-login-issue",
+      "source": "freelancer",
+      "title": "Fix Mobile App Login Issue",
+      "url": "https://www.freelancer.com/projects/mobile-app-testing/fix-mobile-app-login-issue",
+      "budget": "$209",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Development",
+        "Debugging",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "Mobile App Testing",
+        "PHP"
+      ],
+      "score": 48,
+      "reason": "Le diagnostic et la correction d’un problème de connexion constituent une mission de développement concrète, avec un budget de 209 $ potentiellement adapté à un bug isolé. La description est toutefois trop pauvre pour évaluer la stack, la cause ou l’ampleur réelle du problème."
+    },
+    {
+      "id": "freelancer:/projects/saas-development/custom-saas-web-application-partner",
+      "source": "freelancer",
+      "title": "Custom SaaS Web Application – Partner Management, Student Enrollment & Payments",
+      "url": "https://www.freelancer.com/projects/saas-development/custom-saas-web-application-partner",
+      "budget": "$63",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Cloud Computing",
+        "Database Management",
+        "Full Stack Development",
+        "HTML",
+        "PHP",
+        "SaaS Development",
+        "Web Application",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 45,
+      "reason": "Le besoin décrit une application métier avec rôles, paiements, dashboards et intégration Razorpay, donc un vrai projet logiciel bien structuré. Le budget annoncé de 63 $ est totalement irréaliste pour ce périmètre et constitue un fort signal négatif."
+    },
+    {
+      "id": "freelancer:/projects/data-visualization/interactive-campus-tree-gis-dashboard",
+      "source": "freelancer",
+      "title": "Interactive Campus Tree GIS Dashboard",
+      "url": "https://www.freelancer.com/projects/data-visualization/interactive-campus-tree-gis-dashboard",
+      "budget": "$209",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Visualization",
+        "Geolocation",
+        "Geospatial",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "Le dashboard web, la carte interactive et les filtres impliquent du développement, mais le cœur du projet est la visualisation/GIS plutôt que le backend, les APIs ou l’automatisation recherchés. Le budget de 209 $ semble faible pour un livrable client-facing complet."
+    },
+    {
+      "id": "freelancer:/projects/web-development/website-custom-crm-development",
+      "source": "freelancer",
+      "title": "Website and Custom CRM Development",
+      "url": "https://www.freelancer.com/projects/web-development/website-custom-crm-development",
+      "budget": "$528",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Management",
+        "Frontend Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 42,
+      "reason": "La partie CRM pourrait correspondre au développement backend et aux APIs, mais le brief demande simultanément un site et un CRM sans spécifications fonctionnelles suffisantes. Le budget de 528 $ est faible et la composante site/présentation réduit l’adéquation."
+    },
+    {
+      "id": "freelancer:/projects/architecture/interview-platform-architecture-design",
+      "source": "freelancer",
+      "title": "AI Interview Platform Architecture Design",
+      "url": "https://www.freelancer.com/projects/architecture/interview-platform-architecture-design",
+      "budget": "$254",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Integration",
+        "AI Model Development",
+        "API",
+        "Architecture",
+        "AutoCAD",
+        "Technical Documentation",
+        "UML Design",
+        "User Interface / IA",
+        "UX / User Experience"
+      ],
+      "score": 40,
+      "reason": "Le sujet IA/API et la qualité du brief sont intéressants, mais la mission porte explicitement sur de l’architecture et de la documentation, pas sur l’écriture d’un logiciel. Elle correspond donc seulement partiellement aux critères, avec un budget faible."
+    }
+  ]
+}
