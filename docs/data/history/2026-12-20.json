@@ -1,0 +1,433 @@
+{
+  "generated_at": "2026-12-20T10:32:50.707601+00:00",
+  "new_listings_scanned": 314,
+  "missions": [
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/whatsapp-matchmaking-bot",
+      "source": "freelancer",
+      "title": "AI WhatsApp Matchmaking Bot",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/whatsapp-matchmaking-bot",
+      "budget": "$1994",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot Development",
+        "AI Development",
+        "AI Model Development",
+        "Android",
+        "API Development",
+        "Backend Development",
+        "Data Management",
+        "Java",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 90,
+      "reason": "Mission très pertinente en backend, IA, API et automatisation, avec un brief exceptionnellement détaillé et des exigences techniques solides. Le budget de 1 994 $ est cohérent pour un MVP ambitieux, même si le périmètre reste important."
+    },
+    {
+      "id": "freelancer:/projects/asp-dot-net-mvc/fix-asp-net-peak-time",
+      "source": "freelancer",
+      "title": "Fix ASP.NET Peak-Time Checkout Failures",
+      "url": "https://www.freelancer.com/projects/asp-dot-net-mvc/fix-asp-net-peak-time",
+      "budget": "$389",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Application Performance Monitoring",
+        "ASP",
+        "ASP.NET",
+        "ASP.NET MVC",
+        "C# Programming",
+        "Cloud Computing",
+        "Database Management",
+        "Microsoft SQL Server"
+      ],
+      "score": 80,
+      "reason": "Mission de diagnostic et correction applicative bien définie sur une application ASP.NET, les paiements et les performances, avec un budget de 389 $ cohérent pour une intervention ciblée. Elle correspond bien au développement logiciel, même si une part d’analyse d’hébergement est possible."
+    },
+    {
+      "id": "freelancer:/projects/shopify-development/connect-mcp-shopify-store",
+      "source": "freelancer",
+      "title": "Connect MCP to Shopify Store",
+      "url": "https://www.freelancer.com/projects/shopify-development/connect-mcp-shopify-store",
+      "budget": "$350",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI (Artificial Intelligence) HW/SW",
+        "AI Chatbot Development",
+        "API Integration",
+        "HTML",
+        "PHP",
+        "Shopify",
+        "Shopify Development",
+        "Shopify Templates"
+      ],
+      "score": 78,
+      "reason": "Intégration ciblée d’un assistant IA via MCP et l’API Shopify, avec un périmètre clair et directement aligné avec les compétences recherchées. Le budget de 350 $ est acceptable pour une connexion simple, sous réserve que la configuration MCP reste limitée."
+    },
+    {
+      "id": "freelancer:/projects/api/validate-cme-mbofd-api-data",
+      "source": "freelancer",
+      "title": "Validate CME MBOFD API Data",
+      "url": "https://www.freelancer.com/projects/api/validate-cme-mbofd-api-data",
+      "budget": "$188",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "Data Analysis",
+        "Data Annotation",
+        "Data Cleansing",
+        "Data Governance",
+        "Data Integration",
+        "Data Management",
+        "Data Processing"
+      ],
+      "score": 70,
+      "reason": "Mission précise d’analyse, comparaison et validation de données API, avec un livrable clairement défini et un budget de 188 $ acceptable. Elle est moins orientée développement pur qu’une intégration ou un script, mais reste techniquement pertinente."
+    },
+    {
+      "id": "codeur:494748",
+      "source": "codeur",
+      "title": "Recherche développeur Lua [REDM]",
+      "url": "https://www.codeur.com/projects/494748-recherche-developpeur-lua-redm",
+      "budget": "500 € à 1 000 €",
+      "offers": 4,
+      "views": "855 Vues",
+      "tags": [
+        "Lua",
+        "Jeux vidéo",
+        "Développement spécifique"
+      ],
+      "score": 70,
+      "reason": "Mission de développement Lua et de scripts RedM clairement orientée code, avec une rémunération à discuter et seulement quatre offres. Elle est pertinente pour le développement logiciel, mais moins alignée avec Python, Node.js, IA ou automatisation métier."
+    },
+    {
+      "id": "freelancer:/projects/power-bi/integrate-xero-planday-power",
+      "source": "freelancer",
+      "title": "Integrate Xero, Planday and Power BI",
+      "url": "https://www.freelancer.com/projects/power-bi/integrate-xero-planday-power",
+      "budget": "$155",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Accounting",
+        "API",
+        "Data Analysis",
+        "Data Integration",
+        "PHP",
+        "Power BI",
+        "Software Architecture",
+        "Xero"
+      ],
+      "score": 65,
+      "reason": "Mission claire d’intégration d’API, transformation de données et reporting, avec un besoin applicatif réel. Le budget de 155 $ est bas mais peut être envisageable pour un périmètre limité et des connecteurs existants."
+    },
+    {
+      "id": "freelancer:/projects/machine-learning/build-aws-generative-model",
+      "source": "freelancer",
+      "title": "Build AWS Generative AI Model",
+      "url": "https://www.freelancer.com/projects/machine-learning/build-aws-generative-model",
+      "budget": "$386",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Consulting",
+        "AI Development",
+        "AI Model Development",
+        "AI Strategy",
+        "AI Training Data",
+        "Amazon Web Services",
+        "Cloud Computing",
+        "Linux",
+        "Machine Learning (ML)",
+        "Software Architecture"
+      ],
+      "score": 60,
+      "reason": "La mission touche à l’IA/ML et au conseil technique logiciel, avec un budget de consultation relativement correct. Elle est toutefois peu spécifiée et comporte une dimension AWS/cloud qui peut devenir dominante."
+    },
+    {
+      "id": "freelancer:/projects/3d-modelling/desktop-mapping-tool-windows-for",
+      "source": "freelancer",
+      "title": "Desktop Mapping Tool (Windows) for Excel Data",
+      "url": "https://www.freelancer.com/projects/3d-modelling/desktop-mapping-tool-windows-for",
+      "budget": "$436",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Modelling",
+        "3D Rendering",
+        "API Development",
+        "C# Programming",
+        "Data Processing",
+        "Data Visualization",
+        "Desktop Application",
+        "Excel"
+      ],
+      "score": 55,
+      "reason": "Application desktop concrète mêlant traitement Excel, visualisation de données, cartographie et export, avec un cahier des charges assez clair. Le budget de 436 $ est cependant bas pour une application Windows 3D fonctionnant en ligne et hors ligne."
+    },
+    {
+      "id": "freelancer:/projects/automation/excel-website-form-automation-40875207",
+      "source": "freelancer",
+      "title": "Excel-to-Website Form Automation -- 2",
+      "url": "https://www.freelancer.com/projects/automation/excel-website-form-automation-40875207",
+      "budget": "$11",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "Automation",
+        "Data Entry",
+        "Data Processing",
+        "Excel",
+        "PHP",
+        "Web Development",
+        "WordPress"
+      ],
+      "score": 55,
+      "reason": "Automatisation simple et directement pertinente, potentiellement réalisable avec un script ou une intégration adaptée. Le brief reste assez sommaire et le budget de 11 $ est extrêmement faible, même pour un petit outil."
+    },
+    {
+      "id": "freelancer:/projects/ai-agent-swarms/build-custom-business-agent",
+      "source": "freelancer",
+      "title": "Build a Custom Business AI Agent",
+      "url": "https://www.freelancer.com/projects/ai-agent-swarms/build-custom-business-agent",
+      "budget": "$227",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agent Swarms",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Consulting",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "AI Workflow Automation"
+      ],
+      "score": 50,
+      "reason": "Le thème des agents IA correspond bien à la recherche, mais le brief est très vague et demande d’abord de définir les besoins et l’architecture. Le budget de 228 $ est faible pour un agent configurable réellement exploitable."
+    },
+    {
+      "id": "freelancer:/projects/ai-agent-swarms/build-custom-business-agent",
+      "source": "freelancer",
+      "title": "Build a Custom Business AI Agent",
+      "url": "https://www.freelancer.com/projects/ai-agent-swarms/build-custom-business-agent",
+      "budget": "$228",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agent Swarms",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Consulting",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "AI Workflow Automation"
+      ],
+      "score": 50,
+      "reason": "Le thème des agents IA correspond bien à la recherche, mais le brief est très vague et demande d’abord de définir les besoins et l’architecture. Le budget de 228 $ est faible pour un agent configurable réellement exploitable."
+    },
+    {
+      "id": "freelancer:/projects/react-js/talent-agency-website-with-django",
+      "source": "freelancer",
+      "title": "Talent Agency Website with Django",
+      "url": "https://www.freelancer.com/projects/react-js/talent-agency-website-with-django",
+      "budget": "$166",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Django",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "React.js",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "Le projet comporte un vrai backend Django, des uploads, des notifications et un suivi de candidatures, donc il dépasse un simple site vitrine. Le budget de 166 $ est néanmoins très insuffisant pour un développement React/Django complet et sécurisé."
+    },
+    {
+      "id": "freelancer:/projects/optical-character-recognition/senior-php-developer-automated",
+      "source": "freelancer",
+      "title": "Senior PHP & AI Developer – Automated Construction Plan Analysis Software",
+      "url": "https://www.freelancer.com/projects/optical-character-recognition/senior-php-developer-automated",
+      "budget": "$97",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Architectural Engineering",
+        "Artificial Intelligence",
+        "AutoCAD",
+        "Computer Vision",
+        "JavaScript",
+        "OCR",
+        "PHP",
+        "Regression Testing",
+        "Software Development",
+        "Structural Engineering"
+      ],
+      "score": 35,
+      "reason": "Le sujet correspond fortement à l’IA, l’OCR, la vision par ordinateur et le développement logiciel, avec un brief précis. Toutefois, le périmètre est extrêmement vaste et le budget annoncé de 97 $ est manifestement disproportionné."
+    },
+    {
+      "id": "freelancer:/projects/video-streaming/build-cross-platform-vlc-video",
+      "source": "freelancer",
+      "title": "Build Cross-Platform VLC Video App",
+      "url": "https://www.freelancer.com/projects/video-streaming/build-cross-platform-vlc-video",
+      "budget": "$248",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Backend Development",
+        "iOS Development",
+        "iPhone",
+        "Mobile App Development",
+        "PHP",
+        "Video Streaming"
+      ],
+      "score": 35,
+      "reason": "Le projet implique du développement applicatif, du backend, des authentifications et des intégrations API, mais couvre six plateformes et une synchronisation complexe. Le budget de 248 $ est beaucoup trop faible pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/cloud-computing/cloud-based-jewellery-erp-saas",
+      "source": "freelancer",
+      "title": "Cloud-based Jewellery ERP SaaS Platform Development",
+      "url": "https://www.freelancer.com/projects/cloud-computing/cloud-based-jewellery-erp-saas",
+      "budget": "$314",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Cloud Computing",
+        "Database Management",
+        "ERP",
+        "Graphic Design",
+        "Inventory Management",
+        "Mobile App Development",
+        "PHP",
+        "SaaS Development",
+        "UI / User Interface",
+        "Website Design"
+      ],
+      "score": 35,
+      "reason": "Le projet est un développement SaaS/ERP conséquent avec base de données, multi-tenant et logique métier, donc techniquement intéressant. Le budget de 314 $ est cependant irréaliste pour une solution enterprise couvrant inventaire, POS, comptabilité et fabrication."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-civic-complaint-platform",
+      "source": "freelancer",
+      "title": "Build QR Civic Complaint Platform",
+      "url": "https://www.freelancer.com/projects/web-development/build-civic-complaint-platform",
+      "budget": "$92",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Frontend Development",
+        "Full Stack Development",
+        "Next.js",
+        "Node.js",
+        "Web Development"
+      ],
+      "score": 30,
+      "reason": "Le projet est un vrai développement full-stack avec API, base de données, authentification et tableaux de bord, et le brief est détaillé. Cependant, le budget de 92 $ est totalement disproportionné pour une plateforme multi-rôles aussi complète."
+    },
+    {
+      "id": "freelancer:/projects/wordpress/hiring-senior-wordpress-php-backend",
+      "source": "freelancer",
+      "title": "Hiring: Senior WordPress + PHP Backend Developer – Health India Life",
+      "url": "https://www.freelancer.com/projects/wordpress/hiring-senior-wordpress-php-backend",
+      "budget": "$145",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Database Design",
+        "JavaScript",
+        "MySQL",
+        "Payment Gateway Integration",
+        "PHP",
+        "REST API",
+        "WordPress",
+        "WordPress Plugin"
+      ],
+      "score": 28,
+      "reason": "Il existe un important volet de développement PHP, plugins, API, paiements et logique métier, mais le projet est beaucoup trop vaste pour le budget de 145 $. La forte composante WordPress et les exigences de sécurité/finance rendent l’offre peu réaliste."
+    },
+    {
+      "id": "freelancer:/projects/wordpress/hiring-senior-wordpress-php-backend",
+      "source": "freelancer",
+      "title": "Hiring: Senior WordPress + PHP Backend Developer – Health India Life",
+      "url": "https://www.freelancer.com/projects/wordpress/hiring-senior-wordpress-php-backend",
+      "budget": "$145",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Database Design",
+        "JavaScript",
+        "MySQL",
+        "Payment Gateway Integration",
+        "PHP",
+        "REST API",
+        "WordPress",
+        "WordPress Plugin"
+      ],
+      "score": 28,
+      "reason": "Il existe un important volet de développement PHP, plugins, API, paiements et logique métier, mais le projet est beaucoup trop vaste pour le budget de 145 $. La forte composante WordPress et les exigences de sécurité/finance rendent l’offre peu réaliste."
+    },
+    {
+      "id": "freelancer:/projects/software-development/building-long-term-network-freelance",
+      "source": "freelancer",
+      "title": "Building a Long-Term Network of Freelance Digital, AI & Software Specialists",
+      "url": "https://www.freelancer.com/projects/software-development/building-long-term-network-freelance",
+      "budget": "$394",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Integration",
+        "API Integration",
+        "Artificial Intelligence",
+        "Full Stack Development",
+        "Graphic Design",
+        "Python",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 25,
+      "reason": "L’annonce mentionne des missions pertinentes en Python, IA, API et automatisation, mais il s’agit surtout de constituer un réseau de freelances plutôt que d’une mission définie. Le périmètre, la rémunération réelle et les livrables ne sont pas établis."
+    },
+    {
+      "id": "freelancer:/projects/software-development/building-long-term-network-freelance",
+      "source": "freelancer",
+      "title": "Building a Long-Term Network of Freelance Digital, AI & Software Specialists",
+      "url": "https://www.freelancer.com/projects/software-development/building-long-term-network-freelance",
+      "budget": "$394",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Integration",
+        "API Integration",
+        "Artificial Intelligence",
+        "Full Stack Development",
+        "Graphic Design",
+        "Python",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 25,
+      "reason": "L’annonce mentionne des missions pertinentes en Python, IA, API et automatisation, mais il s’agit surtout de constituer un réseau de freelances plutôt que d’une mission définie. Le périmètre, la rémunération réelle et les livrables ne sont pas établis."
+    }
+  ]
+}
