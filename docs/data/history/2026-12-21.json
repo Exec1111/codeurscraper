@@ -1,0 +1,413 @@
+{
+  "generated_at": "2026-12-21T12:32:05.054575+00:00",
+  "new_listings_scanned": 317,
+  "missions": [
+    {
+      "id": "freelancer:/projects/api-developmet/marketplace-zoho-desk-integration",
+      "source": "freelancer",
+      "title": "Marketplace-to-Zoho Desk Integration Specialist",
+      "url": "https://www.freelancer.com/projects/api-developmet/marketplace-zoho-desk-integration",
+      "budget": "$3719",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "CRM",
+        "Documentation",
+        "OAuth",
+        "PHP",
+        "REST API",
+        "Software Development",
+        "Technical Documentation",
+        "Zoho"
+      ],
+      "score": 93,
+      "reason": "Excellent alignement avec le développement d’APIs, les intégrations, les webhooks et l’automatisation, avec un brief particulièrement précis et un budget de 3 719 $. La faisabilité variable des marketplaces, notamment Temu, devra être clarifiée lors de l’audit."
+    },
+    {
+      "id": "freelancer:/projects/email-marketing/complete-investor-portal-automation",
+      "source": "freelancer",
+      "title": "Complete Investor Portal and AI Automation -- 2",
+      "url": "https://www.freelancer.com/projects/email-marketing/complete-investor-portal-automation",
+      "budget": "$6609",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "API Integration",
+        "CRM",
+        "Data Analytics",
+        "Digital Marketing",
+        "Email Marketing",
+        "Full Stack Development",
+        "GitHub",
+        "Project Management",
+        "Web Development"
+      ],
+      "score": 88,
+      "reason": "Mission très technique et bien cadrée, combinant full-stack, APIs, automatisation email, agents IA et intégration d’un existant, avec un budget cohérent de 6 609 $. Le périmètre est toutefois extrêmement large pour quatre semaines, ce qui crée un risque important de sous-estimation."
+    },
+    {
+      "id": "freelancer:/projects/excel-macros/excel-file-synchronization",
+      "source": "freelancer",
+      "title": "Excel File Synchronization",
+      "url": "https://www.freelancer.com/projects/excel-macros/excel-file-synchronization",
+      "budget": "$171",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Copy Typing",
+        "Data Processing",
+        "Excel",
+        "Excel Macros",
+        "Excel VBA",
+        "PDF",
+        "Visual Basic",
+        "Visual Basic for Apps",
+        "Word"
+      ],
+      "score": 72,
+      "reason": "Petite mission d’automatisation clairement définie, probablement réalisable en VBA, Power Query ou formules, avec un budget cohérent pour un périmètre limité. Elle correspond toutefois moins directement aux priorités Python, Node.js, API ou IA."
+    },
+    {
+      "id": "freelancer:/projects/rest-api/anthropic-architect-for-enterprise",
+      "source": "freelancer",
+      "title": "Anthropic AI Architect for Enterprise Solutions",
+      "url": "https://www.freelancer.com/projects/rest-api/anthropic-architect-for-enterprise",
+      "budget": "$236",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Integration",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "Amazon Web Services",
+        "Cloud Computing",
+        "Python",
+        "REST API",
+        "Software Architecture"
+      ],
+      "score": 68,
+      "reason": "Très forte adéquation avec l’IA/LLM, Python ou TypeScript, RAG, agents et APIs, et le périmètre technique est clairement décrit. Le budget affiché de 236 $ est toutefois incompatible avec un rôle d’architecte senior impliquant conseil, delivery, sécurité et encadrement d’équipe."
+    },
+    {
+      "id": "freelancer:/projects/c-sharp-programming/windows-binary-tune-file-editor",
+      "source": "freelancer",
+      "title": "Windows Binary Tune File Editor",
+      "url": "https://www.freelancer.com/projects/c-sharp-programming/windows-binary-tune-file-editor",
+      "budget": "$502",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "Debugging",
+        "Programming",
+        "Software Development",
+        "Software Engineering",
+        "Software Testing",
+        "User Interface / IA",
+        "Version Control Git"
+      ],
+      "score": 67,
+      "reason": "Mission de développement logiciel concrète en C# avec livrables clairs, centrée sur un éditeur Windows plutôt que sur de la simple configuration. Le budget de 502 $ peut convenir à un prototype limité, mais le format binaire et les exigences de préservation de structure nécessitent davantage de précisions."
+    },
+    {
+      "id": "freelancer:/projects/image-processing/color-matching-mobile-app-development",
+      "source": "freelancer",
+      "title": "Color Matching Mobile App Development",
+      "url": "https://www.freelancer.com/projects/image-processing/color-matching-mobile-app-development",
+      "budget": "$1907",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Design",
+        "Graphic Design",
+        "Image Processing",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "Mobile Development"
+      ],
+      "score": 65,
+      "reason": "Mission de développement applicatif réelle, avec traitement d’image, catalogue et application mobile, pour un budget relativement cohérent de 1 907 $. Le brief reste assez général et ne précise ni la méthode de matching ni l’architecture attendue."
+    },
+    {
+      "id": "freelancer:/projects/java/mern-stack-web-app-development-40875248",
+      "source": "freelancer",
+      "title": "MERN Stack Web App Development - 19/12/2026 12:38 EST",
+      "url": "https://www.freelancer.com/projects/java/mern-stack-web-app-development-40875248",
+      "budget": "$270",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Java",
+        "JavaScript",
+        "MERN",
+        "MongoDB",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "React.js",
+        "RESTful API"
+      ],
+      "score": 52,
+      "reason": "Le développement Node.js/React/MongoDB et des APIs correspond bien aux critères, avec un brief raisonnablement structuré. Le budget de 270 $ est très faible pour une application de production incluant tests, intégration complète et CI/CD."
+    },
+    {
+      "id": "freelancer:/projects/saas-development/technical-audit-long-term-saas",
+      "source": "freelancer",
+      "title": "Technical Audit & Long-Term SaaS Development Partner – AI, Cybersecurity & Infrastructure",
+      "url": "https://www.freelancer.com/projects/saas-development/technical-audit-long-term-saas",
+      "budget": "$451",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "AI Quality Assurance",
+        "AI Workflow Automation",
+        "Cloud Computing",
+        "Cloud Security",
+        "Data Protection",
+        "SaaS Development",
+        "Software Architecture"
+      ],
+      "score": 48,
+      "reason": "La mission combine audit de code, architecture SaaS, automatisations et futures intégrations IA, avec un brief sérieux et un potentiel de collaboration long terme. Elle est cependant largement orientée cybersécurité, infrastructure et gouvernance, domaines explicitement peu recherchés, et le budget initial de 451 $ est faible."
+    },
+    {
+      "id": "codeur:494786",
+      "source": "codeur",
+      "title": "Développement d’un module EDI Dolibarr",
+      "url": "https://www.codeur.com/projects/494786-developpement-d-un-module-edi-dolibarr",
+      "budget": "500 € à 1 000 €",
+      "offers": 33,
+      "views": "613 Vues",
+      "tags": [
+        "Développement spécifique",
+        "Modules et composants",
+        "ERP"
+      ],
+      "score": 47,
+      "reason": "Le développement d’un module EDI Dolibarr avec traitement XML, APIs, journalisation et automatisation correspond bien à une mission logicielle concrète et le brief est précis. La note est fortement réduite par les 33 offres déjà déposées et par un budget de 500 à 1 000 € probablement bas pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/compliant-social-media-automation",
+      "source": "freelancer",
+      "title": "Compliant AI Social Media Automation",
+      "url": "https://www.freelancer.com/projects/ai-automation/compliant-social-media-automation",
+      "budget": "$288",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Content Creation",
+        "Facebook Marketing",
+        "Graphic Design",
+        "Social Media Management",
+        "Video Editing",
+        "Video Services"
+      ],
+      "score": 45,
+      "reason": "La mission relève bien de l’automatisation et de l’IA, avec un pipeline technique identifiable pour le traitement et la publication vidéo. Cependant, le budget de 288 $ est largement insuffisant et les contraintes de droits d’auteur, de conformité et d’intégration multi-plateformes rendent le périmètre risqué."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/nonprofit-website-mobile-app",
+      "source": "freelancer",
+      "title": "Nonprofit Website and Mobile App",
+      "url": "https://www.freelancer.com/projects/full-stack-development/nonprofit-website-mobile-app",
+      "budget": "$1162",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Full Stack Development",
+        "Mobile App Development",
+        "User Interface / IA",
+        "Website Development"
+      ],
+      "score": 43,
+      "reason": "Il s’agit bien d’un projet de développement full-stack avec authentification, web et mobile, et le budget de 1 162 $ est meilleur que la plupart des offres similaires. Le périmètre est néanmoins très large et peu détaillé, avec un risque élevé de sous-estimation."
+    },
+    {
+      "id": "freelancer:/projects/docker/document-text-editing-web-app",
+      "source": "freelancer",
+      "title": "AI Document Text Editing Web App",
+      "url": "https://www.freelancer.com/projects/docker/document-text-editing-web-app",
+      "budget": "$178",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Docker",
+        "FastAPI",
+        "Next.js",
+        "OCR",
+        "OpenCV",
+        "Python",
+        "Pytorch",
+        "REST API"
+      ],
+      "score": 42,
+      "reason": "Projet très pertinent sur le plan Python, IA, OCR, vision et FastAPI, avec un cahier des charges technique détaillé. Le budget de 178 $ est totalement disproportionné par rapport à la complexité d’un tel MVP, incluant modèles, interface interactive et déploiement GPU."
+    },
+    {
+      "id": "freelancer:/projects/web-development/full-stack-web-app-review",
+      "source": "freelancer",
+      "title": "Full-Stack Web App Review",
+      "url": "https://www.freelancer.com/projects/web-development/full-stack-web-app-review",
+      "budget": "$128",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Frontend Development",
+        "Full Stack Development",
+        "Testing / QA",
+        "UI / User Interface",
+        "User Experience Research",
+        "Web Design",
+        "Web Development"
+      ],
+      "score": 35,
+      "reason": "La revue technique d’une application est liée au développement logiciel, mais il s’agit principalement d’audit et de QA plutôt que de production de code. Le budget de 128 $ est faible pour une analyse réellement complète et le brief ne donne pas assez de contexte technique."
+    },
+    {
+      "id": "freelancer:/projects/unity/complete-enhance-unity-multiplayer",
+      "source": "freelancer",
+      "title": "Complete and Enhance Unity Multiplayer Platform",
+      "url": "https://www.freelancer.com/projects/unity/complete-enhance-unity-multiplayer",
+      "budget": "$493",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "Debugging",
+        "Game Animation",
+        "Game Design",
+        "Game Development",
+        "Game Programming",
+        "Game Testing",
+        "Mobile App Development",
+        "Unity",
+        "Visual Effects"
+      ],
+      "score": 35,
+      "reason": "Le développement Unity, le multiplayer et l’intégration backend constituent un vrai travail technique, mais le projet est très vaste et nécessite de compléter trois jeux, corriger quatre jeux existants et améliorer les effets. Le budget de 493 $ est fortement sous-dimensionné, malgré un brief détaillé."
+    },
+    {
+      "id": "codeur:494784",
+      "source": "codeur",
+      "title": "Mise à jour complète de Dolibarr et PrestaShop avec synchronisation",
+      "url": "https://www.codeur.com/projects/494784-mise-a-jour-complete-de-dolibarr-et-prestashop-avec-synchronisation",
+      "budget": "500 € à 1 000 €",
+      "offers": 49,
+      "views": "957 Vues",
+      "tags": [
+        "Prestashop",
+        "ERP",
+        "PHP"
+      ],
+      "score": 33,
+      "reason": "La mission implique du PHP et des intégrations ERP/e-commerce, mais elle est principalement une opération de mise à jour, compatibilité et synchronisation sur un système en production. Les 49 offres signalent une forte concurrence et le budget de 500 à 1 000 € est faible pour plus de 20 modules personnalisés."
+    },
+    {
+      "id": "freelancer:/projects/app-designer/customer-booking-app-with-messaging",
+      "source": "freelancer",
+      "title": "Customer Booking App With Messaging",
+      "url": "https://www.freelancer.com/projects/app-designer/customer-booking-app-with-messaging",
+      "budget": "$264",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Design",
+        "Flutter",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "PHP",
+        "User Interface / IA"
+      ],
+      "score": 32,
+      "reason": "Le projet comporte du développement applicatif et de la messagerie, mais les fonctionnalités, la plateforme et les contraintes techniques sont très peu définies. Le budget de 264 $ est faible pour une solution de réservation ou d’achat avec communications privées."
+    },
+    {
+      "id": "codeur:479065",
+      "source": "codeur",
+      "title": "Nous recherchons un dév pour créer un Action Game avec arduinos",
+      "url": "https://www.codeur.com/projects/479065-nous-recherchons-un-dev-pour-creer-un-action-game-avec-arduinos",
+      "budget": "500 € à 1 000 €",
+      "offers": 26,
+      "views": "2932 Vues",
+      "tags": [
+        "Arduino",
+        "Système embarqué",
+        "IoT"
+      ],
+      "score": 30,
+      "reason": "Le projet comporte du développement embarqué, IoT et potentiellement une interface de scoreboard, mais il est éloigné des priorités backend, APIs, Python ou IA. Le brief reste incertain sur l’architecture Arduino/Raspberry et les 26 offres créent une forte concurrence."
+    },
+    {
+      "id": "freelancer:/projects/graphic-design/responsive-website-mobile-friendly",
+      "source": "freelancer",
+      "title": "Responsive Website and Mobile-Friendly Application for Service Access and Task Automation",
+      "url": "https://www.freelancer.com/projects/graphic-design/responsive-website-mobile-friendly",
+      "budget": "$510",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Graphic Design",
+        "HTML",
+        "Mobile App Development",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "La mission contient un peu d’authentification, de dashboard et d’automatisation, mais ressemble surtout à une création de site et d’application générique. Le délai d’une semaine et le budget de 510 $ sont peu crédibles pour le périmètre annoncé."
+    },
+    {
+      "id": "freelancer:/projects/automation/eurotherm-pac-scada-automation",
+      "source": "freelancer",
+      "title": "Eurotherm PAC SCADA Automation Development",
+      "url": "https://www.freelancer.com/projects/automation/eurotherm-pac-scada-automation",
+      "budget": "$244",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Alarm Management",
+        "Automation",
+        "Electrical Engineering",
+        "Embedded Systems",
+        "Panel Layout & Composition",
+        "PLC & SCADA",
+        "Process Automation",
+        "Technical Documentation"
+      ],
+      "score": 25,
+      "reason": "Il s’agit d’un développement technique réel, mais principalement orienté PLC, SCADA, contrôle industriel et mise en service plutôt que backend, APIs ou automatisation logicielle recherchée. Le budget de 244 $ est de plus très faible pour une intégration industrielle complète."
+    },
+    {
+      "id": "freelancer:/projects/automation/browser-game-automation-bot-development",
+      "source": "freelancer",
+      "title": "Browser Game Automation Bot Development",
+      "url": "https://www.freelancer.com/projects/automation/browser-game-automation-bot-development",
+      "budget": "$283",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "C# Programming",
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 15,
+      "reason": "La mission utilise bien l’automatisation navigateur en Python ou Node.js, mais la création répétée de comptes et le gameplay automatisé sont potentiellement abusifs et exposés aux protections anti-bot. Le budget de 283 $ est faible pour un outil robuste avec gestion des sessions, erreurs et cycles."
+    }
+  ]
+}
