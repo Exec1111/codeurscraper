@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-12-22T12:22:56.128260+00:00",
+  "new_listings_scanned": 311,
+  "missions": [
+    {
+      "id": "freelancer:/projects/sqlite/tauri-sqlite-desktop-app-development",
+      "source": "freelancer",
+      "title": "Tauri SQLite Desktop App Development",
+      "url": "https://www.freelancer.com/projects/sqlite/tauri-sqlite-desktop-app-development",
+      "budget": "$538",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Management",
+        "Frontend Development",
+        "Software Development",
+        "SQLite",
+        "User Interface / IA"
+      ],
+      "score": 72,
+      "reason": "Mission de développement logiciel bien cadrée, avec Tauri, SQLite et une gestion de données métier clairement décrite. Le budget de 538 $ est modeste mais peut rester envisageable pour une première version limitée."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/interactive-card-store-integration",
+      "source": "freelancer",
+      "title": "Interactive E-Card Store Integration",
+      "url": "https://www.freelancer.com/projects/api-integration/interactive-card-store-integration",
+      "budget": "$750",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "HTML",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 68,
+      "reason": "Intégration applicative bien définie avec paiement, personnalisation, envoi email/SMS planifié et espace d’administration. Le budget de 750 $ est relativement cohérent, même si la mission est davantage orientée PHP/intégration web que Python, Node ou IA."
+    },
+    {
+      "id": "freelancer:/projects/flutter/flutter-image-analysis-app",
+      "source": "freelancer",
+      "title": "Flutter AI Image Analysis App",
+      "url": "https://www.freelancer.com/projects/flutter/flutter-image-analysis-app",
+      "budget": "$423",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Image Generation",
+        "Android",
+        "Artificial Intelligence",
+        "Flutter",
+        "Mobile App Development",
+        "MVP Development",
+        "React Native"
+      ],
+      "score": 65,
+      "reason": "Projet applicatif clair avec Flutter ou React Native, authentification, historique et intégration OpenAI, donc bien aligné avec le développement logiciel et l’IA. Le budget de 423 $ reste toutefois faible pour un MVP mobile complet avec backend et finition durable."
+    },
+    {
+      "id": "freelancer:/projects/flutter/flutter-voice-audio-app",
+      "source": "freelancer",
+      "title": "Flutter Voice-to-AI Audio App",
+      "url": "https://www.freelancer.com/projects/flutter/flutter-voice-audio-app",
+      "budget": "$452",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Audio Production",
+        "Audio Services",
+        "Flutter",
+        "Hindi Translator",
+        "Mobile App Development",
+        "Speech Recognition",
+        "Voice Agents",
+        "Voice Talent"
+      ],
+      "score": 65,
+      "reason": "Le projet combine Flutter, traitement audio, speech-to-text et intégration IA, ce qui correspond bien aux critères recherchés. Le périmètre allant de l’enregistrement jusqu’à la génération audio est toutefois assez large pour un budget de 452 $."
+    },
+    {
+      "id": "freelancer:/projects/optical-character-recognition/logistics-slip-upload-dashboard-app",
+      "source": "freelancer",
+      "title": "Logistics Slip Upload Dashboard App",
+      "url": "https://www.freelancer.com/projects/optical-character-recognition/logistics-slip-upload-dashboard-app",
+      "budget": "$238",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Development",
+        "Image Processing",
+        "Logistics",
+        "Mobile App Development",
+        "OCR",
+        "Software Architecture"
+      ],
+      "score": 63,
+      "reason": "Projet applicatif concret combinant mobile, OCR, stockage de données et dashboard, avec un besoin métier clairement exprimé. Le budget de 245 $ reste faible pour une solution complète et fiable, notamment la validation des données et la gestion des utilisateurs."
+    },
+    {
+      "id": "freelancer:/projects/optical-character-recognition/logistics-slip-upload-dashboard-app",
+      "source": "freelancer",
+      "title": "Logistics Slip Upload Dashboard App",
+      "url": "https://www.freelancer.com/projects/optical-character-recognition/logistics-slip-upload-dashboard-app",
+      "budget": "$245",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Development",
+        "Image Processing",
+        "Logistics",
+        "Mobile App Development",
+        "OCR",
+        "Software Architecture"
+      ],
+      "score": 63,
+      "reason": "Projet applicatif concret combinant mobile, OCR, stockage de données et dashboard, avec un besoin métier clairement exprimé. Le budget de 245 $ reste faible pour une solution complète et fiable, notamment la validation des données et la gestion des utilisateurs."
+    },
+    {
+      "id": "freelancer:/projects/data-processing/windows-indian-mobile-number-optimizer",
+      "source": "freelancer",
+      "title": "Windows Indian Mobile Number Optimizer",
+      "url": "https://www.freelancer.com/projects/data-processing/windows-indian-mobile-number-optimizer",
+      "budget": "$86",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C++ Programming",
+        "Data Cleansing",
+        "Data Extraction",
+        "Data Management",
+        "Data Processing",
+        "Excel",
+        "Software Architecture",
+        "Software Development",
+        "Windows Desktop"
+      ],
+      "score": 58,
+      "reason": "Application de traitement de données et d’automatisation avec un cahier des charges concret, potentiellement réalisable en Python ou autre langage applicatif. Le budget de 85 $ est très bas pour un exécutable Windows robuste capable de traiter de gros volumes."
+    },
+    {
+      "id": "freelancer:/projects/data-processing/windows-indian-mobile-number-optimizer",
+      "source": "freelancer",
+      "title": "Windows Indian Mobile Number Optimizer",
+      "url": "https://www.freelancer.com/projects/data-processing/windows-indian-mobile-number-optimizer",
+      "budget": "$85",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C++ Programming",
+        "Data Cleansing",
+        "Data Extraction",
+        "Data Management",
+        "Data Processing",
+        "Excel",
+        "Software Architecture",
+        "Software Development",
+        "Windows Desktop"
+      ],
+      "score": 58,
+      "reason": "Application de traitement de données et d’automatisation avec un cahier des charges concret, potentiellement réalisable en Python ou autre langage applicatif. Le budget de 85 $ est très bas pour un exécutable Windows robuste capable de traiter de gros volumes."
+    },
+    {
+      "id": "freelancer:/projects/computer-vision/real-time-pest-detection",
+      "source": "freelancer",
+      "title": "Real-Time AI Pest Detection",
+      "url": "https://www.freelancer.com/projects/computer-vision/real-time-pest-detection",
+      "budget": "$78",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C++ Programming",
+        "Computer Vision",
+        "Machine Learning (ML)",
+        "Object Detection",
+        "OpenCV",
+        "Python",
+        "Software Architecture",
+        "YOLO"
+      ],
+      "score": 55,
+      "reason": "Mission très pertinente techniquement (Python, vision par ordinateur, YOLO et déploiement applicatif sur GPU) avec un brief relativement clair. Toutefois, le budget de 78 $ est totalement disproportionné pour l’entraînement, les tests et le déploiement d’un tel système."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/automation-specialist-network",
+      "source": "freelancer",
+      "title": "AI Automation Specialist Network",
+      "url": "https://www.freelancer.com/projects/ai-automation/automation-specialist-network",
+      "budget": "$930",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI App Development",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "AI Workflow Automation",
+        "Workflow Automation"
+      ],
+      "score": 55,
+      "reason": "Le sujet correspond à l’automatisation, aux agents IA, aux intégrations et aux workflows, avec un budget relativement cohérent. Cependant, il s’agit surtout d’une constitution de réseau pour des missions futures, sans périmètre ni livrable concret défini."
+    },
+    {
+      "id": "freelancer:/projects/artificial-intelligence/python-data-solutions-expert",
+      "source": "freelancer",
+      "title": "AI, Python and Data Solutions Expert",
+      "url": "https://www.freelancer.com/projects/artificial-intelligence/python-data-solutions-expert",
+      "budget": "$211",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Data Analytics",
+        "Data Mining",
+        "Data Science",
+        "Deep Learning",
+        "Machine Learning (ML)",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 45,
+      "reason": "Le domaine correspond bien à Python, IA, automatisation et data science, mais l’annonce est très générale et ressemble davantage à une recherche de profil polyvalent qu’à une mission définie. Le budget de 213 $ est faible au regard de l’étendue des compétences et livrables demandés."
+    },
+    {
+      "id": "freelancer:/projects/artificial-intelligence/python-data-solutions-expert",
+      "source": "freelancer",
+      "title": "AI, Python and Data Solutions Expert",
+      "url": "https://www.freelancer.com/projects/artificial-intelligence/python-data-solutions-expert",
+      "budget": "$213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Data Analytics",
+        "Data Mining",
+        "Data Science",
+        "Deep Learning",
+        "Machine Learning (ML)",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 45,
+      "reason": "Le domaine correspond bien à Python, IA, automatisation et data science, mais l’annonce est très générale et ressemble davantage à une recherche de profil polyvalent qu’à une mission définie. Le budget de 213 $ est faible au regard de l’étendue des compétences et livrables demandés."
+    },
+    {
+      "id": "freelancer:/projects/machine-learning/build-native-drone-vam",
+      "source": "freelancer",
+      "title": "Build an AI-Native Drone VAM",
+      "url": "https://www.freelancer.com/projects/machine-learning/build-native-drone-vam",
+      "budget": "$153",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Model Development",
+        "AI Training Data",
+        "Autonomous AI",
+        "Computer Vision",
+        "Deep Learning",
+        "Machine Learning (ML)",
+        "Model Testing & Optimization",
+        "Robotics",
+        "Simulation",
+        "Vision-Language-Action (VLA) / Robotics Foundation Models"
+      ],
+      "score": 45,
+      "reason": "La mission est fortement orientée IA, vision et simulation, avec des livrables techniques précis. Elle demande toutefois un système de robotique autonome très complexe pour seulement 153 $, ce qui rend le budget irréaliste."
+    },
+    {
+      "id": "freelancer:/projects/pine-script/pine-script-level-marker-development",
+      "source": "freelancer",
+      "title": "Pine Script Level Marker Development",
+      "url": "https://www.freelancer.com/projects/pine-script/pine-script-level-marker-development",
+      "budget": "$11",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithmic Trading",
+        "C Programming",
+        "C++ Programming",
+        "Financial Analysis",
+        "Financial Markets",
+        "Metatrader",
+        "Pine Script",
+        "Software Architecture"
+      ],
+      "score": 45,
+      "reason": "Le périmètre est simple, précis et peut correspondre à une petite mission de scripting. Le budget de 11 $ est néanmoins très faible et Pine Script est moins aligné avec les priorités Python, Node.js et IA."
+    },
+    {
+      "id": "freelancer:/projects/supabase/hindi-pwa-contractor-management-upgrade",
+      "source": "freelancer",
+      "title": "Hindi PWA Contractor Management Upgrade",
+      "url": "https://www.freelancer.com/projects/supabase/hindi-pwa-contractor-management-upgrade",
+      "budget": "$84",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Data Backup",
+        "GitHub",
+        "JSON",
+        "Mobile App Development",
+        "Software Development",
+        "Supabase",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "La mission implique du développement applicatif, Supabase, authentification, mode offline et synchronisation, ce qui est techniquement intéressant. Toutefois, le budget de 84 $ est très insuffisant pour l’ensemble des fonctionnalités et la contrainte de communication en hindi réduit l’adéquation."
+    },
+    {
+      "id": "freelancer:/projects/web-development/build-custom-field-service-operating",
+      "source": "freelancer",
+      "title": "Build Custom Field Service Operating System",
+      "url": "https://www.freelancer.com/projects/web-development/build-custom-field-service-operating",
+      "budget": "$1100",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Artificial Intelligence",
+        "Database Management",
+        "Graphic Design",
+        "HTML",
+        "Mobile App Development",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 42,
+      "reason": "Le brief est très complet et couvre de nombreux développements métier, APIs, paiements, workflows et application offline. Mais le budget de 1 100 $ est massivement sous-évalué pour un système aussi vaste, ce qui rend la mission peu réaliste malgré sa pertinence technique."
+    },
+    {
+      "id": "freelancer:/projects/data-mining/scrape-data-from-sources-online",
+      "source": "freelancer",
+      "title": "Scrape Data From Sources Online",
+      "url": "https://www.freelancer.com/projects/data-mining/scrape-data-from-sources-online",
+      "budget": "$110",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Extraction",
+        "Data Mining",
+        "Data Scraping",
+        "Web Scraping"
+      ],
+      "score": 40,
+      "reason": "Le scraping et l’extraction de données correspondent aux compétences recherchées, mais le brief ne précise ni les sources, ni le volume, ni le format de livraison. Le budget de 110 $ peut être acceptable pour un petit périmètre, mais l’incertitude est importante."
+    },
+    {
+      "id": "freelancer:/projects/postgresql/continue-complete-live-fleet-management",
+      "source": "freelancer",
+      "title": "Continue & Complete Live Fleet Management SaaS — Senior Node.js / React / PostgreSQL Developer",
+      "url": "https://www.freelancer.com/projects/postgresql/continue-complete-live-fleet-management",
+      "budget": "$293",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Docker",
+        "Express JS",
+        "Intuit QuickBooks",
+        "JavaScript",
+        "Node.js",
+        "PostgreSQL",
+        "React.js",
+        "RESTful API",
+        "SaaS"
+      ],
+      "score": 35,
+      "reason": "La reprise d’un SaaS Node.js/PostgreSQL/React et ses intégrations sont très pertinentes techniquement et le brief est exceptionnellement détaillé. Néanmoins, l’inspection initiale est explicitement non rémunérée et le budget affiché de 293 $ est manifestement incompatible avec l’ampleur de la mission."
+    },
+    {
+      "id": "freelancer:/projects/ai-development/video-automation-platform-development",
+      "source": "freelancer",
+      "title": "AI Video Automation Platform Development",
+      "url": "https://www.freelancer.com/projects/ai-development/video-automation-platform-development",
+      "budget": "$267",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "After Effects",
+        "AI Content Creation",
+        "AI Development",
+        "AI Image Generation",
+        "AI Translation",
+        "AI Video Editing",
+        "AI Voiceover",
+        "AI Workflow Automation",
+        "Video Editing",
+        "Video Production"
+      ],
+      "score": 25,
+      "reason": "La mission inclut de nombreuses intégrations d’IA, d’APIs et d’automatisation, mais elle demande une plateforme de production et de publication vidéo très ambitieuse. Le budget de 267 $ est totalement incohérent avec les 300 vidéos mensuelles, les traductions et le dashboard demandés."
+    },
+    {
+      "id": "codeur:494798",
+      "source": "codeur",
+      "title": "Développeur Fullstack / IA : Création MVP SaaS B2B (Next.js + Supabas",
+      "url": "https://www.codeur.com/projects/494798-developpeur-fullstack-ia-creation-mvp-saas-b2b-next-js-supabas",
+      "budget": "Moins de 500 €",
+      "offers": 56,
+      "views": "4268 Vues",
+      "tags": [
+        "SaaS",
+        "Full-stack",
+        "Développement spécifique"
+      ],
+      "score": 22,
+      "reason": "Le projet est très pertinent sur le plan technique (SaaS multi-tenant, IA vocale, APIs et TypeScript), avec un cahier des charges détaillé. Cependant, 56 offres sont déjà présentes et le budget forfaitaire de 350 € est manifestement irréaliste pour ce MVP complexe."
+    }
+  ]
+}
