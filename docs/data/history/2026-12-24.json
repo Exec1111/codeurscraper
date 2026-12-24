@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-12-24T12:03:06.270845+00:00",
+  "new_listings_scanned": 298,
+  "missions": [
+    {
+      "id": "freelancer:/projects/angular/build-java-angular-customer-portal",
+      "source": "freelancer",
+      "title": "Build Java Angular Customer Portal",
+      "url": "https://www.freelancer.com/projects/angular/build-java-angular-customer-portal",
+      "budget": "$15172",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Angular",
+        "AngularJS",
+        "API Development",
+        "Full Stack Development",
+        "J2EE",
+        "Java",
+        "RESTful",
+        "Spring Boot"
+      ],
+      "score": 91,
+      "reason": "Mission de développement logiciel claire et complète, combinant backend Spring Boot, frontend Angular, comptes utilisateurs et intégrations API, avec un budget de 15 172 $ cohérent. Elle est moins centrée sur Python/Node/IA, mais correspond très bien au cœur des critères."
+    },
+    {
+      "id": "freelancer:/projects/computer-vision/usb-klondike-solitaire-screen-solver",
+      "source": "freelancer",
+      "title": "USB Klondike Solitaire Screen Solver",
+      "url": "https://www.freelancer.com/projects/computer-vision/usb-klondike-solitaire-screen-solver",
+      "budget": "$1857",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithm",
+        "Computer Vision",
+        "Desktop Application",
+        "Game Development",
+        "Image Processing",
+        "Machine Learning (ML)",
+        "Mobile App Development",
+        "Software Development"
+      ],
+      "score": 82,
+      "reason": "Mission technique intéressante en vision par ordinateur, analyse d’image et algorithmique, avec un budget de 1 857 $ acceptable. Le critère de détermination du meilleur coup et la fiabilité attendue restent toutefois insuffisamment détaillés."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/build-python-api-workflow-automation",
+      "source": "freelancer",
+      "title": "Build Python API Workflow Automation -- 2",
+      "url": "https://www.freelancer.com/projects/api-developmet/build-python-api-workflow-automation",
+      "budget": "$223",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Google App Engine",
+        "JavaScript",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 78,
+      "reason": "Mission très bien alignée avec Python, l’automatisation API et la gestion de sessions, avec un brief particulièrement précis et des livrables clairs. Le budget de 223 $ est toutefois très faible au regard de l’analyse Burp Suite et de l’implémentation end-to-end demandées."
+    },
+    {
+      "id": "freelancer:/projects/fastapi/mini-crm-google-sheets-with",
+      "source": "freelancer",
+      "title": "Mini CRM in Google Sheets with website lead capture and alerts",
+      "url": "https://www.freelancer.com/projects/fastapi/mini-crm-google-sheets-with",
+      "budget": "$135",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Claude (Anthropic)",
+        "Data Extraction",
+        "FastAPI",
+        "JavaScript",
+        "n8n",
+        "OCR",
+        "PDF",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 72,
+      "reason": "Petit projet d’automatisation bien spécifié, avec Apps Script ou n8n, webhook, notifications, validation, déduplication et journalisation. Le budget de 135 $ est bas mais peut rester envisageable pour un périmètre limité."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/contract-module-integration",
+      "source": "freelancer",
+      "title": "Contract Module Integration",
+      "url": "https://www.freelancer.com/projects/api-integration/contract-module-integration",
+      "budget": "$1500",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Backend Development",
+        "Contract Management",
+        "eCommerce",
+        "Full Stack Development",
+        "HTML",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 72,
+      "reason": "Intégration applicative pertinente avec gestion de contrats, workflow de signature et stockage, pour un budget raisonnable de 1 500 $. Le brief ne précise ni l’API de signature, ni les exigences de sécurité, de conformité ou l’architecture existante."
+    },
+    {
+      "id": "freelancer:/projects/backend-development/internal-helpdesk-ticketing-portal",
+      "source": "freelancer",
+      "title": "Internal IT Helpdesk Ticketing Portal",
+      "url": "https://www.freelancer.com/projects/backend-development/internal-helpdesk-ticketing-portal",
+      "budget": "$527",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "CSS",
+        "Database Management",
+        "Frontend Development",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 70,
+      "reason": "Mission de développement web claire avec backend, base de données, gestion de tickets, pièces jointes et notifications, et une stack Python/Node possible. Le budget de 527 $ est modeste mais potentiellement acceptable pour un MVP limité, malgré l’absence d’authentification employé qui soulève des questions de sécurité."
+    },
+    {
+      "id": "freelancer:/projects/audio-processing/interview-copilot-platform",
+      "source": "freelancer",
+      "title": "AI Interview Copilot Platform",
+      "url": "https://www.freelancer.com/projects/audio-processing/interview-copilot-platform",
+      "budget": "$450",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Audio Processing",
+        "FastAPI",
+        "Full Stack Development",
+        "Natural Language Processing",
+        "PostgreSQL",
+        "Python",
+        "Redis",
+        "Security Auditing",
+        "Tailwind CSS",
+        "Web Development"
+      ],
+      "score": 62,
+      "reason": "Projet fortement pertinent pour Python/TypeScript, temps réel, IA/LLM, audio streaming et RAG, avec un cahier des charges exceptionnellement détaillé. Cependant, le périmètre correspond à plusieurs mois de travail alors que le budget annoncé de 450 $ est totalement incohérent."
+    },
+    {
+      "id": "freelancer:/projects/nodejs/linux",
+      "source": "freelancer",
+      "title": "تطوير بوت اتصال غرفة Linux",
+      "url": "https://www.freelancer.com/projects/nodejs/linux",
+      "budget": "$134",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Linux",
+        "Node.js",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "Ubuntu"
+      ],
+      "score": 60,
+      "reason": "Le développement d’un bot Python/Node.js avec protocole réseau, reconnexion et logs est pertinent pour l’automatisation. Le brief reconnaît toutefois que le protocole reste à découvrir et le budget de 134 $ est faible pour une phase d’analyse potentiellement complexe."
+    },
+    {
+      "id": "freelancer:/projects/app-development/android-chatgpt-voice-overlay",
+      "source": "freelancer",
+      "title": "Android ChatGPT Voice Overlay",
+      "url": "https://www.freelancer.com/projects/app-development/android-chatgpt-voice-overlay",
+      "budget": "$485",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "App Development",
+        "Audio Processing",
+        "Audio Services",
+        "iPhone",
+        "Mobile App Development",
+        "Speech Recognition",
+        "Speech Synthesis"
+      ],
+      "score": 58,
+      "reason": "Projet techniquement intéressant mêlant Android, overlay, capture de réponses et synthèse vocale clonée. Le budget de 486 $ est très faible et la faisabilité de la capture du contenu de l’application ChatGPT ainsi que les contraintes liées au clonage vocal ne sont pas clarifiées."
+    },
+    {
+      "id": "freelancer:/projects/app-development/android-chatgpt-voice-overlay",
+      "source": "freelancer",
+      "title": "Android ChatGPT Voice Overlay",
+      "url": "https://www.freelancer.com/projects/app-development/android-chatgpt-voice-overlay",
+      "budget": "$486",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "App Development",
+        "Audio Processing",
+        "Audio Services",
+        "iPhone",
+        "Mobile App Development",
+        "Speech Recognition",
+        "Speech Synthesis"
+      ],
+      "score": 58,
+      "reason": "Projet techniquement intéressant mêlant Android, overlay, capture de réponses et synthèse vocale clonée. Le budget de 486 $ est très faible et la faisabilité de la capture du contenu de l’application ChatGPT ainsi que les contraintes liées au clonage vocal ne sont pas clarifiées."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/android-study-focus-app",
+      "source": "freelancer",
+      "title": "Android Study Focus App",
+      "url": "https://www.freelancer.com/projects/android-app-development/android-study-focus-app",
+      "budget": "$554",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "App Design",
+        "iPhone",
+        "Kotlin",
+        "Mobile App Development",
+        "Mobile Development",
+        "PHP"
+      ],
+      "score": 58,
+      "reason": "Application Android techniquement intéressante avec services persistants, contrôle d’applications, planification et mode parent, plus une composante d’analyse IA. Le brief reste flou sur le filtrage YouTube et le budget de 554 $ est limité pour l’ensemble du périmètre."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/setup-outreach-team-for-getting",
+      "source": "freelancer",
+      "title": "setup: AI Outreach Team for getting new clients",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/setup-outreach-team-for-getting",
+      "budget": "$1019",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Chatbot Development",
+        "Internet Marketing",
+        "Lead Generation",
+        "Leads",
+        "Marketing",
+        "Sales"
+      ],
+      "score": 55,
+      "reason": "La mise en place d’agents IA et d’automatisations est pertinente, mais la mission est principalement orientée prospection, marketing et génération de leads plutôt que développement logiciel pur. Le budget est correct, mais les canaux et contraintes techniques restent vagues."
+    },
+    {
+      "id": "freelancer:/projects/machine-learning-algorithms/rag-evaluation-tutorial-project",
+      "source": "freelancer",
+      "title": "RAG Evaluation Tutorial Project",
+      "url": "https://www.freelancer.com/projects/machine-learning-algorithms/rag-evaluation-tutorial-project",
+      "budget": "$11",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Machine Learning Algorithms",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "score": 55,
+      "reason": "Le sujet RAG et l’évaluation de la qualité des réponses correspondent directement aux compétences recherchées, avec un livrable clairement défini. Le budget de 11 $ est cependant manifestement dérisoire pour un projet complet, documenté et fonctionnel."
+    },
+    {
+      "id": "freelancer:/projects/php/powered-postcard-catalog-website",
+      "source": "freelancer",
+      "title": "AI-Powered Postcard Catalog Website -- 2",
+      "url": "https://www.freelancer.com/projects/php/powered-postcard-catalog-website",
+      "budget": "$429",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Content Creation",
+        "AI Model Development",
+        "Flyer Design",
+        "Graphic Design",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 48,
+      "reason": "Le projet comporte de vrais sujets de développement, notamment OCR, IA, recherche, détection de doublons et gestion de données volumineuses. Mais le périmètre est très large et le budget de 429 $ est largement insuffisant, avec une part importante de site web et de gestion de contenu."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/full-stack-web-application-development-40881356",
+      "source": "freelancer",
+      "title": "Full Stack Web Application Development",
+      "url": "https://www.freelancer.com/projects/full-stack-development/full-stack-web-application-development-40881356",
+      "budget": "$400",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Full Stack Development",
+        "Java",
+        "JavaScript",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "Python",
+        "SQL"
+      ],
+      "score": 48,
+      "reason": "La mission correspond au développement full-stack, aux API, aux bases SQL et à Python/Node.js. Elle reste cependant très générique, sans fonctionnalités ni critères d’acceptation précis, et le budget de 400 $ est faible pour une mission de conception, développement et maintenance."
+    },
+    {
+      "id": "freelancer:/projects/data-collection/trading-data-entry",
+      "source": "freelancer",
+      "title": "Trading Data Entry",
+      "url": "https://www.freelancer.com/projects/data-collection/trading-data-entry",
+      "budget": "$100",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Automation",
+        "Bot Development",
+        "Data Collection",
+        "Data Scraping",
+        "Excel",
+        "Google Sheets",
+        "Trading"
+      ],
+      "score": 48,
+      "reason": "La collecte automatisée et le scraping de données correspondent partiellement aux critères, avec une possibilité de démarrage sur un petit périmètre. Toutefois, le brief est très vague, le travail semble pouvoir devenir de la simple saisie de données et le budget de 100 $ est limité."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/fix-live-razorpay-payments",
+      "source": "freelancer",
+      "title": "Fix Live Razorpay Payments",
+      "url": "https://www.freelancer.com/projects/api-integration/fix-live-razorpay-payments",
+      "budget": "$14",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Debugging",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "Payment Gateway Integration",
+        "Payment Processing",
+        "Software Testing",
+        "Vercel",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "La correction d’une intégration de paiement Node.js et de webhooks est une mission applicative pertinente et bien ciblée. Le budget de 14 $ est néanmoins totalement irréaliste pour un diagnostic et des tests end-to-end sur des paiements réels."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/connect-two-apps-websites",
+      "source": "freelancer",
+      "title": "Connect Two Apps or Websites",
+      "url": "https://www.freelancer.com/projects/api-integration/connect-two-apps-websites",
+      "budget": "$224",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "Cloud Computing",
+        "PHP",
+        "Software Architecture",
+        "Software Development",
+        "Web Development",
+        "Web Security"
+      ],
+      "score": 40,
+      "reason": "L’intégration de deux applications peut correspondre aux critères, mais la description ne fournit aucun détail sur les systèmes, API, flux de données ou exigences fonctionnelles. Avec 224 $, la mission est trop vague pour évaluer correctement sa faisabilité."
+    },
+    {
+      "id": "freelancer:/projects/fraud-detection/digital-fraud-recovery-platform",
+      "source": "freelancer",
+      "title": "Digital Fraud Recovery Platform",
+      "url": "https://www.freelancer.com/projects/fraud-detection/digital-fraud-recovery-platform",
+      "budget": "$426",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Blockchain",
+        "Data Analysis",
+        "Data Protection",
+        "Data Recovery",
+        "Digital Forensics",
+        "Fraud Detection",
+        "Machine Learning (ML)",
+        "Software Development"
+      ],
+      "score": 25,
+      "reason": "Le sujet pourrait impliquer des API, de la détection de fraude et de l’analyse de données, mais la demande de récupération et de gel de fonds sans cadre institutionnel ou technique précis semble irréaliste et potentiellement problématique. Le budget de 426 $ renforce le manque de crédibilité."
+    },
+    {
+      "id": "freelancer:/projects/automation/bloodblade-multi-instance-bot",
+      "source": "freelancer",
+      "title": "MU Bloodblade Multi-Instance Bot",
+      "url": "https://www.freelancer.com/projects/automation/bloodblade-multi-instance-bot",
+      "budget": "$91",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Bot Development",
+        "C# Programming",
+        "C++ Programming",
+        "Game Development",
+        "Java",
+        "Mobile App Development",
+        "Software Architecture"
+      ],
+      "score": 25,
+      "reason": "Il s’agit bien d’une automatisation technique avec détection d’interface et gestion de plusieurs instances, mais le périmètre de bot de jeu est peu aligné avec les priorités professionnelles et le budget de 91 $ est très insuffisant. Le projet peut aussi dépendre de mécanismes anti-triche ou d’automatisation d’interface complexes."
+    }
+  ]
+}
