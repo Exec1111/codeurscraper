@@ -1,0 +1,433 @@
+{
+  "generated_at": "2026-12-25T11:55:03.082129+00:00",
+  "new_listings_scanned": 292,
+  "missions": [
+    {
+      "id": "freelancer:/projects/power-automate/document-processing-power-automate",
+      "source": "freelancer",
+      "title": "AI Document Processing in Power Automate",
+      "url": "https://www.freelancer.com/projects/power-automate/document-processing-power-automate",
+      "budget": "$1035",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Integration",
+        "AI Model Development",
+        "AI Quality Assurance",
+        "AI Workflow Automation",
+        "Data Management",
+        "Data Processing",
+        "Power Automate",
+        "Process Automation"
+      ],
+      "score": 88,
+      "reason": "Mission très pertinente en IA appliquée, automatisation de workflows, traitement documentaire et intégrations métier, avec un brief relativement concret et un budget cohérent. Elle repose toutefois fortement sur Power Automate/Copilot Studio plutôt que Python ou Node.js."
+    },
+    {
+      "id": "freelancer:/projects/frontend-development/build-international-classified-ads",
+      "source": "freelancer",
+      "title": "Build International Classified Ads Platform",
+      "url": "https://www.freelancer.com/projects/frontend-development/build-international-classified-ads",
+      "budget": "$3626",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Frontend Development",
+        "Graphic Design",
+        "HTML",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 88,
+      "reason": "Projet applicatif complet et bien spécifié, avec backend, paiements, messagerie, API Telegram, gestion des rôles, conformité et base extensible pour l'IA, pour un budget de 5 000 $. Il demande aussi beaucoup de frontend et de fonctionnalités produit, mais reste une mission de développement solide."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/pengembangan-aplikasi-web-rekrutmen",
+      "source": "freelancer",
+      "title": "Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics",
+      "url": "https://www.freelancer.com/projects/full-stack-development/pengembangan-aplikasi-web-rekrutmen",
+      "budget": "$1035",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Integration",
+        "API Integration",
+        "Data Analytics",
+        "Database Design",
+        "Full Stack Development",
+        "OCR",
+        "Software Architecture",
+        "Web Application",
+        "Web Security"
+      ],
+      "score": 82,
+      "reason": "Très forte adéquation avec le développement applicatif, l'IA de traitement de CV, les API, l'automatisation et les workflows métier, avec un brief exceptionnellement détaillé. Le budget annoncé de 1 035 $ paraît néanmoins très sous-évalué pour douze modules et plusieurs intégrations."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/create-commerce-site-for-custom",
+      "source": "freelancer",
+      "title": "Create an E-commerce Site for Custom and Ready-made Jewellery - 25/12/2026 02:17 EST",
+      "url": "https://www.freelancer.com/projects/api-integration/create-commerce-site-for-custom",
+      "budget": "$3213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "eCommerce",
+        "JavaScript",
+        "Payment Gateway Integration",
+        "SEO",
+        "Shopify",
+        "Shopify Development",
+        "UX / User Experience",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 82,
+      "reason": "Projet e-commerce techniquement riche avec configurateur, tarification dynamique, intégrations API, paiements et gestion bilingue, pour un budget de 3 213 $. Il comporte toutefois une part importante de design Shopify et d'e-commerce généraliste, moins centrée sur Python, Node.js ou l'automatisation."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/create-commerce-site-for-custom",
+      "source": "freelancer",
+      "title": "Create an E-commerce Site for Custom and Ready-made Jewellery - 25/12/2026 02:17 EST",
+      "url": "https://www.freelancer.com/projects/api-integration/create-commerce-site-for-custom",
+      "budget": "$3213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "eCommerce",
+        "JavaScript",
+        "Payment Gateway Integration",
+        "SEO",
+        "Shopify",
+        "Shopify Development",
+        "UX / User Experience",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 82,
+      "reason": "Projet e-commerce techniquement riche avec configurateur, tarification dynamique, intégrations API, paiements et gestion bilingue, pour un budget de 3 213 $. Il comporte toutefois une part importante de design Shopify et d'e-commerce généraliste, moins centrée sur Python, Node.js ou l'automatisation."
+    },
+    {
+      "id": "freelancer:/projects/angular-js/fix-react-node-website-bugs",
+      "source": "freelancer",
+      "title": "Fix React Node.js Website Bugs",
+      "url": "https://www.freelancer.com/projects/angular-js/fix-react-node-website-bugs",
+      "budget": "$367",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "Backend Development",
+        "Debugging",
+        "Express JS",
+        "Frontend Development",
+        "JavaScript",
+        "Node.js",
+        "Web Development"
+      ],
+      "score": 80,
+      "reason": "Mission de développement concrète en React et Node.js, avec diagnostic et correction d'un code existant, donc bien alignée avec les critères. Le budget de 367 $ est acceptable si le volume de bugs reste limité, mais le périmètre n'est pas quantifié."
+    },
+    {
+      "id": "freelancer:/projects/reverse-engineering/python-tcp-decryption-export-tool",
+      "source": "freelancer",
+      "title": "Python TCP Decryption and Export Tool",
+      "url": "https://www.freelancer.com/projects/reverse-engineering/python-tcp-decryption-export-tool",
+      "budget": "$545",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Reverse Engineering",
+        "Software Development"
+      ],
+      "score": 78,
+      "reason": "Projet technique clairement défini en Python, avec reverse engineering, traitement de fichiers et export de données, correspondant bien au profil recherché. Le budget de 545 $ est toutefois assez faible au regard de la complexité et du risque technique."
+    },
+    {
+      "id": "freelancer:/projects/app-development/project-40883094",
+      "source": "freelancer",
+      "title": "مشغل موسيقى بسيط لويندوز 10",
+      "url": "https://www.freelancer.com/projects/app-development/project-40883094",
+      "budget": "$909",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "App Development",
+        "Audio Processing",
+        "C# Programming",
+        "Desktop Application",
+        "Software Development",
+        "Software Engineering",
+        "UI / User Interface",
+        "Visual Studio"
+      ],
+      "score": 76,
+      "reason": "Petit projet de développement logiciel clairement décrit, avec application Windows, lecture audio et livraison du code source. Le budget de 909 $ est plutôt cohérent, même si la mission est éloignée des priorités Python, Node.js, IA ou automatisation."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/secure-login-with-google-recaptcha",
+      "source": "freelancer",
+      "title": "Secure Login with Google reCAPTCHA",
+      "url": "https://www.freelancer.com/projects/api-integration/secure-login-with-google-recaptcha",
+      "budget": "$187",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Backend Development",
+        "Frontend Development",
+        "JavaScript",
+        "PHP",
+        "Web Development",
+        "Web Security",
+        "WordPress"
+      ],
+      "score": 72,
+      "reason": "Tâche technique claire mêlant frontend, backend, validation serveur et intégration d'API, avec un périmètre probablement limité. Elle est moins intéressante que du développement applicatif plus substantiel, mais le budget de 187 $ reste acceptable."
+    },
+    {
+      "id": "freelancer:/projects/web-development/update-reservation-system-for-php",
+      "source": "freelancer",
+      "title": "Update Reservation System for PHP 8.4",
+      "url": "https://www.freelancer.com/projects/web-development/update-reservation-system-for-php",
+      "budget": "$117",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Database Management",
+        "HTML",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Software Development",
+        "Web Application",
+        "Web Development",
+        "Web Security"
+      ],
+      "score": 70,
+      "reason": "Mission de développement PHP concrète et circonscrite, avec accès au code, objectif de compatibilité et tests clairement définis. Le budget de 117 $ est bas mais peut rester cohérent pour une mise à niveau limitée."
+    },
+    {
+      "id": "freelancer:/projects/web-development/php",
+      "source": "freelancer",
+      "title": "تطوير نماذج طلب لموقعي PHP",
+      "url": "https://www.freelancer.com/projects/web-development/php",
+      "budget": "$113",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Management",
+        "Email Handling",
+        "Frontend Development",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 70,
+      "reason": "Mission simple mais clairement définie de développement PHP/MySQL, avec formulaires, envoi d'e-mails et persistance dans une administration existante. Le budget de 113 $ est bas mais peut être cohérent pour une intervention limitée sur deux sites."
+    },
+    {
+      "id": "freelancer:/projects/ai-app-development/windows-document-drafting-app",
+      "source": "freelancer",
+      "title": "AI Windows Document Drafting App",
+      "url": "https://www.freelancer.com/projects/ai-app-development/windows-document-drafting-app",
+      "budget": "$226",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "AI App Development",
+        "AI Automation",
+        "AI Content Creation",
+        "AI Model Development",
+        "C# Programming",
+        "Microsoft Access",
+        "Word"
+      ],
+      "score": 65,
+      "reason": "La mission correspond bien à l'IA documentaire, à l'extraction d'informations et à l'automatisation Word. Cependant, le budget de 226 $ est manifestement disproportionné pour une application Windows intégrée avec génération de documents."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/build-complete-system-that-runs",
+      "source": "freelancer",
+      "title": "Build a complete AI system that runs my web design sales process",
+      "url": "https://www.freelancer.com/projects/ai-agents/build-complete-system-that-runs",
+      "budget": "$191",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI App Development",
+        "AI Automation",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "API Development",
+        "Backend Development",
+        "HTML",
+        "Software Architecture",
+        "Website Design"
+      ],
+      "score": 62,
+      "reason": "Mission très pertinente sur le plan technique, avec agents IA, scraping ou collecte de leads, automatisation, API et génération de sites. Le périmètre est extrêmement large et le budget de 191 $ irréaliste, ce qui réduit fortement son intérêt malgré un brief structuré."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot-development/website-customer-support-assistant",
+      "source": "freelancer",
+      "title": "Website AI Customer Support Assistant",
+      "url": "https://www.freelancer.com/projects/ai-chatbot-development/website-customer-support-assistant",
+      "budget": "$140",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot Development",
+        "AI Development",
+        "Graphic Design",
+        "HTML",
+        "Large Language Models (LLMs)",
+        "LLM Prompt Engineering",
+        "Python",
+        "User Experience Research",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 58,
+      "reason": "Le sujet est pertinent pour l'IA, les LLM et Python, mais la description reste vague sur les sources de données, l'authentification et les intégrations. Le budget de 140 $ est trop bas pour un assistant client fiable traitant potentiellement des requêtes liées aux comptes et commandes."
+    },
+    {
+      "id": "freelancer:/projects/data-analysis/recreate-indian-momentum-stock-screener",
+      "source": "freelancer",
+      "title": "Recreate Indian Momentum Stock Screener",
+      "url": "https://www.freelancer.com/projects/data-analysis/recreate-indian-momentum-stock-screener",
+      "budget": "$123",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Analysis",
+        "Equity Research",
+        "Excel",
+        "Python",
+        "TradingView"
+      ],
+      "score": 55,
+      "reason": "Le projet implique Python, analyse de données et reproduction d'une logique de screener, mais le budget de 123 $ est très insuffisant et le périmètre exact dépend d'un fichier existant. Pertinence technique correcte mais intérêt économique limité."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/build-local-android-camera-controller",
+      "source": "freelancer",
+      "title": "Build Local Android Camera Controller in webpage",
+      "url": "https://www.freelancer.com/projects/android-app-development/build-local-android-camera-controller",
+      "budget": "$29",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "C# Programming",
+        "HTML",
+        "JavaScript",
+        "Mobile App Development",
+        "Mobile Development",
+        "PHP",
+        "Web Application",
+        "Web Development"
+      ],
+      "score": 55,
+      "reason": "Le besoin est technique et implique une intégration Android/web en réseau local, mais le budget de 29 $ est totalement irréaliste pour développer et tester une solution fiable. Le périmètre est raisonnablement décrit, sans que cela compense le sous-budget."
+    },
+    {
+      "id": "freelancer:/projects/web-development/global-recruitment-platform-development",
+      "source": "freelancer",
+      "title": "Global Recruitment Platform Development",
+      "url": "https://www.freelancer.com/projects/web-development/global-recruitment-platform-development",
+      "budget": "$103115",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "User Experience Research",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Il s'agit bien d'un projet logiciel avec recherche de profils, base de données et API, et le budget est élevé. Mais le brief est très vague malgré une ambition démesurée de 91 millions de professionnels, sans détails d'architecture, de données ou de conformité."
+    },
+    {
+      "id": "freelancer:/projects/web-development/global-recruitment-platform-development",
+      "source": "freelancer",
+      "title": "Global Recruitment Platform Development",
+      "url": "https://www.freelancer.com/projects/web-development/global-recruitment-platform-development",
+      "budget": "$103115",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "User Experience Research",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Il s'agit bien d'un projet logiciel avec recherche de profils, base de données et API, et le budget est élevé. Mais le brief est très vague malgré une ambition démesurée de 91 millions de professionnels, sans détails d'architecture, de données ou de conformité."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-browser-based-music-studio",
+      "source": "freelancer",
+      "title": "Build Browser-Based Music Studio MVP",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-browser-based-music-studio",
+      "budget": "$329",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Audio Editing",
+        "Audio Production",
+        "Full Stack Development",
+        "Music Production",
+        "Project Management",
+        "Software Development",
+        "Web Application",
+        "Web Development"
+      ],
+      "score": 48,
+      "reason": "Le projet est bien orienté développement logiciel et comporte des fonctionnalités complexes, notamment audio, stockage, paiements et IA. Toutefois, le périmètre est celui d'une plateforme comparable à BandLab pour moins de 500 $, ce qui le rend irréaliste et peu attractif."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/build-oneask-solutions-platform",
+      "source": "freelancer",
+      "title": "Build ONEASK AI Solutions Platform",
+      "url": "https://www.freelancer.com/projects/android-app-development/build-oneask-solutions-platform",
+      "budget": "$275",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Development",
+        "Android",
+        "Android App Development",
+        "HTML",
+        "PHP",
+        "UI / User Interface",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 45,
+      "reason": "Le projet mentionne une intégration IA, une marketplace, des paiements, du messaging et des applications web et Android, donc il est techniquement pertinent en théorie. La vision est cependant extrêmement large, peu spécifiée et associée à un budget de 275 $, clairement irréaliste."
+    }
+  ]
+}
