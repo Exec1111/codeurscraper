@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-12-26T11:24:49.711877+00:00",
+  "new_listings_scanned": 305,
+  "missions": [
+    {
+      "id": "freelancer:/projects/data-collection/download-all-website-pdfs",
+      "source": "freelancer",
+      "title": "Download All Website PDFs",
+      "url": "https://www.freelancer.com/projects/data-collection/download-all-website-pdfs",
+      "budget": "$357",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Annotation",
+        "Data Collection",
+        "Data Entry",
+        "Data Extraction",
+        "Data Processing",
+        "Web Crawling",
+        "Web Development",
+        "Web Scraping"
+      ],
+      "score": 66,
+      "reason": "Mission claire et directement alignée avec le scraping, la collecte de données et l’automatisation de téléchargement. Le budget de 357 $ est acceptable si le volume du site reste raisonnable, même si la réalisation est davantage une prestation de collecte qu’un produit logiciel."
+    },
+    {
+      "id": "freelancer:/projects/fastapi/python-developer-40883561",
+      "source": "freelancer",
+      "title": "Python Developer",
+      "url": "https://www.freelancer.com/projects/fastapi/python-developer-40883561",
+      "budget": "$69",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Backend Development",
+        "FastAPI",
+        "Java",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 58,
+      "reason": "Très bonne adéquation technique avec Python, FastAPI, automatisation, intégrations et backend existant. La mission est claire, mais le budget de 68 $ est très faible pour un périmètre potentiellement variable."
+    },
+    {
+      "id": "freelancer:/projects/fastapi/python-developer-40883561",
+      "source": "freelancer",
+      "title": "Python Developer",
+      "url": "https://www.freelancer.com/projects/fastapi/python-developer-40883561",
+      "budget": "$68",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Automation",
+        "Backend Development",
+        "FastAPI",
+        "Java",
+        "PHP",
+        "Python",
+        "Software Architecture"
+      ],
+      "score": 58,
+      "reason": "Très bonne adéquation technique avec Python, FastAPI, automatisation, intégrations et backend existant. La mission est claire, mais le budget de 68 $ est très faible pour un périmètre potentiellement variable."
+    },
+    {
+      "id": "freelancer:/projects/ai-content-creation/document-reporting-center",
+      "source": "freelancer",
+      "title": "AI Document Reporting Center",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/document-reporting-center",
+      "budget": "$215",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Adobe InDesign",
+        "AI Content Creation",
+        "AI Integration",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "Graphic Design",
+        "Illustrator",
+        "PDF"
+      ],
+      "score": 55,
+      "reason": "Projet intéressant d’intégration IA autour du traitement de PDF/Word et de la génération de rapports, avec un brief relativement compréhensible. Le budget de 215 $ est très faible pour développer une solution complète."
+    },
+    {
+      "id": "freelancer:/projects/ai-development/aws-traffic-intelligence-pilot",
+      "source": "freelancer",
+      "title": "AWS AI Traffic Intelligence Pilot",
+      "url": "https://www.freelancer.com/projects/ai-development/aws-traffic-intelligence-pilot",
+      "budget": "$3344",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Development",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "Cloud Computing",
+        "Data Integration",
+        "Data Management",
+        "Database Design",
+        "DevOps"
+      ],
+      "score": 54,
+      "reason": "Projet techniquement très pertinent en IA, intégration de données et développement applicatif, avec un budget supérieur à 1000 $. Cependant, le périmètre couvre aussi fortement AWS, DevOps, sécurité et exploitation, et paraît irréaliste en quatre semaines."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/fix-enhance-reviqx-saas",
+      "source": "freelancer",
+      "title": "Fix and Enhance ReviqX AI saas",
+      "url": "https://www.freelancer.com/projects/api-integration/fix-enhance-reviqx-saas",
+      "budget": "$60",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Backend Development",
+        "CSS",
+        "Database Management",
+        "Frontend Development",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "SaaS",
+        "Website Design"
+      ],
+      "score": 53,
+      "reason": "Mission pertinente en backend, PHP/MySQL, SaaS, intégrations API et correction de bugs sur un produit existant. Le brief est assez concret, mais le budget initial de 60 $ est très faible malgré la possibilité d’une collaboration à long terme."
+    },
+    {
+      "id": "freelancer:/projects/debugging/fix-python-desktop-script",
+      "source": "freelancer",
+      "title": "Fix Python Desktop Script",
+      "url": "https://www.freelancer.com/projects/debugging/fix-python-desktop-script",
+      "budget": "$333",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Debugging",
+        "Desktop Application",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 52,
+      "reason": "Mission de développement Python concrète et bien délimitée, correspondant au profil recherché. Le budget de 333 $ reste modeste, mais peut être cohérent si le bug est réellement ponctuel."
+    },
+    {
+      "id": "freelancer:/projects/mobile-app-development/usb-klondike-solitaire-screen-solver",
+      "source": "freelancer",
+      "title": "USB Klondike Solitaire Screen Solver",
+      "url": "https://www.freelancer.com/projects/mobile-app-development/usb-klondike-solitaire-screen-solver",
+      "budget": "$213",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithm",
+        "Computer Vision",
+        "Desktop Application",
+        "Game Development",
+        "Image Processing",
+        "Machine Learning (ML)",
+        "Mobile App Development",
+        "Software Development"
+      ],
+      "score": 50,
+      "reason": "Projet technique intéressant combinant vision par ordinateur, analyse d’image, algorithmes et application desktop, avec un objectif concret. Le budget de 213 $ est faible pour une solution fiable en temps réel et le domaine jeu est moins prioritaire."
+    },
+    {
+      "id": "freelancer:/projects/html/agents-for-appointment-scheduling",
+      "source": "freelancer",
+      "title": "AI Agents for Appointment Scheduling, WhatsApp, and Referral Automation",
+      "url": "https://www.freelancer.com/projects/html/agents-for-appointment-scheduling",
+      "budget": "$499",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Website Design"
+      ],
+      "score": 48,
+      "reason": "Le sujet est pertinent grâce aux agents IA, aux intégrations API et à l’automatisation WhatsApp. Toutefois, le périmètre sur trois mois est important et le budget de 499 $ est manifestement insuffisant."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-powered-business-saas",
+      "source": "freelancer",
+      "title": "Build AI-Powered Business SaaS",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-powered-business-saas",
+      "budget": "$504",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Full Stack Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "SaaS Development",
+        "Website Design"
+      ],
+      "score": 48,
+      "reason": "Très forte pertinence fonctionnelle pour du backend, SaaS, APIs et IA, avec un cahier des charges détaillé. Néanmoins, le périmètre est celui d’un produit majeur et le budget de 504 $ est manifestement irréaliste."
+    },
+    {
+      "id": "freelancer:/projects/android/mobile-bank-transfer-payments-est",
+      "source": "freelancer",
+      "title": "Mobile Bank Transfer Payments - 25/12/2026 10:55 EST",
+      "url": "https://www.freelancer.com/projects/android/mobile-bank-transfer-payments-est",
+      "budget": "$209",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "iPhone",
+        "Mobile Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "Security"
+      ],
+      "score": 43,
+      "reason": "Mission de développement et d’intégration API clairement définie dans une application mobile, avec un enjeu technique réel autour des statuts de paiement. Elle ne cible toutefois ni Python, ni Node.js, ni IA, et le budget de 209 $ reste faible."
+    },
+    {
+      "id": "freelancer:/projects/app-development/build-business-app-generator",
+      "source": "freelancer",
+      "title": "Build Business App Generator",
+      "url": "https://www.freelancer.com/projects/app-development/build-business-app-generator",
+      "budget": "$155",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "App Development",
+        "Backend Development",
+        "Database Management",
+        "Frontend Development",
+        "Software Development",
+        "User Experience Research",
+        "User Interface / IA",
+        "Web Development",
+        "Workflow Automation"
+      ],
+      "score": 42,
+      "reason": "Il s’agit bien de développement logiciel avec génération d’applications, backend, base de données et automatisation. Le périmètre est toutefois très large et le budget de 155 $ est totalement disproportionné."
+    },
+    {
+      "id": "freelancer:/projects/php/voice-agent-for-customer-support-40883371",
+      "source": "freelancer",
+      "title": "AI Voice Agent for Customer Support -- 3",
+      "url": "https://www.freelancer.com/projects/php/voice-agent-for-customer-support-40883371",
+      "budget": "$422",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "HTML",
+        "PHP",
+        "Software Architecture",
+        "Website Design"
+      ],
+      "score": 42,
+      "reason": "Le projet touche aux agents IA, aux intégrations et à l’automatisation de support, mais le brief reste assez générique. Le budget de 422 $ est trop bas pour un agent vocal multilingue intégré aux systèmes existants."
+    },
+    {
+      "id": "freelancer:/projects/android/mobile-bank-transfer-payments",
+      "source": "freelancer",
+      "title": "Mobile Bank Transfer Payments",
+      "url": "https://www.freelancer.com/projects/android/mobile-bank-transfer-payments",
+      "budget": "$187",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Integration",
+        "iPhone",
+        "Mobile Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "Security"
+      ],
+      "score": 42,
+      "reason": "Le besoin est compréhensible et relève bien du développement applicatif et de l’intégration de paiement. L’adéquation avec les spécialités prioritaires est limitée et le budget de 187 $ est peu cohérent avec une intégration sécurisée."
+    },
+    {
+      "id": "freelancer:/projects/arduino/pcb-firmware-development",
+      "source": "freelancer",
+      "title": "PCB Firmware Development",
+      "url": "https://www.freelancer.com/projects/arduino/pcb-firmware-development",
+      "budget": "$197",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Arduino",
+        "C Programming",
+        "C++ Programming",
+        "Electronics",
+        "Embedded Systems",
+        "Firmware Development",
+        "Microcontroller",
+        "PCB Layout"
+      ],
+      "score": 39,
+      "reason": "Il s’agit bien de développement logiciel embarqué, mais le domaine firmware/microcontrôleurs est éloigné des priorités backend, API, IA et automatisation. Le brief manque aussi de détails techniques et le budget de 197 $ est limité."
+    },
+    {
+      "id": "freelancer:/projects/automation/configure-jarvis-for-macos-automation",
+      "source": "freelancer",
+      "title": "Configure Jarvis for macOS Automation",
+      "url": "https://www.freelancer.com/projects/automation/configure-jarvis-for-macos-automation",
+      "budget": "$190",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "App Development",
+        "Applescript",
+        "Automation",
+        "Scripting",
+        "Software Development",
+        "System Administration",
+        "Technical Documentation",
+        "Workflow Automation"
+      ],
+      "score": 38,
+      "reason": "L’automatisation et le scripting sont pertinents, avec un besoin relativement explicite. Toutefois, la mission consiste surtout à configurer un outil sur macOS et touche à l’administration système, pour un budget limité à 190 $."
+    },
+    {
+      "id": "freelancer:/projects/automation/build-whatsapp-automation",
+      "source": "freelancer",
+      "title": "Build WhatsApp Automation",
+      "url": "https://www.freelancer.com/projects/automation/build-whatsapp-automation",
+      "budget": "$21",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Workflow Automation",
+        "API",
+        "API Development",
+        "Automation",
+        "Chatbot",
+        "Chatbot Development",
+        "Chatbot Integration"
+      ],
+      "score": 35,
+      "reason": "Le thème de l’automatisation WhatsApp correspond aux critères, mais le brief est très peu détaillé et le budget de 21 $ est rédhibitoire. Le risque d’un besoin sous-estimé est élevé."
+    },
+    {
+      "id": "freelancer:/projects/nextjs/complete-medibookhome-platform-apps",
+      "source": "freelancer",
+      "title": "Complete MediBookHome Platform and Apps",
+      "url": "https://www.freelancer.com/projects/nextjs/complete-medibookhome-platform-apps",
+      "budget": "$127",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Testing",
+        "Dart",
+        "Flutter",
+        "iOS Development",
+        "Mobile App Development",
+        "Next.js",
+        "Payment Gateway Integration",
+        "Supabase",
+        "Vercel",
+        "Web Development"
+      ],
+      "score": 34,
+      "reason": "Le projet implique beaucoup de développement applicatif réel, d’API et de Flutter, mais le périmètre est extrêmement vaste et inclut audit, corrections, deux applications natives, déploiement et publication. Le budget de 127 $ est totalement incompatible avec la charge annoncée."
+    },
+    {
+      "id": "freelancer:/projects/mobile-app-development/medical-tourism-platform-development",
+      "source": "freelancer",
+      "title": "AI Medical Tourism Platform Development",
+      "url": "https://www.freelancer.com/projects/mobile-app-development/medical-tourism-platform-development",
+      "budget": "$473",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Integration",
+        "Graphic Design",
+        "HTML",
+        "Mobile App Development",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 31,
+      "reason": "Le projet comporte des composants IA, des intégrations et un backend applicatif substantiel, avec un brief détaillé. Mais il demande simultanément quatre interfaces, de nombreux rôles, des fonctions médicales et financières, du support et du marketing pour seulement 473 $, ce qui le rend irréaliste."
+    },
+    {
+      "id": "freelancer:/projects/nodejs/react-node-website-customization",
+      "source": "freelancer",
+      "title": "React/Node.js Website UI Customization",
+      "url": "https://www.freelancer.com/projects/nodejs/react-node-website-customization",
+      "budget": "$22",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "Bootstrap",
+        "HTML5",
+        "JavaScript",
+        "Node.js"
+      ],
+      "score": 29,
+      "reason": "React et Node.js correspondent partiellement aux technologies recherchées, mais la mission est principalement une personnalisation d’interface et de l’UI/UX. Le budget de 22 $ est en outre beaucoup trop faible."
+    }
+  ]
+}
