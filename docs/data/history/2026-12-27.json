@@ -1,0 +1,425 @@
+{
+  "generated_at": "2026-12-27T11:33:02.771436+00:00",
+  "new_listings_scanned": 317,
+  "missions": [
+    {
+      "id": "freelancer:/projects/website-design/project-40885216",
+      "source": "freelancer",
+      "title": "تطوير منصة عربية لخدمات الذكاء الاصطناعي",
+      "url": "https://www.freelancer.com/projects/website-design/project-40885216",
+      "budget": "$6815",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Frontend Development",
+        "Social Media Management",
+        "Social Media Marketing",
+        "Web Security",
+        "Website Design",
+        "Website Testing"
+      ],
+      "score": 88,
+      "reason": "Mission très pertinente : plateforme web d’IA avec intégrations d’APIs, backend, gestion des coûts, abonnements et paiements, avec un brief exceptionnellement détaillé. Le budget est conséquent mais légèrement inférieur à l’ampleur réelle du périmètre, et le projet semble plutôt destiné à une équipe qu’à un freelance seul."
+    },
+    {
+      "id": "freelancer:/projects/payment-processing/laravel-creator-content-platform",
+      "source": "freelancer",
+      "title": "Laravel Creator Content Platform",
+      "url": "https://www.freelancer.com/projects/payment-processing/laravel-creator-content-platform",
+      "budget": "$1865",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Content Management System (CMS)",
+        "Database Management",
+        "HTML",
+        "Laravel",
+        "Payment Gateway Integration",
+        "Payment Processing",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 80,
+      "reason": "Bon projet backend/web avec Laravel, gestion des rôles, paiements, commissions, comptes créateurs et intégration CCBill, dans un brief assez précis. Le budget de 1 865 $ reste bas pour une plateforme complète mais demeure plus crédible que la plupart des offres comparables."
+    },
+    {
+      "id": "freelancer:/projects/data-augmentation/plant-disease-detection-streamlit-app",
+      "source": "freelancer",
+      "title": "Plant Disease Detection Streamlit App",
+      "url": "https://www.freelancer.com/projects/data-augmentation/plant-disease-detection-streamlit-app",
+      "budget": "$190",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Augmentation",
+        "Image Processing",
+        "Machine Learning (ML)",
+        "PHP",
+        "Python",
+        "Pytorch",
+        "Software Architecture",
+        "Streamlit"
+      ],
+      "score": 78,
+      "reason": "Très bon alignement avec Python, PyTorch, machine learning et développement d’une application Streamlit clairement spécifiée. Le budget de 190 $ est toutefois extrêmement faible pour l’entraînement, l’intégration et la documentation demandés."
+    },
+    {
+      "id": "freelancer:/projects/power-automate/automate-contract-data-extraction",
+      "source": "freelancer",
+      "title": "Automate Contract Data Extraction",
+      "url": "https://www.freelancer.com/projects/power-automate/automate-contract-data-extraction",
+      "budget": "$995",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Entry",
+        "Data Extraction",
+        "Data Management",
+        "Excel",
+        "Power Automate",
+        "Visual Basic",
+        "Visual Basic for Apps",
+        "Workflow Automation"
+      ],
+      "score": 76,
+      "reason": "Bonne mission d’automatisation avec traitement documentaire par IA, extraction de données, stockage structuré et gestion des erreurs. Le périmètre est clair et le budget de 995 $ est relativement cohérent, même si Power Automate est moins proche de Python ou Node.js."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-children-phonics-learning-pwa",
+      "source": "freelancer",
+      "title": "Build a Children’s Phonics Learning PWA",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-children-phonics-learning-pwa",
+      "budget": "$987",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Development",
+        "Full Stack Development",
+        "Mobile App Development"
+      ],
+      "score": 72,
+      "reason": "Projet full-stack clairement décrit avec PWA, API, authentification, tableaux de bord, gestion de contenus audio/vidéo et architecture extensible. Le budget affiché de 987 $ est faible pour l’ensemble du périmètre, qui inclut potentiellement design, QA et déploiement."
+    },
+    {
+      "id": "freelancer:/projects/rest-api/automated-indian-trading-bot-development",
+      "source": "freelancer",
+      "title": "Automated Indian Trading Bot Development",
+      "url": "https://www.freelancer.com/projects/rest-api/automated-indian-trading-bot-development",
+      "budget": "$141",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "Algorithmic Trading",
+        "Data Processing",
+        "Financial APIs",
+        "Java",
+        "PHP",
+        "Python",
+        "REST API",
+        "Software Architecture",
+        "Trading Bot Development"
+      ],
+      "score": 64,
+      "reason": "Très bon alignement avec Python, REST/WebSocket, automatisation, traitement de données et intégration d’API financières. Le budget de 141 $ est totalement disproportionné pour un bot de trading live intégrant analyse et exécution d’ordres, ce qui réduit fortement l’intérêt."
+    },
+    {
+      "id": "freelancer:/projects/database-management/accurate-product-data-website-est",
+      "source": "freelancer",
+      "title": "Accurate Product Data Website - 26/12/2026 22:54 EST",
+      "url": "https://www.freelancer.com/projects/database-management/accurate-product-data-website-est",
+      "budget": "$367",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Database Management",
+        "HTML",
+        "Inventory Management",
+        "JavaScript",
+        "MySQL",
+        "Node.js",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 62,
+      "reason": "Le besoin est clair et constitue un développement applicatif simple avec authentification, gestion de produits, stock, recherche et export CSV. Le budget de 367 $ est faible mais peut convenir à un MVP très limité, avec un stack au choix incluant Node.js."
+    },
+    {
+      "id": "freelancer:/projects/mongodb/placepro-project",
+      "source": "freelancer",
+      "title": "PlacePro project",
+      "url": "https://www.freelancer.com/projects/mongodb/placepro-project",
+      "budget": "$203",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "Backend Development",
+        "Frontend Development",
+        "HTML",
+        "MongoDB",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "Web Development"
+      ],
+      "score": 62,
+      "reason": "Bonne correspondance avec React, Node.js, MongoDB, correction de bugs et amélioration d’une application existante, avec des priorités identifiées. Le budget de 203 $ est bas et le délai de deux semaines peut être contraignant selon l’état réel du code."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/laravel-filament-franchise-reporting",
+      "source": "freelancer",
+      "title": "Laravel Filament Franchise Reporting Portal",
+      "url": "https://www.freelancer.com/projects/api-developmet/laravel-filament-franchise-reporting",
+      "budget": "$216",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Management",
+        "Frontend Development",
+        "Laravel",
+        "MySQL",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 61,
+      "reason": "Mission applicative claire en Laravel avec formulaires, gestion de fichiers et workflow sécurisé pour des rapports de franchise. Le périmètre semble limité mais le budget de 216 $ reste faible pour une implémentation propre et sécurisée."
+    },
+    {
+      "id": "freelancer:/projects/automation/marketplace-order-automation-system",
+      "source": "freelancer",
+      "title": "Marketplace Order Automation System",
+      "url": "https://www.freelancer.com/projects/automation/marketplace-order-automation-system",
+      "budget": "$218",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "C# Programming",
+        "JavaScript",
+        "Marketplace Development",
+        "PHP",
+        "Software Architecture",
+        "Software Development"
+      ],
+      "score": 60,
+      "reason": "Mission pertinente en automatisation et intégration de marketplaces, avec un objectif métier compréhensible. Le brief reste trop peu détaillé sur les APIs, le flux de données et les cas d’erreur, tandis que le budget de 218 $ est limité."
+    },
+    {
+      "id": "freelancer:/projects/automation/lab-water-purification-controller",
+      "source": "freelancer",
+      "title": "Lab Water Purification Controller",
+      "url": "https://www.freelancer.com/projects/automation/lab-water-purification-controller",
+      "budget": "$404",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Electrical Engineering",
+        "Electronics",
+        "Embedded Systems",
+        "Engineering",
+        "Mechanical Engineering",
+        "PLC",
+        "Sensor Integration"
+      ],
+      "score": 57,
+      "reason": "Le projet implique du logiciel embarqué, l’intégration de capteurs, des alertes et une logique de contrôle relativement concrète. Il reste toutefois incomplet sur le matériel, le protocole, l’interface et les livrables, avec un budget de 404 $ limité."
+    },
+    {
+      "id": "freelancer:/projects/react-native/react-native-fintech-app-development",
+      "source": "freelancer",
+      "title": "React Native FinTech App Development",
+      "url": "https://www.freelancer.com/projects/react-native/react-native-fintech-app-development",
+      "budget": "$538",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "HTML5",
+        "JavaScript",
+        "Mobile App Development",
+        "React Native",
+        "REST API",
+        "Typescript",
+        "User Interface / IA"
+      ],
+      "score": 55,
+      "reason": "Mission techniquement riche et pertinente en TypeScript, intégrations API, sécurité et fonctionnalités fintech. Cependant, le périmètre couvre quasiment une application financière complète avec publication iOS/Android pour seulement 538 $, ce qui est très irréaliste."
+    },
+    {
+      "id": "freelancer:/projects/firmware/firmware-software-developer-read-write",
+      "source": "freelancer",
+      "title": "Firmware software developer read and write on PCB",
+      "url": "https://www.freelancer.com/projects/firmware/firmware-software-developer-read-write",
+      "budget": "$215",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Arduino",
+        "C Programming",
+        "Electronics",
+        "Embedded Systems",
+        "Firmware",
+        "Hardware Prototyping",
+        "Microcontroller",
+        "Microcontroller Programming (STM32 / ESP32)"
+      ],
+      "score": 54,
+      "reason": "Mission de développement firmware clairement orientée lecture série, extraction et sauvegarde fiable d’un firmware, avec des contraintes techniques concrètes. Le budget de 215 $ est bas et la compatibilité avec le matériel, les protections et les interfaces de programmation reste à clarifier."
+    },
+    {
+      "id": "freelancer:/projects/dot-net/cctv-facial-attendance-integration",
+      "source": "freelancer",
+      "title": "CCTV Facial Attendance Integration",
+      "url": "https://www.freelancer.com/projects/dot-net/cctv-facial-attendance-integration",
+      "budget": "$224",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "C# Programming",
+        "CCTV",
+        "Computer Vision",
+        "Data Processing",
+        "Facial Recognition",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 53,
+      "reason": "La vision par ordinateur, la reconnaissance faciale et l’intégration à un système RH correspondent au développement logiciel recherché. Le brief manque cependant de détails techniques et le budget de 224 $ est trop faible pour une solution fiable sur flux CCTV."
+    },
+    {
+      "id": "freelancer:/projects/embedded-systems/port-mhz-code-esp",
+      "source": "freelancer",
+      "title": "Port 433 MHz Code to ESP32-C5",
+      "url": "https://www.freelancer.com/projects/embedded-systems/port-mhz-code-esp",
+      "budget": "$26",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Arduino",
+        "C Programming",
+        "Debugging",
+        "Embedded Systems",
+        "Firmware Development",
+        "Programming",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 45,
+      "reason": "Il s’agit bien de développement et de portage de firmware C/ESP32, avec un périmètre apparemment ciblé. Le budget de 26 $ est toutefois extrêmement faible et la compatibilité réelle entre les modules n’est pas suffisamment décrite."
+    },
+    {
+      "id": "freelancer:/projects/laravel/laravel-filament-franchise-reporting",
+      "source": "freelancer",
+      "title": "Laravel Filament Franchise Reporting Portal",
+      "url": "https://www.freelancer.com/projects/laravel/laravel-filament-franchise-reporting",
+      "budget": "$157",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Development",
+        "cPanel",
+        "HTML",
+        "Laravel",
+        "MySQL",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 43,
+      "reason": "Le projet est bien structuré et pertinent en Laravel, base de données, reporting et gestion des rôles. Toutefois, le budget de 157 $ est manifestement incompatible avec la phase de reporting financier demandée, même en utilisant Filament et des outils d’IA."
+    },
+    {
+      "id": "freelancer:/projects/graphic-design/full-stack-machine-learning-multimedia",
+      "source": "freelancer",
+      "title": "Full Stack, UI/UX, Machine Learning and Multimedia Developer for Technology Platform",
+      "url": "https://www.freelancer.com/projects/graphic-design/full-stack-machine-learning-multimedia",
+      "budget": "$1482",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Full Stack Development",
+        "Graphic Design",
+        "Machine Learning (ML)",
+        "Mobile App Development",
+        "Software Architecture",
+        "User Interface / IA",
+        "UX / User Experience"
+      ],
+      "score": 42,
+      "reason": "Le développement full-stack et l’intégration ML sont pertinents, mais le brief reste très vague et mélange UI/UX, multimédia et développement sur plusieurs mois. Le budget de 1 482 $ est incohérent avec ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/mern/mern-admin-dashboard-authentication",
+      "source": "freelancer",
+      "title": "MERN Admin Dashboard and Authentication",
+      "url": "https://www.freelancer.com/projects/mern/mern-admin-dashboard-authentication",
+      "budget": "$61",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "Backend Development",
+        "Express JS",
+        "Frontend Development",
+        "JavaScript",
+        "MERN",
+        "MongoDB",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "React.js"
+      ],
+      "score": 40,
+      "reason": "Le stack MERN, l’authentification et le dashboard correspondent au développement backend/frontend recherché. Cependant, la description est réduite à un titre et le budget de 61 $ est très insuffisant pour évaluer ou réaliser une application complète."
+    },
+    {
+      "id": "freelancer:/projects/automation/plc-based-liquid-asphalt-bitumen",
+      "source": "freelancer",
+      "title": "PLC Based Liquid Asphalt (Bitumen) Tank & Valve Control Software",
+      "url": "https://www.freelancer.com/projects/automation/plc-based-liquid-asphalt-bitumen",
+      "budget": "$10000",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automation",
+        "Control Engineering",
+        "Control Systems Engineering (PID / MPC)",
+        "Electrical Engineering",
+        "Embedded Systems",
+        "PLC",
+        "Process Automation",
+        "Software Development"
+      ],
+      "score": 36,
+      "reason": "Le budget de 10 000 $ est cohérent avec un projet industriel potentiellement important et il y a une composante logicielle d’automatisation. Cependant, la description est presque vide et la mission semble principalement orientée PLC et contrôle industriel plutôt que développement logiciel applicatif."
+    },
+    {
+      "id": "freelancer:/projects/blender/blender-python-course-script-library",
+      "source": "freelancer",
+      "title": "Blender Python Course Script Library",
+      "url": "https://www.freelancer.com/projects/blender/blender-python-course-script-library",
+      "budget": "$79",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Animation",
+        "3D Design",
+        "3D Game Art",
+        "3D Modelling",
+        "Animation",
+        "Blender",
+        "OpenGL",
+        "Python"
+      ],
+      "score": 36,
+      "reason": "La production de scripts Python Blender peut correspondre à une mission de développement et d’automatisation, avec un livrable concret. Néanmoins, 1 000 scripts fonctionnels et pédagogiques pour 79 $ relèvent d’un budget manifestement abusif et d’un volume très important de travail."
+    }
+  ]
+}
