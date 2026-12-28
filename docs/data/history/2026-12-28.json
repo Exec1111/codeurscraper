@@ -1,0 +1,430 @@
+{
+  "generated_at": "2026-12-28T13:50:59.229395+00:00",
+  "new_listings_scanned": 331,
+  "missions": [
+    {
+      "id": "freelancer:/projects/full-stack-development/build-multi-tenant-whatsapp-saas",
+      "source": "freelancer",
+      "title": "Build Multi-Tenant WhatsApp SaaS Platform",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-multi-tenant-whatsapp-saas",
+      "budget": "$669",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "FastAPI",
+        "Full Stack Development",
+        "HTML",
+        "Next.js",
+        "Node.js",
+        "PHP",
+        "PostgreSQL",
+        "Software Architecture",
+        "Website Design"
+      ],
+      "score": 75,
+      "reason": "Excellent alignement avec le développement backend, APIs, Node.js/FastAPI, automatisation et intégrations complexes, dans un brief très précis. Le budget de 200 $ est annoncé comme indicatif, mais l’ampleur du projet nécessitera une estimation réaliste très supérieure."
+    },
+    {
+      "id": "freelancer:/projects/backend-development/online-medicine-ordering-system",
+      "source": "freelancer",
+      "title": "Online Medicine Ordering System",
+      "url": "https://www.freelancer.com/projects/backend-development/online-medicine-ordering-system",
+      "budget": "$1043",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Backend Development",
+        "Google Maps API",
+        "Healthcare Software",
+        "HTML",
+        "Mobile App Development",
+        "PHP",
+        "Web Application",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 68,
+      "reason": "Mission de développement applicatif claire, avec authentification, commandes, upload de prescriptions, suivi et notifications, pour un budget relativement meilleur de 1 043 $. Elle est toutefois moins ciblée sur Python, Node.js ou IA et implique des exigences fortes de sécurité et de conformité."
+    },
+    {
+      "id": "freelancer:/projects/web-development/car-detailing-crm-development",
+      "source": "freelancer",
+      "title": "Car Detailing CRM Development",
+      "url": "https://www.freelancer.com/projects/web-development/car-detailing-crm-development",
+      "budget": "$286",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Management",
+        "Django",
+        "Frontend Development",
+        "Inventory Management",
+        "PostgreSQL",
+        "Python",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 65,
+      "reason": "Le projet est bien spécifié et correspond au développement Python/Django, API, base de données et automatisations métier. Le budget de 35 000 INR (environ 287 $) est néanmoins très faible pour ce périmètre en 20 à 45 jours."
+    },
+    {
+      "id": "freelancer:/projects/web-development/car-detailing-crm-development",
+      "source": "freelancer",
+      "title": "Car Detailing CRM Development",
+      "url": "https://www.freelancer.com/projects/web-development/car-detailing-crm-development",
+      "budget": "$287",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Management",
+        "Django",
+        "Frontend Development",
+        "Inventory Management",
+        "PostgreSQL",
+        "Python",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 65,
+      "reason": "Le projet est bien spécifié et correspond au développement Python/Django, API, base de données et automatisations métier. Le budget de 35 000 INR (environ 287 $) est néanmoins très faible pour ce périmètre en 20 à 45 jours."
+    },
+    {
+      "id": "freelancer:/projects/web-scraping/web-scraping-lead-generation-specialist",
+      "source": "freelancer",
+      "title": "Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa",
+      "url": "https://www.freelancer.com/projects/web-scraping/web-scraping-lead-generation-specialist",
+      "budget": "$102",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Data Annotation",
+        "Data Cleansing",
+        "Data Collection",
+        "Data Extraction",
+        "Data Management",
+        "Data Mining",
+        "Data Processing",
+        "Google Sheets",
+        "Lead Generation",
+        "Web Scraping"
+      ],
+      "score": 60,
+      "reason": "La mission correspond bien au scraping, à l’extraction de données, à Apify et à la classification automatisée, avec des critères de qualité détaillés et des milestones rémunérés. Le budget initial de 102 $ pour 100 leads fortement vérifiés paraît toutefois très faible, et l’activité comporte une dimension de lead generation plus que de développement."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/full-stack-technical-lead-needed",
+      "source": "freelancer",
+      "title": "Full-Stack Technical Lead Needed",
+      "url": "https://www.freelancer.com/projects/full-stack-development/full-stack-technical-lead-needed",
+      "budget": "$250",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Full Stack Development",
+        "Java",
+        "Node.js",
+        "PHP",
+        "PostgreSQL",
+        "Spring Boot",
+        "UML Design",
+        "Website Design"
+      ],
+      "score": 55,
+      "reason": "Le poste comporte du développement backend, Node.js, intégration IA et architecture produit, avec un périmètre technique riche. Il est cependant très orienté lead, sécurité, support incident et DevSecOps, et le budget affiché de 250 $ paraît peu crédible."
+    },
+    {
+      "id": "freelancer:/projects/network-security/windows-remote-desktop-application",
+      "source": "freelancer",
+      "title": "Windows Remote Desktop Application Development",
+      "url": "https://www.freelancer.com/projects/network-security/windows-remote-desktop-application",
+      "budget": "$371",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "Chatbot Integration",
+        "Network Administration",
+        "Network Security",
+        "Software Development",
+        "Software Engineering",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 55,
+      "reason": "Il s’agit bien d’un développement logiciel technique avec contrôle distant, transfert de fichiers, chat et gestion de sessions. Le projet est toutefois spécialisé Windows/C# et réseau, éloigné des préférences Python, Node.js et IA, avec un budget faible."
+    },
+    {
+      "id": "freelancer:/projects/network-security/windows-remote-desktop-application",
+      "source": "freelancer",
+      "title": "Windows Remote Desktop Application Development",
+      "url": "https://www.freelancer.com/projects/network-security/windows-remote-desktop-application",
+      "budget": "$367",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "Chatbot Integration",
+        "Network Administration",
+        "Network Security",
+        "Software Development",
+        "Software Engineering",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 55,
+      "reason": "Il s’agit bien d’un développement logiciel technique avec contrôle distant, transfert de fichiers, chat et gestion de sessions. Le projet est toutefois spécialisé Windows/C# et réseau, éloigné des préférences Python, Node.js et IA, avec un budget faible."
+    },
+    {
+      "id": "freelancer:/projects/ai-audio-to-audio/orthodontic-consultation-management",
+      "source": "freelancer",
+      "title": "Orthodontic Consultation Management System",
+      "url": "https://www.freelancer.com/projects/ai-audio-to-audio/orthodontic-consultation-management",
+      "budget": "$53",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Audio-to-audio",
+        "AI Content Creation",
+        "AI Integration",
+        "AI Text-to-text",
+        "Copy Typing",
+        "Editing",
+        "Excel",
+        "Transcription"
+      ],
+      "score": 48,
+      "reason": "Le projet combine transcription audio, synthèse par IA et gestion de données patient, avec un brief fonctionnel clair. Le budget de 53 $ est cependant totalement disproportionné et les contraintes de confidentialité médicale augmentent fortement la complexité."
+    },
+    {
+      "id": "freelancer:/projects/ai-development/documentation-search-platform",
+      "source": "freelancer",
+      "title": "AI Documentation Search Platform",
+      "url": "https://www.freelancer.com/projects/ai-development/documentation-search-platform",
+      "budget": "$28",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Development",
+        "AI Integration",
+        "AI Model Development",
+        "Amazon Web Services",
+        "Computer Vision",
+        "Django",
+        "Generative AI",
+        "Process Automation",
+        "Python"
+      ],
+      "score": 45,
+      "reason": "Mission très pertinente techniquement (Python, IA générative, RAG, APIs et automatisation), avec un brief détaillé. Toutefois, le budget affiché de 28 $ est totalement incohérent avec une plateforme complète à déployer en production."
+    },
+    {
+      "id": "freelancer:/projects/database-development/build-internal-travel-crm",
+      "source": "freelancer",
+      "title": "Build Internal Travel CRM",
+      "url": "https://www.freelancer.com/projects/database-development/build-internal-travel-crm",
+      "budget": "$95",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "CRM",
+        "Database Development",
+        "HTML",
+        "PHP",
+        "Project Management",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 45,
+      "reason": "Le brief décrit clairement un CRM métier avec rôles, rappels, tâches et notifications, ce qui est pertinent en développement applicatif. Le budget de 95 $ est cependant manifestement insuffisant pour le périmètre demandé."
+    },
+    {
+      "id": "freelancer:/projects/android/cross-platform-vegetable-billing-app",
+      "source": "freelancer",
+      "title": "Cross-Platform Vegetable Billing App",
+      "url": "https://www.freelancer.com/projects/android/cross-platform-vegetable-billing-app",
+      "budget": "$122",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "iPhone",
+        "Mobile App Development",
+        "PHP"
+      ],
+      "score": 45,
+      "reason": "Le besoin applicatif est précis et comporte calculs métier, génération PDF, impression, sauvegarde locale et gestion des rôles. Le budget de 122 $ est néanmoins très bas pour une application Android/iOS complète, et la mission est éloignée de Python, Node.js et IA."
+    },
+    {
+      "id": "freelancer:/projects/web-development/custom-client-investment-portfolio",
+      "source": "freelancer",
+      "title": "Custom Client Investment & Portfolio Management Software",
+      "url": "https://www.freelancer.com/projects/web-development/custom-client-investment-portfolio",
+      "budget": "$106",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Artificial Intelligence",
+        "Database Management",
+        "Frontend Development",
+        "MySQL",
+        "Shopify",
+        "Shopify Plus",
+        "Shopify Templates",
+        "Software Development",
+        "Web Design",
+        "Web Development"
+      ],
+      "score": 40,
+      "reason": "Le besoin est détaillé et implique import CSV, calculs, reporting, notifications et intégrations, donc du développement applicatif réel. Le budget de 106 $ est beaucoup trop faible pour ce périmètre, et la stack proposée n’est pas particulièrement alignée avec les préférences."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/devotional-inspirational-music-streaming",
+      "source": "freelancer",
+      "title": "Devotional Inspirational Music Streaming App Development",
+      "url": "https://www.freelancer.com/projects/android-app-development/devotional-inspirational-music-streaming",
+      "budget": "$373",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "iOS Development",
+        "iPhone",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 40,
+      "reason": "Le projet implique une plateforme logicielle complète avec abonnements, streaming, synchronisation, recommandations et panneau d’administration. Cependant, le périmètre est très vaste face au budget de 373 $, et il est peu aligné avec les préférences Python/Node.js/IA."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/automation-strategy-partner",
+      "source": "freelancer",
+      "title": "AI Automation Strategy Partner",
+      "url": "https://www.freelancer.com/projects/ai-automation/automation-strategy-partner",
+      "budget": "$250",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Consulting",
+        "AI Development",
+        "AI Integration",
+        "AI Strategy",
+        "AI Workflow Automation",
+        "Business Consulting",
+        "Project Management"
+      ],
+      "score": 30,
+      "reason": "La mission concerne bien l’IA et l’automatisation, mais principalement le conseil stratégique et l’accompagnement dirigeant plutôt que l’écriture de code. Le brief reste très général et le budget de 250 $ est peu cohérent avec un engagement long terme."
+    },
+    {
+      "id": "freelancer:/projects/api/mcp-freelancer-api-integration",
+      "source": "freelancer",
+      "title": "MCP Freelancer API Integration",
+      "url": "https://www.freelancer.com/projects/api/mcp-freelancer-api-integration",
+      "budget": "$200",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API",
+        "API Integration",
+        "Freelancer API",
+        "HTML",
+        "PHP",
+        "Software Architecture",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 25,
+      "reason": "Une intégration d’API pourrait correspondre aux critères, mais la description est inaccessible et ne permet pas d’évaluer le scope, les livrables ou la faisabilité. Le budget de 200 $ est également peu engageant."
+    },
+    {
+      "id": "freelancer:/projects/ai-content-creation/claude-beauty-content-automation",
+      "source": "freelancer",
+      "title": "Claude Beauty Content Automation",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/claude-beauty-content-automation",
+      "budget": "$227",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot Development",
+        "AI Content Creation",
+        "Content Strategy",
+        "Content Writing",
+        "Copywriting",
+        "Facebook Marketing",
+        "Social Media Marketing"
+      ],
+      "score": 25,
+      "reason": "L’utilisation de Claude et l’automatisation sont pertinentes, mais la mission porte surtout sur la génération de contenu et les réseaux sociaux, explicitement exclus des critères. Le budget de 227 $ est faible et le périmètre reste partiellement vague."
+    },
+    {
+      "id": "codeur:495018",
+      "source": "codeur",
+      "title": "Recherche développeur de jeu vidéo 3D sur PC – Demande de devis",
+      "url": "https://www.codeur.com/projects/495018-recherche-developpeur-de-jeu-video-3d-sur-pc-demande-de-devis",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 11,
+      "views": "1618 Vues",
+      "tags": [
+        "Jeux vidéo",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "score": 25,
+      "reason": "Le brief est exceptionnellement détaillé et le budget annoncé peut atteindre 10 000 €, mais il s’agit principalement de développement de jeu vidéo 3D, modélisation, animation et direction artistique. Avec 11 offres, la concurrence reste acceptable, mais l’alignement avec les critères backend/API/IA est faible."
+    },
+    {
+      "id": "freelancer:/projects/app-development/customer-productivity-app-development",
+      "source": "freelancer",
+      "title": "Customer Productivity App Development",
+      "url": "https://www.freelancer.com/projects/app-development/customer-productivity-app-development",
+      "budget": "$188",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Agile Development",
+        "Android",
+        "App Development",
+        "Backend Development",
+        "iPhone",
+        "Mobile App Development",
+        "Software Architecture",
+        "UI / User Interface"
+      ],
+      "score": 25,
+      "reason": "Le développement d’une application métier pourrait correspondre aux critères, mais la description est extrêmement vague et ne précise ni fonctionnalités, ni stack, ni intégrations. Le budget de 188 $ est trop faible pour un développement de bout en bout."
+    },
+    {
+      "id": "freelancer:/projects/roblox/mushoku-tensei-combat-development",
+      "source": "freelancer",
+      "title": "Mushoku Tensei R6 Combat Development",
+      "url": "https://www.freelancer.com/projects/roblox/mushoku-tensei-combat-development",
+      "budget": "$174",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "3D Animation",
+        "Animation",
+        "Game Design",
+        "Game Development",
+        "Game Programming",
+        "Game Testing",
+        "Programming",
+        "Roblox"
+      ],
+      "score": 20,
+      "reason": "Il s’agit de programmation de gameplay relativement concrète, mais dans le domaine Roblox/game development, qui n’est pas la cible prioritaire. Le budget de 174 $ est faible pour plusieurs systèmes de combat, magie et progression."
+    }
+  ]
+}
