@@ -1,0 +1,427 @@
+{
+  "generated_at": "2026-12-30T12:29:16.522478+00:00",
+  "new_listings_scanned": 308,
+  "missions": [
+    {
+      "id": "codeur:495125",
+      "source": "codeur",
+      "title": "Data Engineer freelance, Bruxelles (début 2027)",
+      "url": "https://www.codeur.com/projects/495125-data-engineer-freelance-bruxelles-debut-2027",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 10,
+      "views": "1424 Vues",
+      "tags": [
+        "ETL",
+        "Big Data",
+        "Python"
+      ],
+      "score": 84,
+      "reason": "Excellente correspondance avec le développement Python, les pipelines de données, l'ETL/ELT et les environnements data modernes, avec un brief et un budget journalier crédibles. La mission inclut une forte composante régie, cloud et CI/CD, ainsi qu'une présence hybride à Bruxelles, ce qui peut limiter son intérêt selon les contraintes du freelance."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/build-real-estate-broker-marketplace",
+      "source": "freelancer",
+      "title": "Build Real Estate Broker Marketplace",
+      "url": "https://www.freelancer.com/projects/full-stack-development/build-real-estate-broker-marketplace",
+      "budget": "$6320",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "API Integration",
+        "CRM",
+        "Full Stack Development",
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Real Estate",
+        "Software Testing",
+        "Web Development"
+      ],
+      "score": 78,
+      "reason": "Projet de développement logiciel full-stack substantiel, principalement en Node.js, avec API, CRM, intégrations et logique métier, pour un budget relativement cohérent. Le périmètre reste très large et certains détails techniques sont encore à préciser."
+    },
+    {
+      "id": "freelancer:/projects/web-development/replace-firebase-otp-media-deletion",
+      "source": "freelancer",
+      "title": "Replace Firebase OTP and Media Deletion",
+      "url": "https://www.freelancer.com/projects/web-development/replace-firebase-otp-media-deletion",
+      "budget": "$68",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AngularJS",
+        "API Integration",
+        "Backend Development",
+        "Database Management",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Web Development"
+      ],
+      "score": 68,
+      "reason": "Brief précis portant sur une intégration SMS et une correction backend de suppression définitive de médias, avec un scope probablement limité. La mission est pertinente techniquement, mais le budget de 68 $ est très faible et le stack PHP/Angular est moins privilégié."
+    },
+    {
+      "id": "freelancer:/projects/php/four-screen-android-sales-recorder",
+      "source": "freelancer",
+      "title": "Four-Screen Android Sales Recorder -- 2",
+      "url": "https://www.freelancer.com/projects/php/four-screen-android-sales-recorder",
+      "budget": "$132",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "Android Studio",
+        "Java",
+        "Mobile App Development",
+        "Mobile Development",
+        "PHP",
+        "SQLite"
+      ],
+      "score": 64,
+      "reason": "Application Android bien cadrée, avec SQLite, export CSV/email et seulement quatre écrans, donc un scope compréhensible. La mission reste du développement applicatif pertinent, mais le budget de 132 $ est faible et le stack Java/Android est moins central que Python ou Node.js."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/policy-search-tool-development",
+      "source": "freelancer",
+      "title": "AI Policy Search Tool Development",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/policy-search-tool-development",
+      "budget": "$84",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "API Development",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 63,
+      "reason": "Bonne adéquation avec un outil de recherche documentaire basé sur l'IA, potentiellement de type RAG, avec indexation, citations et contrôle d'accès. Le budget de 84 $ est extrêmement bas et le brief ne précise ni le stack ni les exigences de qualité ou de sécurité."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/java-website-text-capture-tool",
+      "source": "freelancer",
+      "title": "Java Website Text Capture Tool",
+      "url": "https://www.freelancer.com/projects/api-integration/java-website-text-capture-tool",
+      "budget": "$362",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Data Extraction",
+        "Java",
+        "JavaScript",
+        "Software Architecture",
+        "Web Scraping"
+      ],
+      "score": 62,
+      "reason": "Tâche de développement et d'extraction web clairement définie, avec gestion d'authentification et export de données. Elle ne mobilise pas les technologies privilégiées Python/Node.js et le budget de 362 $ reste limité, mais le scope semble relativement petit."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/search-for-internal-policies",
+      "source": "freelancer",
+      "title": "AI Search for Internal Policies",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/search-for-internal-policies",
+      "budget": "$418",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "Graphic Design",
+        "HTML",
+        "PHP",
+        "Website Design"
+      ],
+      "score": 61,
+      "reason": "Le besoin correspond bien à une solution IA de recherche conversationnelle sur documents internes avec gestion des permissions. Le budget de 418 $ reste faible pour une plateforme fiable et le périmètre fonctionnel est encore assez général."
+    },
+    {
+      "id": "freelancer:/projects/ai-automation/agent-for-lead-generation-linkedin",
+      "source": "freelancer",
+      "title": "AI Agent for Lead Generation, LinkedIn Outreach & Sales Automation",
+      "url": "https://www.freelancer.com/projects/ai-automation/agent-for-lead-generation-linkedin",
+      "budget": "$250",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "AI Integration",
+        "Automation",
+        "Python"
+      ],
+      "score": 57,
+      "reason": "Mission très pertinente pour Python, automatisation, agents IA et intégrations avec Google Maps, Google Sheets et des outils commerciaux. L'automatisation de LinkedIn présente cependant des risques de conformité et le budget de 250 $ est faible pour ce périmètre."
+    },
+    {
+      "id": "freelancer:/projects/sqlite/australian-racing-data-backfill",
+      "source": "freelancer",
+      "title": "Australian Racing Data Backfill",
+      "url": "https://www.freelancer.com/projects/sqlite/australian-racing-data-backfill",
+      "budget": "$243",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Data Analysis",
+        "Data Extraction",
+        "Data Mining",
+        "MySQL",
+        "Pandas",
+        "Python",
+        "Selenium",
+        "SQLite",
+        "Web Scraping"
+      ],
+      "score": 55,
+      "reason": "Mission très alignée avec Python, scraping et traitement de données, avec un brief particulièrement détaillé. Toutefois, le budget de 260 $ est très faible au regard du volume, des protections anti-bot et de l'exigence de preuve de travail non rémunérée."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/crypto-trading-assistant",
+      "source": "freelancer",
+      "title": "AI Crypto Trading Assistant",
+      "url": "https://www.freelancer.com/projects/api-integration/crypto-trading-assistant",
+      "budget": "$146",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Chatbot",
+        "AI Development",
+        "AI Model Development",
+        "AI Strategy",
+        "API Integration",
+        "Cryptocurrency",
+        "Trading Bot Development"
+      ],
+      "score": 52,
+      "reason": "Mission pertinente pour l'intégration d'API, Python/IA et automatisation avec un workflow d'approbation humaine clairement défini. Le budget de 146 $ est très faible et le domaine du trading ajoute des exigences de fiabilité et de sécurité importantes."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/whatsapp-business-loan-crm-integration",
+      "source": "freelancer",
+      "title": "WhatsApp Business Loan CRM Integration",
+      "url": "https://www.freelancer.com/projects/api-integration/whatsapp-business-loan-crm-integration",
+      "budget": "$223",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Backend Development",
+        "CRM",
+        "Python",
+        "Salesforce.com",
+        "Software Architecture",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 48,
+      "reason": "Très bonne adéquation technique avec Python, backend et intégration d'API WhatsApp dans un CRM existant, avec un besoin clairement décrit. Le budget de 223 $ est toutefois manifestement disproportionné pour une intégration destinée à 100–200 utilisateurs."
+    },
+    {
+      "id": "freelancer:/projects/solana/solana-node-esm-trading-strategy",
+      "source": "freelancer",
+      "title": "Solana Node.js (ESM) Trading Strategy Script for Pump.fun — Clean Trading Logic Only",
+      "url": "https://www.freelancer.com/projects/solana/solana-node-esm-trading-strategy",
+      "budget": "$75",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Cryptocurrency",
+        "Java",
+        "JavaScript",
+        "Node.js",
+        "NoSQL Couch & Mongo",
+        "RUST Programming",
+        "Solana",
+        "Trading Bot Development",
+        "VPS"
+      ],
+      "score": 48,
+      "reason": "Développement Node.js ciblé avec une spécification technique claire et un livrable bien délimité, ce qui correspond au profil logiciel. Le budget de 75 $ est très bas et la mission est spécialisée dans le trading crypto, avec des risques techniques et financiers particuliers."
+    },
+    {
+      "id": "freelancer:/projects/data-analysis/custom-algorithm-market-screener",
+      "source": "freelancer",
+      "title": "Custom Algorithm and Market Screener",
+      "url": "https://www.freelancer.com/projects/data-analysis/custom-algorithm-market-screener",
+      "budget": "$16",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Algorithm",
+        "C Programming",
+        "C++ Programming",
+        "Data Analysis",
+        "Data Science",
+        "Financial Analysis",
+        "Machine Learning (ML)",
+        "Mathematics"
+      ],
+      "score": 45,
+      "reason": "La conception d'un algorithme de screening et de simulation de trades correspond à un travail de programmation et d'analyse technique, avec des règles relativement détaillées. Le budget de 16 $ est totalement irréaliste et la description contient des artefacts de génération qui rendent la demande peu fiable."
+    },
+    {
+      "id": "freelancer:/projects/content-management-system/medical-education-content-management",
+      "source": "freelancer",
+      "title": "Medical Education Content Management System",
+      "url": "https://www.freelancer.com/projects/content-management-system/medical-education-content-management",
+      "budget": "$225",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Content Creation",
+        "Content Management System (CMS)",
+        "Content Strategy",
+        "Healthcare Software",
+        "Learning Management Systems (LMS)",
+        "User Experience Research",
+        "Web Design",
+        "Web Development"
+      ],
+      "score": 45,
+      "reason": "Le projet concerne un véritable logiciel web de type CMS/LMS avec recherche, quiz, certificats et gestion de contenus. Cependant, le périmètre est large, le brief reste général, le budget de 225 $ est très insuffisant et les technologies privilégiées ne sont pas précisées."
+    },
+    {
+      "id": "freelancer:/projects/software-development/build-pdf-dna-editor",
+      "source": "freelancer",
+      "title": "Build PDF DNA Editor",
+      "url": "https://www.freelancer.com/projects/software-development/build-pdf-dna-editor",
+      "budget": "$131",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "C++ Programming",
+        "Editing",
+        "JavaScript",
+        "PDF",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "User Experience Research",
+        "User Interface / IA"
+      ],
+      "score": 43,
+      "reason": "Projet technique de développement logiciel autour de l'analyse et de la modification de structures PDF, avec Python ou C++ possibles. Le brief est trop vague pour estimer correctement le travail et le budget de 131 $ est très insuffisant pour un outil de ce niveau."
+    },
+    {
+      "id": "freelancer:/projects/web-development/furniture-showcase-website-with",
+      "source": "freelancer",
+      "title": "Furniture Showcase Website with AI",
+      "url": "https://www.freelancer.com/projects/web-development/furniture-showcase-website-with",
+      "budget": "$1267",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CSS",
+        "Graphic Design",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Web Design",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 43,
+      "reason": "L'intégration d'une IA de recommandation apporte une composante technique intéressante et le budget est plus cohérent que la plupart des offres. Toutefois, le cœur du projet reste un site catalogue orienté design, ce qui correspond moins à la recherche backend, API, automatisation ou IA avancée."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/courier-platform-with-customs",
+      "source": "freelancer",
+      "title": "Courier Platform with Customs Integration",
+      "url": "https://www.freelancer.com/projects/api-developmet/courier-platform-with-customs",
+      "budget": "$1973",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android App Development",
+        "API Development",
+        "Logistics",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "Software Development"
+      ],
+      "score": 38,
+      "reason": "Le projet implique beaucoup de développement applicatif, d'API, d'intégrations et de logique métier, donc il correspond techniquement au profil recherché. Néanmoins, le périmètre est celui d'un produit complet web/mobile/logistique et le budget de 1 973 $ est très faible, avec une préférence pour un logiciel existant plutôt qu'une mission de développement clairement cadrée."
+    },
+    {
+      "id": "freelancer:/projects/desktop-application/windows-java-desktop-application",
+      "source": "freelancer",
+      "title": "Windows Java/C++ Desktop Application",
+      "url": "https://www.freelancer.com/projects/desktop-application/windows-java-desktop-application",
+      "budget": "$220",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "C# Programming",
+        "C++ Programming",
+        "Desktop Application",
+        "Java",
+        "Software Development",
+        "Software Engineering",
+        "Windows API",
+        "Windows Desktop"
+      ],
+      "score": 35,
+      "reason": "Il s'agit bien de développement logiciel desktop en Java ou C++, mais le brief ne décrit aucune fonctionnalité métier concrète. Le budget de 220 $ et l'absence de spécifications rendent la mission difficile à évaluer et peu attractive."
+    },
+    {
+      "id": "freelancer:/projects/crm/gohighlevel-crm-automation-setup",
+      "source": "freelancer",
+      "title": "GoHighLevel CRM Automation Setup",
+      "url": "https://www.freelancer.com/projects/crm/gohighlevel-crm-automation-setup",
+      "budget": "$156",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Automation",
+        "CRM",
+        "GoHighLevel",
+        "HTML",
+        "Lead Generation",
+        "PHP",
+        "Sales Management",
+        "Website Design",
+        "WordPress"
+      ],
+      "score": 31,
+      "reason": "Le projet implique des intégrations et des workflows d'automatisation assez détaillés, mais il s'agit surtout de configuration d'un CRM SaaS plutôt que de développement logiciel. Le budget de 156 $ est très faible pour le nombre de canaux et de flux demandés."
+    },
+    {
+      "id": "freelancer:/projects/ai-agents/hands-agents-kpi-coaching",
+      "source": "freelancer",
+      "title": "Hands-On AI Agents & KPI Coaching",
+      "url": "https://www.freelancer.com/projects/ai-agents/hands-agents-kpi-coaching",
+      "budget": "$235",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Automation",
+        "AI Development",
+        "AI Model Development",
+        "AI Strategy",
+        "AI Workflow Automation",
+        "Graphic Design",
+        "Illustrator",
+        "Logo Design",
+        "Photoshop"
+      ],
+      "score": 30,
+      "reason": "Le sujet touche aux agents IA et à l'automatisation, mais il s'agit principalement de formation et d'accompagnement plutôt que de développement d'une solution livrable. Le budget est faible et la demande de coaching ne correspond pas pleinement à la recherche de missions techniques."
+    }
+  ]
+}
