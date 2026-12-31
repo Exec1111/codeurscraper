@@ -1,0 +1,427 @@
+{
+  "generated_at": "2026-12-31T12:51:30.817969+00:00",
+  "new_listings_scanned": 293,
+  "missions": [
+    {
+      "id": "freelancer:/projects/web-development/multi-organizer-ticketing-platform",
+      "source": "freelancer",
+      "title": "Multi-Organizer Ticketing Platform Development",
+      "url": "https://www.freelancer.com/projects/web-development/multi-organizer-ticketing-platform",
+      "budget": "$13253",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Database Management",
+        "Graphic Design",
+        "HTML",
+        "Payment Gateway Integration",
+        "PHP",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 88,
+      "reason": "Très bon projet de développement logiciel avec API, paiements, gestion de concurrence, dashboards, tests de charge, mode hors ligne et exigences de livraison précises. Le budget est cohérent avec l’ambition, même si le périmètre reste extrêmement large et nécessite une forte expertise."
+    },
+    {
+      "id": "freelancer:/projects/ai-development/brain-for-recruitment-automation",
+      "source": "freelancer",
+      "title": "AI Brain for Recruitment Automation",
+      "url": "https://www.freelancer.com/projects/ai-development/brain-for-recruitment-automation",
+      "budget": "$1101",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Development",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "Project Management",
+        "Salesforce.com",
+        "Technical Writing",
+        "UML Design"
+      ],
+      "score": 75,
+      "reason": "Mission très pertinente sur l’architecture IA, les agents, les intégrations et l’automatisation métier, avec un brief relativement détaillé. Le budget de 1 101 $ paraît toutefois très faible pour un tel périmètre et la demande de vision d’architecture peut impliquer un travail préparatoire important."
+    },
+    {
+      "id": "freelancer:/projects/ai-development/brain-for-recruitment-automation",
+      "source": "freelancer",
+      "title": "AI Brain for Recruitment Automation",
+      "url": "https://www.freelancer.com/projects/ai-development/brain-for-recruitment-automation",
+      "budget": "$1101",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Agents",
+        "AI Development",
+        "AI Model Development",
+        "AI Workflow Automation",
+        "Project Management",
+        "Salesforce.com",
+        "Technical Writing",
+        "UML Design"
+      ],
+      "score": 75,
+      "reason": "Mission très pertinente sur l’architecture IA, les agents, les intégrations et l’automatisation métier, avec un brief relativement détaillé. Le budget de 1 101 $ paraît toutefois très faible pour un tel périmètre et la demande de vision d’architecture peut impliquer un travail préparatoire important."
+    },
+    {
+      "id": "freelancer:/projects/android/multi-business-delivery-app-development-40891234",
+      "source": "freelancer",
+      "title": "Multi-Business Delivery App Development - 31/12/2026 06:15 EST",
+      "url": "https://www.freelancer.com/projects/android/multi-business-delivery-app-development-40891234",
+      "budget": "$11853",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "App Design",
+        "Graphic Design",
+        "Mobile App Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "UI / User Interface",
+        "Web Development"
+      ],
+      "score": 72,
+      "reason": "Projet applicatif concret et correctement budgété, combinant application mobile, portail web, logistique et intégrations de paiement. Il est moins centré sur Python, Node.js ou IA, et le brief reste assez haut niveau sur l’architecture et les workflows."
+    },
+    {
+      "id": "freelancer:/projects/ai-content-creation/secure-bank-statement-redaction-tool",
+      "source": "freelancer",
+      "title": "Secure Bank Statement Redaction Tool",
+      "url": "https://www.freelancer.com/projects/ai-content-creation/secure-bank-statement-redaction-tool",
+      "budget": "$366",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Automation",
+        "AI Content Creation",
+        "AI Integration",
+        "AI Model Development",
+        "Editing",
+        "Graphic Design",
+        "PDF",
+        "Word"
+      ],
+      "score": 70,
+      "reason": "Bonne adéquation avec l’automatisation documentaire et l’IA, sur un périmètre relativement ciblé avec une exigence pertinente de suppression définitive des données. La gestion de documents bancaires impose néanmoins une forte exigence de fiabilité et le budget de 366 $ reste modeste."
+    },
+    {
+      "id": "freelancer:/projects/rest-api/one-off-sql-rest-migration",
+      "source": "freelancer",
+      "title": "One-Off SQL to REST Migration",
+      "url": "https://www.freelancer.com/projects/rest-api/one-off-sql-rest-migration",
+      "budget": "$377",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Integration",
+        "Database Management",
+        "JSON",
+        "Microsoft SQL Server",
+        "REST API",
+        "SQL"
+      ],
+      "score": 62,
+      "reason": "Mission technique claire d’intégration SQL Server, SSIS, JSON et REST, avec gestion explicite des erreurs et configuration réutilisable. Le budget de 377 $ est bas mais peut être acceptable si la migration reste réellement ponctuelle et limitée."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/delivery-block-automation-platform",
+      "source": "freelancer",
+      "title": "Delivery Block Automation Platform Development-FULL STACK",
+      "url": "https://www.freelancer.com/projects/full-stack-development/delivery-block-automation-platform",
+      "budget": "$1047",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Cloud Computing",
+        "Database Management",
+        "Full Stack Development",
+        "HTML",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 55,
+      "reason": "La mission comporte un vrai développement applicatif avec backend cloud, automatisation, API, paiements, planification et notifications. Le cahier des charges est très large et le budget de 1 047 $ semble nettement insuffisant pour une plateforme complète."
+    },
+    {
+      "id": "freelancer:/projects/audio-engineering/real-time-audio-with-coding",
+      "source": "freelancer",
+      "title": "Real-time audio with coding agents, contract",
+      "url": "https://www.freelancer.com/projects/audio-engineering/real-time-audio-with-coding",
+      "budget": "$158",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Audio Engineering",
+        "Audio Processing",
+        "Software Architecture",
+        "Software Development",
+        "Software Performance Testing",
+        "Software Testing"
+      ],
+      "score": 55,
+      "reason": "Il s’agit bien de développement logiciel avec mesure de performance, tests et utilisation d’agents de codage, et la première journée est explicitement rémunérée. La spécialisation audio/C++ est éloignée des préférences principales et le budget initial reste limité."
+    },
+    {
+      "id": "codeur:495139",
+      "source": "codeur",
+      "title": "Conception et développement d'un outil de gestion complet pour diagno",
+      "url": "https://www.codeur.com/projects/495139-conception-et-developpement-d-un-outil-de-gestion-complet-pour-diagno",
+      "budget": "1 000 € à 10 000 €",
+      "offers": 137,
+      "views": "6872 Vues",
+      "tags": [
+        "Développement spécifique",
+        "ERP",
+        "CRM"
+      ],
+      "score": 55,
+      "reason": "Le projet est très pertinent en développement spécifique, intégrations d’API, workflows, facturation et automatisation documentaire, avec un brief détaillé et un budget potentiellement cohérent. Les 137 offres constituent toutefois un fort désavantage selon les critères de recherche."
+    },
+    {
+      "id": "freelancer:/projects/sql/postgresql-integration-testing",
+      "source": "freelancer",
+      "title": "PostgreSQL Integration Testing Automation Expert",
+      "url": "https://www.freelancer.com/projects/sql/postgresql-integration-testing",
+      "budget": "$190",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "CI/CD",
+        "Database Administration",
+        "Database Development",
+        "Docker",
+        "MySQL",
+        "PostgreSQL",
+        "Python",
+        "Software Testing",
+        "SQL",
+        "Test Automation"
+      ],
+      "score": 48,
+      "reason": "Le brief est précis et implique Python, automatisation de tests, SQL et Docker, avec des livrables clairement définis. La mission est néanmoins principalement orientée PostgreSQL, tests et CI/CD, avec un budget global très bas de 300 $."
+    },
+    {
+      "id": "freelancer:/projects/automotive/ecm-modification-software-development",
+      "source": "freelancer",
+      "title": "ECM Modification Software Development",
+      "url": "https://www.freelancer.com/projects/automotive/ecm-modification-software-development",
+      "budget": "$286",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Automotive",
+        "Automotive Engineering",
+        "C# Programming",
+        "C++ Programming",
+        "Python",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 45,
+      "reason": "Le développement en Python ou C++ d’un outil technique d’édition de fichiers ECM est bien une mission logicielle et le besoin est compréhensible. Le domaine est très spécialisé, potentiellement sensible, et le budget de 286 $ est trop faible pour une solution fiable."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/custom-telegram-usdt-management-bot",
+      "source": "freelancer",
+      "title": "Custom Telegram USDT Management Bot",
+      "url": "https://www.freelancer.com/projects/api-integration/custom-telegram-usdt-management-bot",
+      "budget": "$624",
+      "offers": null,
+      "views": null,
+      "tags": [
+        ".NET",
+        "AI Development",
+        "API Integration",
+        "Automation",
+        "Financial Software Development",
+        "MySQL",
+        "PHP",
+        "Software Architecture"
+      ],
+      "score": 45,
+      "reason": "Mission techniquement intéressante en automatisation, intégrations API, réconciliation de données et bot Telegram, avec un brief assez complet. La gestion de fonds en USDT exige une sécurité et une conformité élevées, alors que le périmètre et le support demandé sont trop ambitieux pour 624 $."
+    },
+    {
+      "id": "freelancer:/projects/full-stack-development/financial-management-software-system",
+      "source": "freelancer",
+      "title": "Financial Management Software System",
+      "url": "https://www.freelancer.com/projects/full-stack-development/financial-management-software-system",
+      "budget": "$609",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Cloud Computing",
+        "Database Design",
+        "Database Development",
+        "Full Stack Development",
+        "Microsoft Access",
+        "MySQL",
+        "Node.js",
+        "React.js",
+        "Software Architecture",
+        "Web Development"
+      ],
+      "score": 43,
+      "reason": "Le développement d’un outil financier full-stack avec base de données, permissions, reporting et automatisations est pertinent. Le périmètre est cependant très important, notamment pour la sécurité et les données financières, alors que le budget de 609 $ est trop faible."
+    },
+    {
+      "id": "freelancer:/projects/api-developmet/senior-backend-engineer-for-web",
+      "source": "freelancer",
+      "title": "Senior Backend Engineer for Web Apps",
+      "url": "https://www.freelancer.com/projects/api-developmet/senior-backend-engineer-for-web",
+      "budget": "$240",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Development",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Software Development",
+        "Software Engineering"
+      ],
+      "score": 35,
+      "reason": "Le développement backend, les API et les bases de données correspondent bien aux compétences recherchées. Le brief reste très générique et le budget de 240 $ est faible pour un profil senior et un support de projets récurrents."
+    },
+    {
+      "id": "freelancer:/projects/web-development/complete-existing-replit-restaurant",
+      "source": "freelancer",
+      "title": "Complete Existing Replit Restaurant Platform – N'LINHA",
+      "url": "https://www.freelancer.com/projects/web-development/complete-existing-replit-restaurant",
+      "budget": "$1060",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "API Development",
+        "Database Management",
+        "iOS",
+        "iPhone",
+        "Mobile App Development",
+        "PHP",
+        "Software Development",
+        "User Experience Research",
+        "Web Development"
+      ],
+      "score": 35,
+      "reason": "Le projet comporte beaucoup de développement applicatif, d’API, de paiements et d’automatisation, et demande une reprise de code existant. Le périmètre est démesuré pour 1 060 $, sans engagement de recrutement à ce stade, ce qui réduit fortement son intérêt."
+    },
+    {
+      "id": "freelancer:/projects/api-integration/connect-studio-app",
+      "source": "freelancer",
+      "title": "Connect AI Studio App -- 2",
+      "url": "https://www.freelancer.com/projects/api-integration/connect-studio-app",
+      "budget": "$199",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI App Development",
+        "AI Integration",
+        "API Integration",
+        "Automation",
+        "Web API",
+        "Web Application",
+        "Web Development",
+        "Web Services"
+      ],
+      "score": 35,
+      "reason": "L’intégration d’une application IA avec d’autres outils peut correspondre aux compétences recherchées. Le brief est très vague, sans API, stack, livrables ni périmètre identifiés, et le budget de 199 $ est faible."
+    },
+    {
+      "id": "freelancer:/projects/software-development/distributor-ordering-inventory-system",
+      "source": "freelancer",
+      "title": "Distributor Ordering and Inventory System",
+      "url": "https://www.freelancer.com/projects/software-development/distributor-ordering-inventory-system",
+      "budget": "$271",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Backend Development",
+        "Database Management",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "Software Architecture",
+        "Software Development",
+        "Web Development"
+      ],
+      "score": 30,
+      "reason": "Le projet implique du backend, des workflows métier, de la gestion de stock et une intégration Tally, donc un vrai développement logiciel. Le périmètre ressemble à un ERP complet alors que le budget de 271 $ est totalement disproportionné."
+    },
+    {
+      "id": "freelancer:/projects/android-app-development/mobile-app-developer-needed-40890975",
+      "source": "freelancer",
+      "title": "Mobile App Developer Needed",
+      "url": "https://www.freelancer.com/projects/android-app-development/mobile-app-developer-needed-40890975",
+      "budget": "$131",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "Android",
+        "Android App Development",
+        "iOS Development",
+        "iPhone",
+        "Mobile App Development",
+        "Mobile Development",
+        "Payment Gateway Integration",
+        "PHP",
+        "UI / User Interface",
+        "User Experience Research"
+      ],
+      "score": 30,
+      "reason": "L’automatisation de saisie et l’intégration de paiements peuvent correspondre à une mission de développement logiciel. Le brief reste très peu détaillé et le budget de 131 $ est trop faible pour une application Android avec comptes, abonnements et bot."
+    },
+    {
+      "id": "freelancer:/projects/ai-chatbot/one-page-site-with-chatbot",
+      "source": "freelancer",
+      "title": "One-Page Site With AI Chatbot",
+      "url": "https://www.freelancer.com/projects/ai-chatbot/one-page-site-with-chatbot",
+      "budget": "$23",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "AI Chatbot",
+        "CSS",
+        "Graphic Design",
+        "HTML",
+        "JavaScript",
+        "Lead Generation",
+        "PHP",
+        "SEO",
+        "Web Development",
+        "Website Design"
+      ],
+      "score": 28,
+      "reason": "L’intégration d’un chatbot IA, la collecte de leads et l’automatisation d’envoi d’emails sont pertinentes, mais le projet est principalement un site web vitrine avec administration et SEO. Le budget de 23 $ est très insuffisant, même pour un périmètre simple."
+    },
+    {
+      "id": "freelancer:/projects/software-development/build-comprehensive-hrms-workflow-system",
+      "source": "freelancer",
+      "title": "Build Comprehensive HRMS Workflow System",
+      "url": "https://www.freelancer.com/projects/software-development/build-comprehensive-hrms-workflow-system",
+      "budget": "$290",
+      "offers": null,
+      "views": null,
+      "tags": [
+        "API Development",
+        "Cloud Computing",
+        "Data Visualization",
+        "Full Stack Development",
+        "Software Development",
+        "Workflow Automation"
+      ],
+      "score": 25,
+      "reason": "Le brief est très détaillé et couvre de nombreux workflows applicatifs, intégrations et automatisations. Toutefois, il s’agit d’un HRMS très vaste, avec potentiellement biométrie, notifications et gestion de documents, pour seulement 290 $, ce qui le rend irréaliste."
+    }
+  ]
+}
